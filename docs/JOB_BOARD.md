@@ -1,0 +1,34 @@
+# Job board and ledger
+
+Use a stable record for every intended effect. Keep attempts and notifications separate.
+
+| Field | Purpose |
+| --- | --- |
+| Job ID, category, tags | Stable identity and searchable grouping |
+| Owner and approved scope | Accountability and boundaries |
+| Base and candidate revision | Reproducible source |
+| Status and attempt ID | Current stage and deduplication |
+| Evidence and acceptance | What is actually verified |
+| Last check and last progress | Distinguish polls from results |
+| Next action, blocker and owner | Actionable next decision |
+| Usage route and budget | Track shared and separate usage |
+| Rollback reference | Restore previously accepted behavior |
+
+## Sample job board
+
+Fictional sample; all IDs, counts and receipts are invented for illustration.
+
+**Job board · 7:15 PM**
+
+New verified releases: 0. Three jobs advanced.
+
+| Job | Category and tags | Status | Evidence | Next |
+| --- | --- | --- | --- | --- |
+| DEMO01 | Coding, regression | Reviewed | 12 fictional source checks passed | Verify candidate behavior |
+| DEMO02 | Documentation, accessibility | Published | Fictional revision receipt R02 | Inspect navigation |
+| DEMO03 | Integration, security | Held | Approval not recorded | Obtain exact approval |
+| DEMO04 | Research, costs | Ready | No evidence yet | Direct Dot research |
+
+No completion is claimed from these source or publication stages. The coordinator advances independent ready work and holds only the unavailable dependency.
+
+See [prompts](PROMPTS.md) and [measurement](MEASUREMENT.md).

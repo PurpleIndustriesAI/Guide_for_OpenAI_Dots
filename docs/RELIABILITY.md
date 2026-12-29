@@ -1,0 +1,39 @@
+# Reliable handoffs and acceptance
+
+A dispatch receipt, scheduled check or worker message is not proof of completion. Verify the intended effect independently.
+
+| Failure mode | Recovery |
+| --- | --- |
+| Acknowledged but not run | Keep the job open and check durable task status. |
+| Timeout after a possible write | Read the authoritative destination; do not retry blindly. |
+| Competing writers | Hold overlapping changes; reconcile ownership and revision before resuming. |
+| Candidate tested but live result stale | Verify the approved release identity and fresh observable behavior. |
+| Missing permission | Hold the action and ask for the exact prerequisite. |
+| Repeated unchanged status | Track check time separately from meaningful progress; escalate once with evidence and a next decision. |
+| Regression detected | Preserve evidence and restore the approved prior version using the agreed rollback, then retest. |
+
+## Acceptance ladder
+
+Ready → Dispatched → Acknowledged → Running → Candidate → Reviewed → Published → Verified. A job may also be Held, Failed or Unknown. Track notification delivery independently of job state. Claim only stages supported by fresh evidence.
+
+## Verification checklist
+
+* Confirm work ID, scope, target permission and base revision.
+* Retain baseline test, exact diff and candidate digest.
+* Confirm independent review and passing original plus regression tests.
+* Confirm the approved publication and actual target behavior.
+* Preserve rollback and verify it in a safe fixture.
+* Reconcile duplicate attempts and unknown effects.
+* Record evidence, elapsed time and actual usage surface, or state unknown.
+
+## Synthetic regression cases
+
+1. An acknowledgment alone produces zero verified outcomes.
+2. A lost reply after an applied change leads to readback and one effect, not duplicate execution.
+3. Conflicting writers cannot both update the same scope.
+4. A correct source revision with stale observed behavior fails acceptance.
+5. An unsuccessful candidate can be reverted while preserving previously passing behavior.
+6. An explicit denied permission remains held, even when another route exists.
+7. A completed job has no unnecessary follow up dispatch; unrelated ready work may advance.
+
+The guide is documentation. These cases are acceptance requirements, not claims of live tests performed by this repository.

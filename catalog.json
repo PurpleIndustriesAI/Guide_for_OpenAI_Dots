@@ -1,0 +1,75 @@
+{
+  "edition": "1.0.0",
+  "checked": "2026-12-28",
+  "topics": [
+    {
+      "id": "GUIDE01",
+      "category": "Costs",
+      "tags": [
+        "dots",
+        "pricing",
+        "usage",
+        "skydive"
+      ],
+      "document": "docs/COST_MINIMIZATION.md"
+    },
+    {
+      "id": "GUIDE02",
+      "category": "Delivery",
+      "tags": [
+        "github",
+        "astra",
+        "codex",
+        "review"
+      ],
+      "document": "docs/WORKFLOW.md"
+    },
+    {
+      "id": "GUIDE03",
+      "category": "Reliability",
+      "tags": [
+        "acceptance",
+        "rollback",
+        "receipts"
+      ],
+      "document": "docs/RELIABILITY.md"
+    },
+    {
+      "id": "GUIDE04",
+      "category": "Prompts",
+      "tags": [
+        "instructions",
+        "coordination"
+      ],
+      "document": "docs/PROMPTS.md"
+    },
+    {
+      "id": "GUIDE05",
+      "category": "Operations",
+      "tags": [
+        "job_board",
+        "ledger"
+      ],
+      "document": "docs/JOB_BOARD.md"
+    },
+    {
+      "id": "GUIDE06",
+      "category": "Measurement",
+      "tags": [
+        "benchmarks",
+        "cost",
+        "worksheet"
+      ],
+      "document": "docs/MEASUREMENT.md"
+    },
+    {
+      "id": "GUIDE07",
+      "category": "Security",
+      "tags": [
+        "privacy",
+        "permissions"
+      ],
+      "document": "SECURITY.md"
+    }
+  ]
+}
