@@ -16,12 +16,14 @@ OpenAI states that work performed directly by a Dot currently does not reduce th
 | --- | --- |
 | Pricing, usage and Skydive | [Cost and usage](docs/COST_MINIMIZATION.md) |
 | Single request delivery loop, GitHub and review | [Workflow](docs/WORKFLOW.md) |
+| Single deliverable sessions and compact receipts | [Session templates](docs/SINGLE_DELIVERABLE_SESSIONS.md) |
 | Reliability, acceptance and rollback | [Verification](docs/RELIABILITY.md) |
 | Saved Dot instructions and copyable prompts | [Prompts](docs/PROMPTS.md) |
 | Organized job board and generic sample | [Job board](docs/JOB_BOARD.md) |
 | Equal scope cost comparison | [Measurement](docs/MEASUREMENT.md) |
 | Security and privacy | [Security policy](SECURITY.md) |
 | Machine readable topic catalog | [Catalog](catalog.json) |
+| Searchable documentation and visual map | [Wiki](Wiki/Home.md) · [Mind map](Mind_Map.canvas) |
 
 ## Quick start
 

@@ -70,6 +70,19 @@
         "permissions"
       ],
       "document": "SECURITY.md"
+    },
+    {
+      "id": "GUIDE08",
+      "category": "Operations",
+      "tags": [
+        "single_deliverable",
+        "session",
+        "computer_use",
+        "evidence",
+        "receipts",
+        "qwen"
+      ],
+      "document": "docs/SINGLE_DELIVERABLE_SESSIONS.md"
     }
   ]
 }

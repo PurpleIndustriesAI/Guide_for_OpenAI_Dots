@@ -1,0 +1,143 @@
+{
+  "nodes": [
+    {
+      "id": "start",
+      "type": "text",
+      "x": 0,
+      "y": 0,
+      "width": 270,
+      "height": 100,
+      "text": "Verified outcomes and cost minimization"
+    },
+    {
+      "id": "cost",
+      "type": "file",
+      "file": "docs/COST_MINIMIZATION.md",
+      "x": 360,
+      "y": -300,
+      "width": 350,
+      "height": 170
+    },
+    {
+      "id": "workflow",
+      "type": "file",
+      "file": "docs/WORKFLOW.md",
+      "x": 740,
+      "y": -300,
+      "width": 350,
+      "height": 170
+    },
+    {
+      "id": "session",
+      "type": "file",
+      "file": "docs/SINGLE_DELIVERABLE_SESSIONS.md",
+      "x": 360,
+      "y": -90,
+      "width": 350,
+      "height": 170
+    },
+    {
+      "id": "reliability",
+      "type": "file",
+      "file": "docs/RELIABILITY.md",
+      "x": 740,
+      "y": -90,
+      "width": 350,
+      "height": 170
+    },
+    {
+      "id": "prompt",
+      "type": "file",
+      "file": "docs/PROMPTS.md",
+      "x": 360,
+      "y": 120,
+      "width": 350,
+      "height": 170
+    },
+    {
+      "id": "board",
+      "type": "file",
+      "file": "docs/JOB_BOARD.md",
+      "x": 740,
+      "y": 120,
+      "width": 350,
+      "height": 170
+    },
+    {
+      "id": "measure",
+      "type": "file",
+      "file": "docs/MEASUREMENT.md",
+      "x": 360,
+      "y": 330,
+      "width": 350,
+      "height": 170
+    },
+    {
+      "id": "security",
+      "type": "file",
+      "file": "SECURITY.md",
+      "x": 740,
+      "y": 330,
+      "width": 350,
+      "height": 170
+    }
+  ],
+  "edges": [
+    {
+      "id": "to_cost",
+      "fromNode": "start",
+      "fromSide": "right",
+      "toNode": "cost",
+      "toSide": "left"
+    },
+    {
+      "id": "to_workflow",
+      "fromNode": "start",
+      "fromSide": "right",
+      "toNode": "workflow",
+      "toSide": "left"
+    },
+    {
+      "id": "to_session",
+      "fromNode": "start",
+      "fromSide": "right",
+      "toNode": "session",
+      "toSide": "left"
+    },
+    {
+      "id": "to_reliability",
+      "fromNode": "start",
+      "fromSide": "right",
+      "toNode": "reliability",
+      "toSide": "left"
+    },
+    {
+      "id": "to_prompt",
+      "fromNode": "start",
+      "fromSide": "right",
+      "toNode": "prompt",
+      "toSide": "left"
+    },
+    {
+      "id": "to_board",
+      "fromNode": "start",
+      "fromSide": "right",
+      "toNode": "board",
+      "toSide": "left"
+    },
+    {
+      "id": "to_measure",
+      "fromNode": "start",
+      "fromSide": "right",
+      "toNode": "measure",
+      "toSide": "left"
+    },
+    {
+      "id": "to_security",
+      "fromNode": "start",
+      "fromSide": "right",
+      "toNode": "security",
+      "toSide": "left"
+    }
+  ]
+}
