@@ -15,3 +15,9 @@ Setup: customize the placeholders, review with your Dot, and save through suppor
 > Maintain one authoritative job ledger with stable IDs, category, tags, owner, approved scope, current stage, last verified milestone, evidence reference, next step, blocker and next check. Report in my chosen timezone and cadence. Count only newly verified outcomes in each interval. Separate source tests, publication and actual acceptance. Use exact evidence, or mark unknown. Advance the next authorized task; do not repeat uncertain writes or inflate unchanged checks. Respect permissions, budgets and privacy. Report precise blockers and continue independent work.
 
 Choose an appropriate cadence rather than polling continuously. Review the [sample](JOB_BOARD.md).
+
+## Scheduled follow through
+
+> Create or reuse one supported recurring check for [authorized job IDs and objective] at [preferred cadence and timezone]. Confirm the actual saved interval, scope, next run and whether the schedule is active. At every run, reconcile the original worker receipt, advance one useful ready step within scope and budget, then stop when there is no ready work. Send only meaningful verified changes or blockers requiring action. Keep unknown dispatch or delivery on hold pending exact readback. Deduplicate by stable job, attempt and event identity. Do not create new workflows to circumvent cadence, usage, access or approval limits. Pause this check when [completion/expiry condition] is reached, and confirm the actual pause. If unavailable, tell me the supported alternative and what remains manual.
+
+This prompt requests an authorized task; pasted text itself does not prove it was saved. See [Scheduling](SCHEDULING.md).

@@ -1,5 +1,5 @@
 {
-  "edition": "1.0.0",
+  "edition": "1.1.0",
   "checked": "2026-12-28",
   "topics": [
     {
@@ -70,6 +70,39 @@
         "permissions"
       ],
       "document": "SECURITY.md"
+    },
+    {
+      "id": "GUIDE08",
+      "category": "Operations",
+      "tags": [
+        "scheduling",
+        "receipts",
+        "deduplication",
+        "budget",
+        "Qwen4"
+      ],
+      "document": "docs/SCHEDULING.md"
+    },
+    {
+      "id": "GUIDE09",
+      "category": "Knowledge",
+      "tags": [
+        "wiki",
+        "index",
+        "source"
+      ],
+      "document": "docs/LLM_WIKI.md"
+    },
+    {
+      "id": "GUIDE10",
+      "category": "Knowledge",
+      "tags": [
+        "map",
+        "workflow",
+        "acceptance"
+      ],
+      "document": "docs/MIND_MAP.md"
     }
-  ]
+  ],
+  "scheduling_checked": "2026-12-29"
 }

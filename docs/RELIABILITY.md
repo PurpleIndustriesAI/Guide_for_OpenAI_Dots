@@ -37,3 +37,5 @@ Ready → Dispatched → Acknowledged → Running → Candidate → Reviewed →
 7. A completed job has no unnecessary follow up dispatch; unrelated ready work may advance.
 
 The guide is documentation. These cases are acceptance requirements, not claims of live tests performed by this repository.
+
+A scheduled run, unchanged poll or completed task indicator is only a status observation. Use the [scheduling receipt and stop rules](SCHEDULING.md) to distinguish it from verified progress.

@@ -19,6 +19,8 @@ OpenAI states that work performed directly by a Dot currently does not reduce th
 | Reliability, acceptance and rollback | [Verification](docs/RELIABILITY.md) |
 | Saved Dot instructions and copyable prompts | [Prompts](docs/PROMPTS.md) |
 | Organized job board and generic sample | [Job board](docs/JOB_BOARD.md) |
+| Scheduled checks, receipts and productive follow through | [Scheduling](docs/SCHEDULING.md) |
+| Linked reference notes and workflow map | [Knowledge wiki](docs/LLM_WIKI.md) · [Mind map](docs/MIND_MAP.md) |
 | Equal scope cost comparison | [Measurement](docs/MEASUREMENT.md) |
 | Security and privacy | [Security policy](SECURITY.md) |
 | Machine readable topic catalog | [Catalog](catalog.json) |
@@ -31,6 +33,7 @@ OpenAI states that work performed directly by a Dot currently does not reduce th
 4. Pin the GitHub revision. Assign one writer per overlapping change. Require independent review and regression tests.
 5. Use deterministic validation and reserve ChatGPT or Codex tasks for capability gaps. Confirm the meter before delegating.
 6. Reconcile the actual result with the job record. Iterate bounded corrections until the accepted outcome is verified, or report a precise blocker. Continue unrelated authorized work rather than repeatedly polling.
+7. For recurring work, verify the actual saved schedule and inspect the original task receipt. Request useful progress notifications rather than frequent unchanged status messages. The [scheduling guide](docs/SCHEDULING.md) explains what can be measured and when to stop.
 
 ## Subscription reference
 

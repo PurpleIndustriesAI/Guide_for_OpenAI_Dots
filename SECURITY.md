@@ -10,3 +10,5 @@ This is a documentation toolkit. It contains no live credentials, installer, hos
 * Do not retry ambiguous writes without destination readback. Respect permission denials, budget ceilings and platform safeguards.
 * For an issue, share a minimal fictional reproduction and omit sensitive information. Use the supported security reporting option if available.
 * The MIT license covers the original guide and examples, not third party products, marks or linked content.
+
+* Do not publish actual task, schedule, device, account or notification identifiers, raw Activity exports, private repository links or private evidence receipts. Use fictional IDs and aggregate or redacted results in public documentation.

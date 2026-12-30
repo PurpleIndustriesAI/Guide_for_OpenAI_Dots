@@ -32,3 +32,5 @@ New verified releases: 0. Three jobs advanced.
 No completion is claimed from these source or publication stages. The coordinator advances independent ready work and holds only the unavailable dependency.
 
 See [prompts](PROMPTS.md) and [measurement](MEASUREMENT.md).
+
+For recurring reviews and notification deduplication, see [Scheduling](SCHEDULING.md). Keep actual schedule receipts and operational identifiers in the authorized private workspace; the public sample is fictional.
