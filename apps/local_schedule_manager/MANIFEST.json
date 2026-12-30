@@ -1,0 +1,135 @@
+{
+  "author": "Astra / OpenAI assistant; exact served model unavailable",
+  "files": {
+    "README.md": {
+      "bytes": 6400,
+      "git_blob": "dd94e1c823868c274ebefbcfd1c28d95971c0403",
+      "sha256": "8e65c9bb94d339d5eb01a886cfd571222af6a4edd95720c753e8ea2a93d1a441"
+    },
+    "TEST_RECEIPT.json": {
+      "bytes": 1136,
+      "git_blob": "0461e58cee367abcba0955275bc50d6bb0515ed4",
+      "sha256": "77eb5e8e75d8662c072ea4f025748bb4af04818cfb024e406ac1ce10d9634406"
+    },
+    "docs/INDEX.md": {
+      "bytes": 653,
+      "git_blob": "593dce2fc0afee5c2ab0397ccea9618a26245b5e",
+      "sha256": "196eac759be92203729fc2d391b8f0cb85edc3c1ebc21872140a927639be0555"
+    },
+    "docs/MIND_MAP.md": {
+      "bytes": 486,
+      "git_blob": "dbf4a7f4a93cafb1de7bbe82d509fe93819458d0",
+      "sha256": "05ec586a20f3427d4f7f0f58c29310ec174377144bcee04a347720180abdd5fe"
+    },
+    "docs/Provider_Adapter.md": {
+      "bytes": 2920,
+      "git_blob": "912b6a2d20fd76a0fb0658e495b684ef6fddfcb2",
+      "sha256": "2bee5209b93813f7cf73c10ba293a600fb80d016a91af859d8227b4fae3a488f"
+    },
+    "docs/QWEN.md": {
+      "bytes": 885,
+      "git_blob": "6dd74ecebe339bcc17ce24ac732506497d860950",
+      "sha256": "aa933011eb0d5776f8539229d0052a2340fa892c0fd6a21f83d376f7b236f06e"
+    },
+    "docs/WIKI.md": {
+      "bytes": 777,
+      "git_blob": "30bee4ae8498689601ec6bce31c12ab9e41e783f",
+      "sha256": "ac272f475ef4be9cf797ac26c227206cb0bba474fc07d4f75b31fd05fb1b6f11"
+    },
+    "dots_schedule/__init__.py": {
+      "bytes": 96,
+      "git_blob": "de098a748d61a9e8e91fcdd2bd715930f98dacd1",
+      "sha256": "8b9eac5ec3f665460a31ce93ea37491b2146b588ff601c02b612f25d24051cdc"
+    },
+    "dots_schedule/__main__.py": {
+      "bytes": 2803,
+      "git_blob": "a1b9572279f39c4f975609d75fbf0ece0feb6b9e",
+      "sha256": "070abbdbef873abb64c387ad2bd66bd4b80dcd977c7c6d528432a76d8302b595"
+    },
+    "dots_schedule/store.py": {
+      "bytes": 12785,
+      "git_blob": "181b9b774d5a74c94edc1a203494db3a504d5e0f",
+      "sha256": "f336f8aad24d22719c228b4c9e03ecd594cbd4fd51e494c8445140c78143aa21"
+    },
+    "dots_schedule/ui.py": {
+      "bytes": 5664,
+      "git_blob": "76921b66cdb924f73bdb2a02cc8561de4a30f46a",
+      "sha256": "a41295c0212681dc4f5e9e0afa9fcf5f493b1bdb961158d8b3ba76851ed2b1e8"
+    },
+    "tests/test_schedule.py": {
+      "bytes": 7883,
+      "git_blob": "72cab558b043880a6ac9e344c6701e67dc07eb21",
+      "sha256": "8ba78d8e4388aa719b1ac38deb4f282e5741da73c1e3844d0de1fafe206801a1"
+    }
+  },
+  "incremental_delta": {
+    "README.md": {
+      "current": {
+        "bytes": 6400,
+        "git_blob": "dd94e1c823868c274ebefbcfd1c28d95971c0403",
+        "sha256": "8e65c9bb94d339d5eb01a886cfd571222af6a4edd95720c753e8ea2a93d1a441"
+      },
+      "prior": {
+        "bytes": 6269,
+        "git_blob": "dfc077d96d081faa27efb74c430126d38c172db1",
+        "sha256": "fe49c89170b85c62bef9112d365daf1f8d65734bf4b33d4525898c6f5ce8bc46"
+      }
+    },
+    "TEST_RECEIPT.json": {
+      "current": {
+        "bytes": 1136,
+        "git_blob": "0461e58cee367abcba0955275bc50d6bb0515ed4",
+        "sha256": "77eb5e8e75d8662c072ea4f025748bb4af04818cfb024e406ac1ce10d9634406"
+      },
+      "prior": {
+        "bytes": 796,
+        "git_blob": "e39726236966b22640d74865c7949cab9a40176d",
+        "sha256": "372e6c76defb5d2818eb018d6c5ad1657f518d1a068eb54375cb4ad92ec117e4"
+      }
+    },
+    "docs/WIKI.md": {
+      "current": {
+        "bytes": 777,
+        "git_blob": "30bee4ae8498689601ec6bce31c12ab9e41e783f",
+        "sha256": "ac272f475ef4be9cf797ac26c227206cb0bba474fc07d4f75b31fd05fb1b6f11"
+      },
+      "prior": {
+        "bytes": 742,
+        "git_blob": "fa423b66a450fc42b44d73c14511641ff00fb8ba",
+        "sha256": "a9d5404ff38fc00da6f865f7d749a82e323137acfd23720ed9b483a6d468ea93"
+      }
+    },
+    "dots_schedule/store.py": {
+      "current": {
+        "bytes": 12785,
+        "git_blob": "181b9b774d5a74c94edc1a203494db3a504d5e0f",
+        "sha256": "f336f8aad24d22719c228b4c9e03ecd594cbd4fd51e494c8445140c78143aa21"
+      },
+      "prior": {
+        "bytes": 12463,
+        "git_blob": "9faf1bc79d0034644c38e63d1da0b11d77a84e8b",
+        "sha256": "e776740dd5883d0115f1462c2767777fe8e3074f87f11106bc1e0064dea36a5a"
+      }
+    },
+    "tests/test_schedule.py": {
+      "current": {
+        "bytes": 7883,
+        "git_blob": "72cab558b043880a6ac9e344c6701e67dc07eb21",
+        "sha256": "8ba78d8e4388aa719b1ac38deb4f282e5741da73c1e3844d0de1fafe206801a1"
+      },
+      "prior": {
+        "bytes": 6940,
+        "git_blob": "3e97eafb9e31cb27fce610b11bf82a45b12c894d",
+        "sha256": "d5666482da3ddb6e1f9613a61fdc0754370ebbcbba39737df0cce44f1918caf6"
+      }
+    }
+  },
+  "job": "DOTS-SCHEDULE-MANAGER-A2",
+  "native": false,
+  "prior_a1_zip_sha256": "75a23d3f2d026ce8ab2796e40ec706d4f3bdb18b27e9b9fdbc0307643bc76727",
+  "provider": "unavailable_in_local_app",
+  "publication": false,
+  "source_scope": "original standalone local Python source, no existing repository modification",
+  "status": "public_sanitized_source_review_candidate",
+  "test_receipt": "TEST_RECEIPT.json"
+}

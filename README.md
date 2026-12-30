@@ -51,3 +51,7 @@ Direct Dot tasks currently do not draw down the shared allowance; eligibility an
 Sources: [Plus](https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus), [Pro tiers](https://help.openai.com/en/articles/9793128-about-chatgpt-pro-tiers), [Business](https://help.openai.com/en/articles/8792828-chatgpt-business-overview).
 
 All examples are fictional. No account usage, credentials, personal records or machine details are included. This documentation is not an agent installer or an affiliated OpenAI or GitHub product. [MIT license](LICENSE).
+
+## Standalone local schedule manager
+
+[Run the reviewed local schedule manager source](apps/local_schedule_manager/README.md). It manages local schedules and draft handoffs, not external execution. See [Windows fixture acceptance](apps/local_schedule_manager/WINDOWS_ACCEPTANCE.md).

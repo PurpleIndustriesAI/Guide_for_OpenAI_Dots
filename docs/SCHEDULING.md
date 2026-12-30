@@ -61,7 +61,7 @@ Background research may read permitted connected information, but action permiss
 
 ## Optional standalone scheduling interface
 
-A standalone scheduling app can be a useful integration when its supported registration, actual schedule readback, scope and permission, receipt custody and native acceptance have been demonstrated. No verified public app release or installed integration is established by this guide. This is a proposed integration path, not an installer, live scheduler or claim of automatic work. Use the existing supported product controls until an independently reviewed standalone app is actually available.
+The [standalone local schedule manager](../apps/local_schedule_manager/README.md) is available as independently reviewed source. It generates local review cards and manual provider drafts with durable deduplication. No verified public app release of a connected provider integration or installed hosted scheduler is established by this guide. The local Python GUI remains visually unverified, and external delivery is unavailable. Use the existing supported product controls for hosted scheduling.
 
 ## Qwen 4 35B instructions
 

@@ -102,6 +102,17 @@
         "acceptance"
       ],
       "document": "docs/MIND_MAP.md"
+    },
+    {
+      "id": "GUIDE11",
+      "category": "Applications",
+      "tags": [
+        "schedule",
+        "receipts",
+        "privacy",
+        "standalone"
+      ],
+      "document": "apps/local_schedule_manager/README.md"
     }
   ],
   "scheduling_checked": "2026-12-29"
