@@ -1,0 +1,14 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import {fileURLToPath} from 'node:url';
+import {spawnSync} from 'node:child_process';
+import '../data.js';
+import '../setup.js';
+const D=globalThis.GUIDE_DATA,G=globalThis.GuideSetup;
+const root=fileURLToPath(new URL('../',import.meta.url));
+test('generated catalog matches source',()=>assert.deepEqual(D,JSON.parse(fs.readFileSync(root+'data.json','utf8'))));
+test('exact browser and Python plan parity',()=>{for(const name of ['example-config.json','example-schedule.json']){const c=JSON.parse(fs.readFileSync(root+name));const r=spawnSync(process.env.PYTHON||'python3',['-B',root+'setup_dots.py','--config',root+name,'--dry-run'],{encoding:'utf8'});assert.equal(r.status,0);assert.deepEqual(G.plan(c),JSON.parse(r.stdout));}});
+test('all roles and platforms local only',()=>{for(const platform of Object.keys(D.platforms))for(const role of Object.keys(D.roles))assert.equal(G.plan({...D.defaults,platform,role}).status,'local_draft_only');});
+test('invalid schema and schedule held',()=>{for(const c of [{...D.defaults,schema:true},{...D.defaults,client:'desktop_app'},{...D.defaults,extra:'fictional'},{...D.defaults,schedule:{cadence:'minute',time:'09:00',timezone:'UTC',days:1}},{...D.defaults,schedule:{cadence:'daily',time:'09:00',timezone:'UTC',days:true}}])assert.throws(()=>G.plan(c));});
+test('detached schedule draft no activation',()=>{const c={...D.defaults,schedule:{cadence:'weekdays',time:'09:00',timezone:'UTC',days:14}};const p=G.plan(c);c.schedule.days=1;assert.equal(p.schedule_draft.duration_days,14);assert.equal(p.schedule_draft.activation_required,true);});

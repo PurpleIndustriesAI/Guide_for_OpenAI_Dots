@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "product": "Dots Access",
+  "checked": "2026-12-31",
+  "publication_state": "public_release_unverified",
+  "release": null,
+  "compatibility": [],
+  "native_acceptance": "public_release_unverified",
+  "distribution": "no_verified_public_route",
+  "automatic_update": false,
+  "automatic_deregistration": false
+}

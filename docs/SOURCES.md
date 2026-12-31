@@ -30,3 +30,7 @@ Check official sources before making a new claim about availability, usage or pr
 Contributions: preserve earlier verified source material, update navigation and catalog, run the guide tests, and review every changed link and factual claim. Use the privacy test and manually inspect the exact public diff for credentials, accounts, private paths, personal details or hidden data. Do not publish a user's original prompt or screenshots without explicit authorization and a privacy review.
 
 Source author for the quality revision: Astra, exact served model revision unavailable. This is not a measurement of a live Dot or a certification by OpenAI.
+
+## Setup companion references
+
+[Official Dots setup entry](https://chatgpt.com/dots), [getting started walkthrough](https://learn.chatgpt.com/docs/dots/getting-started) and [tasks and memory](https://learn.chatgpt.com/docs/dots/tasks-and-memory) reviewed December 31, 2026. The setup companion guides these supported interfaces; it does not create an account or configure any permissions.

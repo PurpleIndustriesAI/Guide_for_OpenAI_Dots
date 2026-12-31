@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' file:; style-src 'self' file:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Dots Setup Guide</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="data.js"></script>
+<script defer src="setup.js"></script>
+<script defer src="app.js"></script>
+</head>
+<body>
+<header class="hero">
+ <div class="shell">
+  <p class="eyebrow">INDEPENDENT GUIDE · EDITION 1.0.0</p>
+  <h1>Get your Dot<br>ready for work.</h1>
+  <p class="lead">A one minute offline setup planner. Choose your platform, role and first useful task. Open the official setup only when you are ready.</p>
+  <div class="badges"><span>Local only</span><span>No credentials</span><span>No automatic changes</span></div>
+ </div>
+</header>
+<main class="shell">
+ <section class="card" aria-labelledby="choices">
+  <h2 id="choices">1. Choose your path</h2>
+  <div class="grid">
+   <label>Computer<select id="platform"></select></label>
+   <label>Account role<select id="role"></select></label>
+   <label>Setup interface<select id="client"><option value="desktop_web">Desktop browser</option><option value="desktop_app">ChatGPT desktop app</option></select></label>
+   <label>First task<select id="template"></select></label>
+  </div>
+  <p class="hint" id="platform-note"></p>
+  <label class="toggle"><input type="checkbox" id="schedule"> Prepare a recurring task draft</label>
+  <fieldset id="schedule-fields" hidden>
+   <legend>Optional local draft only</legend>
+   <div class="grid">
+    <label>Cadence<select id="cadence"></select></label>
+    <label>Local time<input type="time" id="time" value="09:00"></label>
+    <label>Time zone<select id="timezone"></select></label>
+    <label>Duration in days<input type="number" min="1" max="90" value="14" id="days"></label>
+   </div>
+   <p class="hint">Select a listed template time zone or choose your own directly in ChatGPT. No schedule is created here.</p>
+  </fieldset>
+ </section>
+ <section class="card" aria-labelledby="checklist">
+  <h2 id="checklist">2. Your checklist</h2>
+  <p id="status" role="status" class="status">Local draft only</p>
+  <ol id="steps"></ol>
+  <div class="draft">
+   <label for="prompt">First task draft</label>
+   <textarea id="prompt" readonly rows="5"></textarea>
+   <button id="copy" type="button">Copy first task</button>
+   <p class="hint" id="copy-status" role="status"></p>
+  </div>
+  <div id="schedule-output" hidden class="draft">
+   <label for="schedule-prompt">Recurring task draft</label>
+   <textarea id="schedule-prompt" readonly rows="7"></textarea>
+   <button id="download" type="button">Download local JSON draft</button>
+   <p class="hint">Review and submit manually only if you want the task. Check the actual saved schedule.</p>
+  </div>
+ </section>
+ <section class="card" aria-labelledby="limits">
+  <h2 id="limits">3. Verify what actually works</h2>
+  <ul id="limitations"></ul>
+  <p>Need support? Use the official references below. This planner cannot check your account or enable features.</p>
+  <nav id="refs" aria-label="Official references"></nav>
+ </section>
+ <noscript><section class="card"><h2>Manual setup</h2><p>JavaScript is unavailable. Open the official setup and follow the prompts. You can also use the optional local Python planner.</p><a href="https://chatgpt.com/dots" rel="noreferrer noopener" target="_blank">Open Dots</a></section></noscript>
+</main>
+<footer class="shell">Independent community companion. Not an official OpenAI product. Sources checked December 31, 2026.</footer>
+</body>
+</html>

@@ -45,3 +45,21 @@ flowchart TD
 ```
 
 Read [getting started](GETTING_STARTED.md), [computers and permissions](COMPUTERS_AND_PERMISSIONS.md) and [troubleshooting](TROUBLESHOOTING.md).
+
+## Offline setup companion
+
+[Offline setup companion](SETUP_RELEASE.md) connects platform and account role, official setup, first task draft, local schedule draft and actual acceptance.
+
+## Companion release evidence
+
+```mermaid
+flowchart TD
+ A[Public release approved] --> B[Exact package and signature evidence]
+ B --> C[Compatible host and actual target acceptance]
+ C --> D[Public compatibility checkpoint]
+ D --> E[Owner controlled update and readback]
+ E --> F[Keep result or documented recovery]
+ B -->|Evidence missing| G[No public package listed]
+```
+
+Read [Dots Access compatibility](DOTS_ACCESS.md). The map describes a release checklist, not an updater.

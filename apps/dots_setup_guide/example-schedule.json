@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "platform": "linux",
+  "role": "personal",
+  "client": "desktop_web",
+  "template": "project_check",
+  "schedule": {
+    "cadence": "weekdays",
+    "time": "09:00",
+    "timezone": "UTC",
+    "days": 14
+  }
+}

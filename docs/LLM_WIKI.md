@@ -31,3 +31,9 @@ Model attribution: retain verified actual model/revision per reported job, mark 
 * [Developer playbook](DEVELOPER_PLAYBOOK.md): scoped work, exact receipts and routine worker qualification.
 * [Troubleshooting](TROUBLESHOOTING.md): actual blocked stage and next action.
 * [Source register](SOURCES.md): dated primary reference links and review scope.
+
+## Offline setup companion
+
+[Offline setup companion](SETUP_RELEASE.md): human and agent paths, strict local configuration, capability manifest, optional local schedule draft. Official setup and activation remain user controlled.
+
+* [Dots Access compatibility](DOTS_ACCESS.md): independent companion public release status, trusted distribution, exact version evidence, verification and rollback.

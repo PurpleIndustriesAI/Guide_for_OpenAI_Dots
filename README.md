@@ -12,9 +12,10 @@ Review the saved task and the first result. Once it works, add another responsib
 
 | I want to… | Read |
 | --- | --- |
-| Set up my Dot and give it a first task | [Getting started](docs/GETTING_STARTED.md) |
+| Set up my Dot and give it a first task | [Getting started](docs/GETTING_STARTED.md) and [offline setup companion](docs/SETUP_RELEASE.md) |
 | Make reminders, handle email drafts or prepare for meetings | [Everyday workflows](docs/EVERYDAY_WORKFLOWS.md) |
 | Connect apps or a computer, sign in safely | [Computers and permissions](docs/COMPUTERS_AND_PERMISSIONS.md) |
+| Check the separate Dots Access companion publication state | [Dots Access compatibility](docs/DOTS_ACCESS.md) |
 | Delegate software work without losing track of it | [Developer playbook](docs/DEVELOPER_PLAYBOOK.md) |
 | Fix a paused task, missing file or approval issue | [Troubleshooting](docs/TROUBLESHOOTING.md) |
 | Understand costs and usage | [Cost and usage](docs/COST_MINIMIZATION.md) |

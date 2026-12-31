@@ -22,11 +22,12 @@ def findings(text):
     out={name for name,pattern in PATTERNS.items() if re.search(pattern,text)}
     for match in URL.finditer(text):
         parsed=urlsplit(match.group().rstrip(".,;"))
-        if parsed.scheme!="https" or parsed.netloc not in ALLOWED_HOSTS or parsed.query:
+        official_entry = parsed.netloc=="chatgpt.com" and parsed.path=="/dots" and not parsed.fragment
+        if parsed.scheme!="https" or (parsed.netloc not in ALLOWED_HOSTS and not official_entry) or parsed.query:
             out.add("unreviewed_url")
     return out
 def public_docs():
-    return [ROOT/"README.md",ROOT/"SECURITY.md",ROOT/"LICENSE",ROOT/"catalog.json",*sorted((ROOT/"docs").glob("*.md")),*sorted((ROOT/"docs").glob("*.csv"))]
+    return [ROOT/"README.md",ROOT/"SECURITY.md",ROOT/"LICENSE",ROOT/"catalog.json",*sorted((ROOT/"docs").glob("*.md")),*sorted((ROOT/"docs").glob("*.csv")),*sorted((ROOT/"docs").glob("*.json"))]
 class GuideChecks(unittest.TestCase):
     def test_public_text_privacy(self):
         for path in public_docs():
@@ -93,7 +94,7 @@ class GuideChecks(unittest.TestCase):
         paths={row["document"] for row in topics}
         for path in (ROOT/"docs").glob("*.md"):
             self.assertIn(str(path.relative_to(ROOT)),paths)
-        self.assertEqual(len(paths),19)
+        self.assertEqual(len(paths),21)
     def test_primary_source_register_has_no_unreviewed_urls(self):
         source=(ROOT/"docs/SOURCES.md").read_text(encoding="utf-8")
         self.assertFalse(findings(source))

@@ -1,5 +1,5 @@
 {
-  "edition": "1.2.0",
+  "edition": "1.3.0",
   "checked": "2026-12-31",
   "topics": [
     {
@@ -200,9 +200,35 @@
         "verification"
       ],
       "document": "docs/SOURCES.md"
+    },
+    {
+      "id": "GUIDE20",
+      "category": "Applications",
+      "tags": [
+        "access",
+        "compatibility",
+        "distribution",
+        "release",
+        "verification"
+      ],
+      "document": "docs/DOTS_ACCESS.md"
+    },
+    {
+      "id": "GUIDE21",
+      "category": "Getting started",
+      "tags": [
+        "offline",
+        "setup",
+        "cross_platform",
+        "human",
+        "agent",
+        "release"
+      ],
+      "document": "docs/SETUP_RELEASE.md"
     }
   ],
   "scheduling_checked": "2026-12-31",
   "project_calendar_checked": "2026-12-31",
-  "request_continuity_checked": "2026-12-31"
+  "request_continuity_checked": "2026-12-31",
+  "setup_companion_version": "1.0.0"
 }
