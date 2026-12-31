@@ -17,6 +17,7 @@ Review the saved task and the first result. Once it works, add another responsib
 | Connect apps or a computer, sign in safely | [Computers and permissions](docs/COMPUTERS_AND_PERMISSIONS.md) |
 | Check the separate Dots Access companion publication state | [Dots Access compatibility](docs/DOTS_ACCESS.md) |
 | Delegate software work without losing track of it | [Developer playbook](docs/DEVELOPER_PLAYBOOK.md) |
+| Correct an unrequested restriction or disclose a material boundary | [Limitations and antifeatures](docs/LIMITATIONS.md) |
 | Fix a paused task, missing file or approval issue | [Troubleshooting](docs/TROUBLESHOOTING.md) |
 | Understand costs and usage | [Cost and usage](docs/COST_MINIMIZATION.md) |
 

@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "scope": "fictional_example_only",
+  "records": [
+    {
+      "id": "LIMIT001",
+      "category": "Export behavior",
+      "tags": [
+        "export",
+        "destination",
+        "acceptance"
+      ],
+      "requested_behavior": "Choose an authorized local export destination.",
+      "actual_behavior": "The fictional exporter always chooses its default folder.",
+      "practical_impact": "The selected destination is ignored.",
+      "classification": "avoidable_unrequested_constraint",
+      "reason": "An unnecessary fixed default overrides a supported selection.",
+      "disclosure": {
+        "label": "Limitation [LIMIT001]: Export selection is currently restricted.",
+        "placement": "affected_view_and_documentation",
+        "style": "bold_red_where_supported",
+        "text_required": true
+      },
+      "source_locator": "example_app/export.py#export_report",
+      "status": "removal_planned",
+      "evidence": {
+        "source_revision": "fictional_revision",
+        "regression_fixture": "DEMO_FIXTURE_01",
+        "native_acceptance": "not_verified"
+      },
+      "next_action": "Restore the authorized destination selection and verify actual export and rollback.",
+      "supported_alternative": "Use an authorized destination after the correction is tested.",
+      "rollback_reference": "DEMO_ROLLBACK_01",
+      "owner": "example_owner",
+      "model": "unknown"
+    },
+    {
+      "id": "LIMIT002",
+      "category": "Authorization",
+      "tags": [
+        "approval",
+        "privacy",
+        "upload"
+      ],
+      "requested_behavior": "Send a reviewed local file to a connected destination.",
+      "actual_behavior": "External upload requires separate authorization.",
+      "practical_impact": "Local preparation is available before upload.",
+      "classification": "necessary_boundary",
+      "reason": "External sharing requires authorization for the actual destination.",
+      "disclosure": {
+        "label": "Limitation [LIMIT002]: External upload requires separate approval.",
+        "placement": "affected_view_and_documentation",
+        "style": "bold_red_where_supported",
+        "text_required": true
+      },
+      "source_locator": "example_app/permissions.py#authorize_upload",
+      "status": "retained_documented",
+      "evidence": {
+        "source_revision": "fictional_revision",
+        "regression_fixture": "DEMO_FIXTURE_02",
+        "native_acceptance": "not_verified"
+      },
+      "next_action": "Retain the protected upload boundary and verify the authorized route.",
+      "supported_alternative": "Prepare and review the file locally, then obtain authorization.",
+      "rollback_reference": "DEMO_ROLLBACK_02",
+      "owner": "example_owner",
+      "model": "unknown"
+    }
+  ]
+}

@@ -46,6 +46,10 @@ flowchart TD
 
 Read [getting started](GETTING_STARTED.md), [computers and permissions](COMPUTERS_AND_PERMISSIONS.md) and [troubleshooting](TROUBLESHOOTING.md).
 
+## Material behavior and limitations
+
+Requested outcome → observed restriction → classify → correct avoidable behavior or retain necessary boundary → disclose with accessible text and stable ID → verify actual target behavior. See [limitations and antifeatures](LIMITATIONS.md).
+
 ## Offline setup companion
 
 [Offline setup companion](SETUP_RELEASE.md) connects platform and account role, official setup, first task draft, local schedule draft and actual acceptance.

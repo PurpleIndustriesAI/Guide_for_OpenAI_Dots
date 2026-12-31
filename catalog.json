@@ -225,6 +225,19 @@
         "release"
       ],
       "document": "docs/SETUP_RELEASE.md"
+    },
+    {
+      "id": "GUIDE22",
+      "category": "Development",
+      "tags": [
+        "limitations",
+        "antifeatures",
+        "accessibility",
+        "acceptance",
+        "privacy",
+        "Qwen4"
+      ],
+      "document": "docs/LIMITATIONS.md"
     }
   ],
   "scheduling_checked": "2026-12-31",

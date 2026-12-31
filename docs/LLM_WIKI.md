@@ -11,6 +11,7 @@ Original guide: independent reference, not an affiliated product or installer. R
 * [Costs and usage](COST_MINIMIZATION.md): direct vs delegated route, separate allowance and budget, current dated references.
 * [Workflow](WORKFLOW.md): one objective, source pin, independent worker, tests, review and actual acceptance.
 * [Reliable receipts](RELIABILITY.md): uncertain effects held pending destination readback.
+* [Limitations and antifeatures](LIMITATIONS.md): requested behavior, necessary boundaries, accessible disclosure, distinct supported alternatives and machine readable register.
 * [Scheduling](SCHEDULING.md): actual saved schedule, stable attempts, meaningful changes, bounded recurring work, explicit stop.
 * [Private project calendar](PROJECT_CALENDAR.md): read only dates, responsibilities, exact receipts and owner privacy.
 * [Request continuity](REQUEST_CONTINUITY.md): long request intake, stable job and attempt identity, receipt reconciliation and attribution.

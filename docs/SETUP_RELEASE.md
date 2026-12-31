@@ -25,6 +25,10 @@ Windows and macOS can use the official desktop app if installed and eligible, or
 
 A personal account, managed workspace member and administrator have different access decisions. Do not change unrelated roles or permissions to solve a missing feature. Actual eligibility depends on the account, plan, region, workspace and rollout. A separate official app connection or computer access has its own permissions, and is not implied by setup. See [workspace controls](https://help.openai.com/en/articles/20001554-managing-dots-in-chatgpt-workspaces) and [computers and apps](https://learn.chatgpt.com/docs/dots/computers-and-apps).
 
+## Material limitations
+
+The companion only prepares local drafts. For any additional supported app or product behavior, keep material limitations as visible, searchable records and verify actual acceptance. See the general [limitations policy](LIMITATIONS.md). This documentation does not change the released offline planner or its integrity roster.
+
 ## Source status
 
 The exact 21 member integrity roster includes all browser runtime and tests. Check against the independently supplied archive digest before extracting; save generated drafts outside the release folder.

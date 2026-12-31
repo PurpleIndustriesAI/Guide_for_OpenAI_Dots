@@ -25,6 +25,7 @@ Ready → Dispatched → Acknowledged → Running → Candidate → Reviewed →
 * Preserve rollback and verify it in a safe fixture.
 * Reconcile duplicate attempts and unknown effects.
 * Record evidence, elapsed time and actual usage surface, or state unknown.
+* Reconcile unrequested restrictions and retained material boundaries against the [limitations register pattern](LIMITATIONS.md); verify actual restored behavior or protected alternative.
 
 ## Synthetic regression cases
 

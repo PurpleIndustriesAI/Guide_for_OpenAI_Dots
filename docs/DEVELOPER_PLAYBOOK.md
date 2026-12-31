@@ -30,6 +30,10 @@ Use one distinct deliverable per session. Continue corrections in that session w
 
 A job is completed only at its agreed acceptance stage. Store separate times for acceptance of work, implementation, testing, publication, installation and verification. Keep earlier failed attempts and exact reasons.
 
+## Requested behavior and material limitations
+
+Review any restriction added beyond the agreed outcome. Correct avoidable unrequested behavior in tested code, retain necessary safeguards, and disclose remaining material limitations in an accessible, searchable register. See [limitations and antifeatures](LIMITATIONS.md).
+
 ## Safe release
 
 Pin and inspect the base. Implement the smallest compatible correction. Review actual errors as well as success. Use the normal authorized repository and release route, verify the exact remote revision and build artifact, and confirm rollback. Deployment and target acceptance need their own receipts; a staged package is not an installed application.
