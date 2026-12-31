@@ -18,6 +18,7 @@ OpenAI states that work performed directly by a Dot currently does not reduce th
 | Single request delivery loop, GitHub and review | [Workflow](docs/WORKFLOW.md) |
 | Reliability, acceptance and rollback | [Verification](docs/RELIABILITY.md) |
 | Saved Dot instructions and copyable prompts | [Prompts](docs/PROMPTS.md) |
+| Long requests and continuity | [Request continuity](docs/REQUEST_CONTINUITY.md) |
 | Organized job board and generic sample | [Job board](docs/JOB_BOARD.md) |
 | Scheduled checks, receipts and productive follow through | [Scheduling](docs/SCHEDULING.md) |
 | Linked reference notes and workflow map | [Knowledge wiki](docs/LLM_WIKI.md) · [Mind map](docs/MIND_MAP.md) |

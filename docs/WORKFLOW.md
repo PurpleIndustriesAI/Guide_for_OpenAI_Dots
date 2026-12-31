@@ -23,3 +23,5 @@ Use separate branches for independent changes. Review against the pinned base, k
 Evaluate any alternative worker or model with known answer fixtures: formatting, exact structured output, source edits, tests, truthful abstention, context recall, failure recovery and authorized tool actions. Compare the same requirements and regressions. Begin with five representative tasks over two sessions and repeat each capability before using it routinely. A standalone benchmark is useful; do not claim superiority without matched trials. Human gates and permission denials remain binding.
 
 See [prompts](PROMPTS.md), [verification](RELIABILITY.md), and [job board](JOB_BOARD.md).
+
+For a long or multi outcome request, first reconcile existing job records and construct the working specification using [request continuity](REQUEST_CONTINUITY.md). Request length is a planning hint, not authority.

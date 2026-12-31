@@ -34,3 +34,5 @@ No completion is claimed from these source or publication stages. The coordinato
 See [prompts](PROMPTS.md) and [measurement](MEASUREMENT.md).
 
 For recurring reviews and notification deduplication, see [Scheduling](SCHEDULING.md). Keep actual schedule receipts and operational identifiers in the authorized private workspace; the public sample is fictional.
+
+For long requests or multiple deliverables, use [request continuity](REQUEST_CONTINUITY.md) to distinguish new work, refinements and duplicates, preserve attempt ownership and reconcile stage receipts during active work.

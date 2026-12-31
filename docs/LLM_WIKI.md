@@ -13,6 +13,7 @@ Original guide: independent reference, not an affiliated product or installer. R
 * [Reliable receipts](RELIABILITY.md): uncertain effects held pending destination readback.
 * [Scheduling](SCHEDULING.md): actual saved schedule, stable attempts, meaningful changes, bounded recurring work, explicit stop.
 * [Private project calendar](PROJECT_CALENDAR.md): read only dates, responsibilities, exact receipts and owner privacy.
+* [Request continuity](REQUEST_CONTINUITY.md): long request intake, stable job and attempt identity, receipt reconciliation and attribution.
 * [Job ledger](JOB_BOARD.md): one canonical record per intended effect and stage evidence.
 * [Prompts](PROMPTS.md): reusable templates, not execution receipts.
 * [Measurement](MEASUREMENT.md): comparable verified outcomes, observed cost and latency.

@@ -70,3 +70,5 @@ Read the matching job and original receipt only. Verify the actual execution sur
 See [copyable prompts](PROMPTS.md), [job board](JOB_BOARD.md), [reliability](RELIABILITY.md) and [measurement](MEASUREMENT.md).
 
 Use a [private project calendar view](PROJECT_CALENDAR.md) to display planned dates and separately verified work stages. This is a projection, not a new scheduler.
+
+Use [request continuity](REQUEST_CONTINUITY.md) for incoming request reconciliation and illustrative first and second checkpoint reviews. A requested reporting cadence does not establish an available schedule.

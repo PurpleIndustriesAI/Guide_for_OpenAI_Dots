@@ -124,8 +124,22 @@
         "receipts"
       ],
       "document": "docs/PROJECT_CALENDAR.md"
+    },
+    {
+      "id": "GUIDE13",
+      "category": "Operations",
+      "tags": [
+        "intake",
+        "continuity",
+        "job_board",
+        "attribution",
+        "receipts",
+        "Qwen4"
+      ],
+      "document": "docs/REQUEST_CONTINUITY.md"
     }
   ],
   "scheduling_checked": "2026-12-29",
-  "project_calendar_checked": "2026-12-31"
+  "project_calendar_checked": "2026-12-31",
+  "request_continuity_checked": "2026-12-31"
 }
