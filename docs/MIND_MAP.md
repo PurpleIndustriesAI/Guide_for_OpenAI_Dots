@@ -26,3 +26,22 @@ Read [scheduling](SCHEDULING.md), [workflow](WORKFLOW.md), [reliability](RELIABI
 See [private project calendar](PROJECT_CALENDAR.md) for owner scoped read only projection.
 
 See [request continuity](REQUEST_CONTINUITY.md) for deduplication and illustrative recurring job reviews.
+
+## Choose a route
+
+```mermaid
+flowchart TD
+  A[Goal] --> B{Needed context}
+  B -->|Public or supplied| C[Direct research]
+  B -->|Connected source| D[Scoped app permission]
+  B -->|Local state| E[Authorized computer task]
+  C --> F[Result and evidence]
+  D --> F
+  E --> F
+  F --> G{Verified?}
+  G -->|Yes| H[Close]
+  G -->|Missing evidence| I[Check original task]
+  I --> F
+```
+
+Read [getting started](GETTING_STARTED.md), [computers and permissions](COMPUTERS_AND_PERMISSIONS.md) and [troubleshooting](TROUBLESHOOTING.md).

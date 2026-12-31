@@ -39,3 +39,7 @@ Ready → Dispatched → Acknowledged → Running → Candidate → Reviewed →
 The guide is documentation. These cases are acceptance requirements, not claims of live tests performed by this repository.
 
 A scheduled run, unchanged poll or completed task indicator is only a status observation. Use the [scheduling receipt and stop rules](SCHEDULING.md) to distinguish it from verified progress.
+
+## Publication, installation and verification
+
+A published artifact exists at an exact destination revision. An installed artifact is present on the intended system. A verified outcome requires a fresh acceptance check through that system’s actual entry point, matching the agreed source and expected result. Track these separately. If installation is blocked, preserve the reviewed artifact and record the real prerequisite; do not report a deployment or silently expand permission.

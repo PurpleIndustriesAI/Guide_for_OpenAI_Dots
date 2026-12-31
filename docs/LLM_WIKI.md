@@ -22,3 +22,12 @@ Original guide: independent reference, not an affiliated product or installer. R
 * [Machine catalog](../catalog.json): stable topic IDs and relative document links.
 
 Model attribution: retain verified actual model/revision per reported job, mark unknown if missing. Public examples remain fictional. A source guide or local test is not a live scheduler, installed app or verified operation.
+
+## Start and verify
+
+* [Getting started](GETTING_STARTED.md): account eligibility and first task.
+* [Everyday workflows](EVERYDAY_WORKFLOWS.md): calendar, inbox, meeting and document examples.
+* [Computers and permissions](COMPUTERS_AND_PERMISSIONS.md): cloud/local identity and secure sign in.
+* [Developer playbook](DEVELOPER_PLAYBOOK.md): scoped work, exact receipts and routine worker qualification.
+* [Troubleshooting](TROUBLESHOOTING.md): actual blocked stage and next action.
+* [Source register](SOURCES.md): dated primary reference links and review scope.

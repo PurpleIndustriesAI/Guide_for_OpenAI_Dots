@@ -1,10 +1,10 @@
 # Cost minimization and current usage
 
-Verified against the official documentation on December 28, 2026. Product terms can change.
+Verified against the official documentation on December 31, 2026. Product terms can change.
 
 ## Direct Dot work: no shared allowance drain
 
-OpenAI currently excludes work a Dot performs itself from the shared ChatGPT and Codex allowance. A separate ChatGPT or Codex task initiated by a Dot does count. Direct supported computer use belongs in the first category only when the Dot itself completes the work. If a session launches another product or service, classify the actual execution route rather than assuming it is exempt.
+OpenAI currently excludes work a Dot performs itself from the shared ChatGPT and Codex allowance. A separate ChatGPT or Codex task initiated by a Dot does count. Direct supported computer use belongs in the first category only when the Dot itself completes the work. The official setup guide explains that local computer work may run in separate Work or Codex tasks; classify those tasks separately. If a session launches another product or service, classify the actual execution route rather than assuming it is exempt.
 
 | Execution route | Shared allowance | Recommended use |
 | --- | --- | --- |
@@ -28,7 +28,7 @@ A zero shared allowance deduction is not zero total cost. The subscription, sepa
 | Business Standard | $25 per seat | $20 per seat | Five hours and weekly |
 | Business Premium | $125 per seat | $100 per seat | Weekly |
 
-Prices exclude any applicable tax. Annual Business rates require annual billing. Pro tiers differ in included weekly allowance and speed availability; no fixed number of completed jobs is promised. Plus may be sufficient for a coordinator focused workflow if available and adequate. Select a higher tier only for actual measured constraints, required features or workspace needs. Never purchase or renew credits without the appropriate spending authorization.
+Prices exclude any applicable tax. Annual Business rates require annual billing. Pro tiers differ in included weekly allowance and speed availability; no fixed number of completed jobs is promised. Plus may be sufficient for a coordinator focused workflow if available and adequate. Select a higher tier only for actual measured constraints, required features or workspace needs. Never purchase or renew credits without the appropriate spending authorization. A prompt or saved instruction is not a technical spending cap: OpenAI says a saved instruction cannot add a confirmation before Codex consumes existing credits. Review credit settings and automatic reload separately. Disabling automatic reload does not prevent use of credits already available.
 
 ## Skydive and speed scaling
 
@@ -41,7 +41,7 @@ Skydive is the permission based desktop assistant, distinct from direct Dot work
 | 15 minutes | 750 | 7,500 |
 | 60 minutes | 3,000 | 30,000 |
 
-These are paid credit examples, not included minutes or US dollar prices. The temporary holiday offer for eligible Plus and Business Standard users grants up to 60 minutes per seven days at Default speed, separately from Codex limits, with gradual rollout and regional restrictions. It ends January 2, 2027 at 10 AM Pacific; a second allocation is unavailable if the first use is less than seven days before expiry.
+These are purchased credit examples, not included minutes or US dollar prices, verified from the current rate card. Background listening counts during ordinary sessions; stop the actual session when finished. The temporary holiday offer for eligible Plus and Business Standard users grants up to 60 minutes per seven days at Default speed, separately from Codex limits, with gradual rollout and regional restrictions. It ends January 2, 2027 at 10 AM Pacific; a second allocation is unavailable if the first use is less than seven days before expiry.
 
 A larger swarm does not provide a guaranteed usage multiplier or unlimited capacity. Split independent tasks, record each execution surface, avoid duplicate work, and compare verified throughput.
 

@@ -1,6 +1,6 @@
 {
-  "edition": "1.1.0",
-  "checked": "2026-12-28",
+  "edition": "1.2.0",
+  "checked": "2026-12-31",
   "topics": [
     {
       "id": "GUIDE01",
@@ -137,9 +137,72 @@
         "Qwen4"
       ],
       "document": "docs/REQUEST_CONTINUITY.md"
+    },
+    {
+      "id": "GUIDE14",
+      "category": "Getting started",
+      "tags": [
+        "setup",
+        "availability",
+        "activity"
+      ],
+      "document": "docs/GETTING_STARTED.md"
+    },
+    {
+      "id": "GUIDE15",
+      "category": "Everyday",
+      "tags": [
+        "calendar",
+        "email",
+        "documents",
+        "reminders"
+      ],
+      "document": "docs/EVERYDAY_WORKFLOWS.md"
+    },
+    {
+      "id": "GUIDE16",
+      "category": "Access",
+      "tags": [
+        "computer",
+        "plugins",
+        "auth",
+        "privacy"
+      ],
+      "document": "docs/COMPUTERS_AND_PERMISSIONS.md"
+    },
+    {
+      "id": "GUIDE17",
+      "category": "Development",
+      "tags": [
+        "github",
+        "codex",
+        "review",
+        "Qwen4"
+      ],
+      "document": "docs/DEVELOPER_PLAYBOOK.md"
+    },
+    {
+      "id": "GUIDE18",
+      "category": "Support",
+      "tags": [
+        "troubleshooting",
+        "receipt",
+        "recovery"
+      ],
+      "document": "docs/TROUBLESHOOTING.md"
+    },
+    {
+      "id": "GUIDE19",
+      "category": "Knowledge",
+      "tags": [
+        "primary_sources",
+        "dates",
+        "verification"
+      ],
+      "document": "docs/SOURCES.md"
     }
   ],
-  "scheduling_checked": "2026-12-29",
+  "scheduling_checked": "2026-12-31",
   "project_calendar_checked": "2026-12-31",
   "request_continuity_checked": "2026-12-31"
 }

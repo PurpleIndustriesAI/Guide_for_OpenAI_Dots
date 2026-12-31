@@ -14,9 +14,15 @@ A Dot can run a reminder or repeated check you request. Inspect its Activity or 
 
 Regular ChatGPT Scheduled tasks are a distinct surface. The current official help page describes eligible paid recurring Chat tasks up to hourly, with scheduling tolerance and separate usage conditions. Do not assume the same interval on every surface. Verify the effective configuration on the actual account instead of promising a 15 or 25 minute reporting interval. A preferred short cadence is a request, not a confirmed capability; if unavailable, select an offered interval or manual checkpoint. Do not stack tasks to defeat service cadence or quota limits.
 
+### Distinct ChatGPT scheduled task limits
+
+As of December 31, the [ChatGPT Scheduled tasks help page](https://help.openai.com/en/articles/10291617-scheduled-tasks-in-chatgpt) lists active limits of 3 for Free and Go, 5 for Plus, 10 for Business and Edu, and 15 for Pro and Enterprise. These figures describe the documented ChatGPT Scheduled task surface, not a separate Dot quota or every account. Free cadence is at most daily; eligible paid recurring Chat tasks can be hourly, with a selected time window that may vary by five minutes and later completion. Supported app event tasks run in Work, require eligible plans and connected Gmail, Slack or GitHub access, and are not available on Free, Go or FedRAMP. Workspace policy may require additional administrative enablement. Project stored files are not accessible to a scheduled task simply because its conversation belongs to the project.
+
+A shared eligible task link contains a snapshot of the title, instructions, schedule and time zone. Review that content before sharing; a recipient creates an independent task using their own permissions and quota. Updating the original does not automatically refresh the snapshot. Deleting a shared link does not stop the original or cancel copies already created. Review the specific task to pause or stop it. A completed silent scheduled Chat run can still consume usage.
+
 An autonomous assistant can make useful progress when authorized work is available. A reminder, wake, enabled setting, completed run or typing state is not proof of uninterrupted execution. Use terminal evidence and timestamps, not a promise that it will never sleep.
 
-Official product references (reviewed during the December 29, 2026 Pacific audit):
+Official product references (reviewed December 31, 2026):
 * [Getting started with your dot](https://help.openai.com/en/articles/20001530-getting-started-with-your-dot)
 * [Scheduled tasks in ChatGPT](https://help.openai.com/en/articles/10291617-scheduled-tasks-in-chatgpt)
 * [Shared usage limits](https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-shared-usage-limits)

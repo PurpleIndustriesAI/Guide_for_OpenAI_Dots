@@ -12,3 +12,7 @@ This is a documentation toolkit. It contains no live credentials, installer, hos
 * The MIT license covers the original guide and examples, not third party products, marks or linked content.
 
 * Do not publish actual task, schedule, device, account or notification identifiers, raw Activity exports, private repository links or private evidence receipts. Use fictional IDs and aggregate or redacted results in public documentation.
+
+## Standalone examples
+
+The local schedule manager is example software that handles local records and draft handoffs. Its source tests do not establish a hosted Dot provider or live scheduled delivery. Never put real task histories, login data, private account identifiers or actual clipboard contents in this public repository.

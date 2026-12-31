@@ -5,7 +5,7 @@ import re
 import unittest
 from urllib.parse import urlsplit
 ROOT = Path(__file__).resolve().parents[1]
-ALLOWED_HOSTS = {"help.openai.com", "developers.openai.com"}
+ALLOWED_HOSTS = {"help.openai.com", "developers.openai.com", "learn.chatgpt.com", "status.openai.com"}
 PATTERNS = {
     "email": r"(?i)\b[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}\b",
     "uuid": r"(?i)\b[0-9a-f]{8}(?:-[0-9a-f]{4}){3}-[0-9a-f]{12}\b",
@@ -53,9 +53,49 @@ class GuideChecks(unittest.TestCase):
         ids=[row["id"] for row in topics]; paths=[row["document"] for row in topics]
         self.assertEqual(len(set(ids)),len(ids)); self.assertEqual(len(set(paths)),len(paths))
         self.assertTrue(all((ROOT/p).resolve().is_relative_to(ROOT) and (ROOT/p).is_file() for p in paths))
-        for name in ("SCHEDULING.md","LLM_WIKI.md","MIND_MAP.md"): self.assertIn("docs/"+name,paths)
+        for name in ("SCHEDULING.md","LLM_WIKI.md","MIND_MAP.md","GETTING_STARTED.md","EVERYDAY_WORKFLOWS.md","COMPUTERS_AND_PERMISSIONS.md","DEVELOPER_PLAYBOOK.md","TROUBLESHOOTING.md","SOURCES.md"): self.assertIn("docs/"+name,paths)
     def test_scheduling_controls_visible(self):
         s=(ROOT/"docs/SCHEDULING.md").read_text()
         for literal in ("A setup acknowledgment does not replace readback","Do not stack tasks","not proof of uninterrupted execution","before any repeat","No verified public app release","separate Dot limits","Qwen 4 35B"):
             with self.subTest(literal=literal):self.assertIn(literal.casefold(),s.casefold())
+    def test_every_catalog_topic_reachable_from_readme(self):
+        targets={row["document"] for row in json.loads((ROOT/"catalog.json").read_text())["topics"]}
+        seen=set();pending=[ROOT/"README.md"]
+        while pending:
+            path=pending.pop()
+            relative=str(path.relative_to(ROOT))
+            if relative in seen:continue
+            seen.add(relative)
+            if path.suffix!=".md":continue
+            for link in LINK.findall(path.read_text(encoding="utf-8")):
+                if link.startswith(("https://","#")):continue
+                target=(path.parent/link.split("#",1)[0]).resolve()
+                self.assertTrue(target.is_relative_to(ROOT) and target.is_file(),str(target.relative_to(ROOT)) if target.is_relative_to(ROOT) else "outside")
+                pending.append(target)
+        self.assertFalse(targets-seen)
+    def test_critical_boundary_guidance(self):
+        expected={
+          "README.md":["not always the final outcome","does not consume the shared"],
+          "docs/GETTING_STARTED.md":["mobile web is not supported","Activity","account and workspace"],
+          "docs/COMPUTERS_AND_PERMISSIONS.md":["does not grant access","separate","not ordinary SMS"],
+          "docs/COST_MINIMIZATION.md":["saved instruction cannot add a confirmation","separate"],
+          "docs/SCHEDULING.md":["3 for Free and Go","5 for Plus","10 for Business and Edu","15 for Pro and Enterprise","snapshot","not automatically"],
+          "docs/DEVELOPER_PLAYBOOK.md":["One writer","exact remote revision","actual model"],
+          "docs/TROUBLESHOOTING.md":["before any repeat","preserve the evidence"],
+          "docs/SOURCES.md":["do not establish","December 31, 2026"],
+        }
+        for name,phrases in expected.items():
+            text=(ROOT/name).read_text(encoding="utf-8").casefold()
+            for phrase in phrases:
+                with self.subTest(name=name,phrase=phrase):self.assertIn(phrase.casefold(),text)
+    def test_catalog_covers_all_top_level_markdown_docs(self):
+        topics=json.loads((ROOT/"catalog.json").read_text())["topics"]
+        paths={row["document"] for row in topics}
+        for path in (ROOT/"docs").glob("*.md"):
+            self.assertIn(str(path.relative_to(ROOT)),paths)
+        self.assertEqual(len(paths),19)
+    def test_primary_source_register_has_no_unreviewed_urls(self):
+        source=(ROOT/"docs/SOURCES.md").read_text(encoding="utf-8")
+        self.assertFalse(findings(source))
+        self.assertGreaterEqual(len(set(URL.findall(source))),15)
 if __name__=="__main__": unittest.main()

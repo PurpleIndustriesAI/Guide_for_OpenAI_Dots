@@ -21,3 +21,7 @@ Choose an appropriate cadence rather than polling continuously. Review the [samp
 > Create or reuse one supported recurring check for [authorized job IDs and objective] at [preferred cadence and timezone]. Confirm the actual saved interval, scope, next run and whether the schedule is active. At every run, reconcile the original worker receipt, advance one useful ready step within scope and budget, then stop when there is no ready work. Send only meaningful verified changes or blockers requiring action. Keep unknown dispatch or delivery on hold pending exact readback. Deduplicate by stable job, attempt and event identity. Do not create new workflows to circumvent cadence, usage, access or approval limits. Pause this check when [completion/expiry condition] is reached, and confirm the actual pause. If unavailable, tell me the supported alternative and what remains manual.
 
 This prompt requests an authorized task; pasted text itself does not prove it was saved. See [Scheduling](SCHEDULING.md).
+
+## A prompt is not a permission
+
+A saved direction guides supported actions; it cannot grant a missing plugin, device or service permission, change the current account entitlement, force a new credit approval or override required human steps. State your intended boundaries, then review the actual controls. See [computers and permissions](COMPUTERS_AND_PERMISSIONS.md).
