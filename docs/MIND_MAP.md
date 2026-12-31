@@ -5,6 +5,9 @@ flowchart TD
  A[Authorized goal] --> B[One job record]
  B --> C[Direct supported work or bounded delegation]
  B --> D[Verified scheduled check]
+ B --> L[Private calendar view]
+ L --> M[Schedule and deadline display only]
+ M --> B
  D --> E[Original attempt and receipt readback]
  C --> E
  E --> F{Actual evidence}
@@ -18,3 +21,5 @@ flowchart TD
 ```
 
 Read [scheduling](SCHEDULING.md), [workflow](WORKFLOW.md), [reliability](RELIABILITY.md), and [knowledge index](LLM_WIKI.md). The diagram is a documentation pattern, not a running service.
+
+See [private project calendar](PROJECT_CALENDAR.md) for owner scoped read only projection.

@@ -68,3 +68,5 @@ The [standalone local schedule manager](../apps/local_schedule_manager/README.md
 Read the matching job and original receipt only. Verify the actual execution surface and current scope. Emit a typed outcome with exact job and attempt identity, observed evidence, current stage, elapsed time basis, uncertainty and next action. Do not invent provider identity, model version, task status, saved schedule or delivery. Never turn a prior acceptance or approved plan into a new external operation. Deduplicate, preserve unknown effects, and advance a bounded independent ready item if available. Use the accepted cadence and budget, not continuous polling. Keep all account, machine and personal identifiers in the appropriate protected local records.
 
 See [copyable prompts](PROMPTS.md), [job board](JOB_BOARD.md), [reliability](RELIABILITY.md) and [measurement](MEASUREMENT.md).
+
+Use a [private project calendar view](PROJECT_CALENDAR.md) to display planned dates and separately verified work stages. This is a projection, not a new scheduler.

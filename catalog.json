@@ -113,7 +113,19 @@
         "standalone"
       ],
       "document": "apps/local_schedule_manager/README.md"
+    },
+    {
+      "id": "GUIDE12",
+      "category": "Operations",
+      "tags": [
+        "calendar",
+        "agenda",
+        "privacy",
+        "receipts"
+      ],
+      "document": "docs/PROJECT_CALENDAR.md"
     }
   ],
-  "scheduling_checked": "2026-12-29"
+  "scheduling_checked": "2026-12-29",
+  "project_calendar_checked": "2026-12-31"
 }

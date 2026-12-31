@@ -12,6 +12,7 @@ Original guide: independent reference, not an affiliated product or installer. R
 * [Workflow](WORKFLOW.md): one objective, source pin, independent worker, tests, review and actual acceptance.
 * [Reliable receipts](RELIABILITY.md): uncertain effects held pending destination readback.
 * [Scheduling](SCHEDULING.md): actual saved schedule, stable attempts, meaningful changes, bounded recurring work, explicit stop.
+* [Private project calendar](PROJECT_CALENDAR.md): read only dates, responsibilities, exact receipts and owner privacy.
 * [Job ledger](JOB_BOARD.md): one canonical record per intended effect and stage evidence.
 * [Prompts](PROMPTS.md): reusable templates, not execution receipts.
 * [Measurement](MEASUREMENT.md): comparable verified outcomes, observed cost and latency.
