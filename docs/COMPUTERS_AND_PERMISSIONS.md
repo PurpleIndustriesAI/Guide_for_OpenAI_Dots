@@ -34,6 +34,6 @@ Use the [privacy FAQ](https://help.openai.com/en/articles/20001529-dots-privacy-
 
 Phone texting is a limited beta for eligible Pro accounts in the United States, Canada and Mexico using iMessage or RCS. It is not ordinary SMS or group messaging; enabling it does not grant access to other text conversations. Texting transport uses a service provider and is not end to end encrypted between you and the Dot. Use the [official setup guide](https://help.openai.com/en/articles/20001530-getting-started-with-your-dot) to check personal availability. Do not treat a messaging connection as device control.
 
-Next: [security](../SECURITY.md), [troubleshooting](TROUBLESHOOTING.md).
+Next: [security](../SECURITY.md), [troubleshooting](TROUBLESHOOTING.md), [computer connection recovery](COMPUTER_CONNECTION_RECOVERY.md).
 
 For the separate independent companion, read [Dots Access compatibility](DOTS_ACCESS.md). The normal OpenAI Dots computer connection does not require it.

@@ -23,7 +23,14 @@ def findings(text):
     for match in URL.finditer(text):
         parsed=urlsplit(match.group().rstrip(".,;"))
         official_entry = parsed.netloc=="chatgpt.com" and parsed.path=="/dots" and not parsed.fragment
-        if parsed.scheme!="https" or (parsed.netloc not in ALLOWED_HOSTS and not official_entry) or parsed.query:
+        official_windows = (parsed.netloc=="learn.microsoft.com"
+                            and parsed.path in {
+                                "/en-us/windows/win32/api/shobjidl_core/nf-shobjidl_core-iapplicationactivationmanager-activateapplication",
+                                "/en-us/windows/win32/api/winuser/nf-winuser-windowfrompoint",
+                                "/en-us/windows/win32/api/uiautomationclient/nf-uiautomationclient-iuiautomation-elementfrompoint",
+                            }
+                            and not parsed.fragment)
+        if parsed.scheme!="https" or (parsed.netloc not in ALLOWED_HOSTS and not official_entry and not official_windows) or parsed.query:
             out.add("unreviewed_url")
     return out
 def public_docs():
@@ -94,7 +101,7 @@ class GuideChecks(unittest.TestCase):
         paths={row["document"] for row in topics}
         for path in (ROOT/"docs").glob("*.md"):
             self.assertIn(str(path.relative_to(ROOT)),paths)
-        self.assertEqual(len(paths),22)
+        self.assertEqual(len(paths),23)
     def test_primary_source_register_has_no_unreviewed_urls(self):
         source=(ROOT/"docs/SOURCES.md").read_text(encoding="utf-8")
         self.assertFalse(findings(source))

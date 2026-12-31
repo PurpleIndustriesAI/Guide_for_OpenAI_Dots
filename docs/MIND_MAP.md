@@ -67,3 +67,28 @@ flowchart TD
 ```
 
 Read [Dots Access compatibility](DOTS_ACCESS.md). The map describes a release checklist, not an updater.
+
+
+## Computer connection recovery
+
+```mermaid
+flowchart TD
+ R[Dot access unavailable] --> H{Exact computer verified?}
+ H -->|No| U[Owner checks computer]
+ H -->|Yes| A{Intended app and owner consent confirmed?}
+ A -->|No| U
+ A -->|Yes| X[Graceful exit and verify full exit]
+ X -->|Unknown| U
+ X -->|Verified| T{Current launcher hit verified?}
+ T -->|Conflicting| U
+ T -->|Verified| O[One approved reopen attempt]
+ O --> P{Intended app instance verified?}
+ P -->|No| S
+ P -->|Yes| C{Existing Dot connection restored?}
+ C -->|No| S[Stop and report exact connection stage]
+ C -->|Yes| V[Harmless scoped read]
+ V -->|Verified| J[Resume original job after reconciliation]
+ V -->|Unknown| S
+```
+
+Read [computer connection recovery](COMPUTER_CONNECTION_RECOVERY.md). This is a checklist, not automatic remote control.

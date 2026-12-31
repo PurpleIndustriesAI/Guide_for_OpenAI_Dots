@@ -17,7 +17,7 @@ Read the [public compatibility record](dots_access_compatibility.json) for the c
 3. Review app connections and action permissions in the supported interface. Account access, local device permission and action approval are distinct. See the [privacy and controls FAQ](https://help.openai.com/en/articles/20001529-dots-privacy-security-and-safety-faqs).
 4. Ask for a harmless read of the intended resource and confirm the actual result and source. A connection badge, saved login or an available tool description is not proof of execution.
 
-Existing authorized installations should use their maintainer's documented distribution and recovery instructions. Where no verified public download is listed, leave the current installation unchanged and ask the maintainer for the appropriate release information. Do not install an unknown package, replace the provider, remove an existing registration or copy credentials to make a status check pass.
+Existing authorized installations should use their maintainer's documented distribution and recovery instructions. For the ordinary Dot computer connection, follow [computer connection recovery](COMPUTER_CONNECTION_RECOVERY.md); independent remote access is optional. Where no verified public download is listed, leave the current installation unchanged and ask the maintainer for the appropriate release information. Do not install an unknown package, replace the provider, remove an existing registration or copy credentials to make a status check pass.
 
 ## Before publishing any companion release
 

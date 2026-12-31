@@ -238,6 +238,20 @@
         "Qwen4"
       ],
       "document": "docs/LIMITATIONS.md"
+    },
+    {
+      "id": "GUIDE23",
+      "category": "Reliability",
+      "tags": [
+        "computer",
+        "connection",
+        "recovery",
+        "identity",
+        "verification",
+        "security",
+        "ui_target"
+      ],
+      "document": "docs/COMPUTER_CONNECTION_RECOVERY.md"
     }
   ],
   "scheduling_checked": "2026-12-31",

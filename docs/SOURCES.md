@@ -23,6 +23,10 @@ Checked December 31, 2026. The guide is independent documentation. These officia
 | [Scheduled tasks](https://help.openai.com/en/articles/10291617-scheduled-tasks-in-chatgpt) | Active limits, cadence, eligible events, task copies and permissions |
 | [OpenAI status](https://status.openai.com/) | Service status reference, not an account diagnosis |
 
+The [computer connection recovery checklist](COMPUTER_CONNECTION_RECOVERY.md) uses the official computer availability, connection and approval boundaries. Its graceful restart sequence is independent guidance, not a documented product restart feature. The [Microsoft packaged application activation reference](https://learn.microsoft.com/en-us/windows/win32/api/shobjidl_core/nf-shobjidl_core-iapplicationactivationmanager-activateapplication) was checked December 31, 2026 for general session and activation return semantics, not for evidence of a particular ChatGPT installation.
+
+The exact [native window point reference](https://learn.microsoft.com/en-us/windows/win32/api/winuser/nf-winuser-windowfrompoint) and [accessibility element point reference](https://learn.microsoft.com/en-us/windows/win32/api/uiautomationclient/nf-uiautomationclient-iuiautomation-elementfrompoint) were checked December 31, 2026 for the distinct observation interfaces. Neither constitutes verification of an actual click or launch.
+
 ## How to maintain this guide
 
 Check official sources before making a new claim about availability, usage or pricing. Date the fact and label time limited offers as such. Do not infer that a feature works on every device or account. Record actual source or runtime tests separately, and keep unknowns explicitly unknown.

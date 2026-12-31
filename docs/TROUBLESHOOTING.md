@@ -13,7 +13,7 @@ Find the actual problem first. Preserve the original task and check the current 
 | Cannot find Dots | Account, workspace, eligible plan, region, app version | Try desktop web and the official setup guide |
 | Task stopped | Original task in Activity, pending sign in, approval or connection | Resolve the specific request and resume that task |
 | Missing file | Original task and source computer or cloud workspace | Open that location, verify the file or ask for a supported attachment |
-| Local computer offline | Desktop app open and computer online | Reconnect through its existing authorized access; do not assume cloud has local files |
+| Dot cannot access local computer | Distinguish actual host availability, client state and Dot connection | Follow [computer connection recovery](COMPUTER_CONNECTION_RECOVERY.md); do not assume cloud has local files |
 | Sign in blocked | Correct website, session, private sign in or takeover offered | Complete supported sign in and return control, or report unavailable route |
 | Approved but still held | Separate app permissions, workspace rules, owner step | Review the exact pending request rather than granting unrelated permissions |
 | Scheduled result absent | Saved schedule, time zone, pause state, notifications | Correct the existing schedule; avoid duplicate reminders |

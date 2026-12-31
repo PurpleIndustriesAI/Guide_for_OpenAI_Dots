@@ -31,6 +31,7 @@ Model attribution: retain verified actual model/revision per reported job, mark 
 * [Computers and permissions](COMPUTERS_AND_PERMISSIONS.md): cloud/local identity and secure sign in.
 * [Developer playbook](DEVELOPER_PLAYBOOK.md): scoped work, exact receipts and routine worker qualification.
 * [Troubleshooting](TROUBLESHOOTING.md): actual blocked stage and next action.
+* [Computer connection recovery](COMPUTER_CONNECTION_RECOVERY.md): distinguish the host, desktop app, Dot connection and verified task result; one approved graceful restart with independent readback, hold conflicting launcher or overlay observations and reconcile a missing launch result.
 * [Source register](SOURCES.md): dated primary reference links and review scope.
 
 ## Offline setup companion

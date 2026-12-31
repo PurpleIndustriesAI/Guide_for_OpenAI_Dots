@@ -9,6 +9,7 @@ A dispatch receipt, scheduled check or worker message is not proof of completion
 | Competing writers | Hold overlapping changes; reconcile ownership and revision before resuming. |
 | Candidate tested but live result stale | Verify the approved release identity and fresh observable behavior. |
 | Missing permission | Hold the action and ask for the exact prerequisite. |
+| Dot connection unavailable | Follow [computer connection recovery](COMPUTER_CONNECTION_RECOVERY.md); preserve original task custody and verify actual reconnection separately. |
 | Repeated unchanged status | Track check time separately from meaningful progress; escalate once with evidence and a next decision. |
 | Regression detected | Preserve evidence and restore the approved prior version using the agreed rollback, then retest. |
 
