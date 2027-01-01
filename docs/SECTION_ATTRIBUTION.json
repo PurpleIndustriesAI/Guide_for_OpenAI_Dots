@@ -1283,7 +1283,7 @@
       "sections": [
         {
           "section": "Where Dots works well, and where it needs work",
-          "writer": "Astra source worker; exact served model unavailable"
+          "writer": "Orion, OpenAI assistant; exact served model unavailable"
         },
         {
           "section": "Context and usage",
@@ -1291,10 +1291,14 @@
         },
         {
           "section": "A repeatable improvement loop",
-          "writer": "Astra source worker; exact served model unavailable"
+          "writer": "Orion, OpenAI assistant; exact served model unavailable"
+        },
+        {
+          "section": "Instructions for AI agents",
+          "writer": "Orion, OpenAI assistant; exact served model unavailable"
         }
       ],
-      "verification": "Documentation and local fixture checks; no live action implied.",
+      "verification": "Documentation source and diagram checks by Orion; model version unavailable.",
       "actual_workers": [
         {
           "scope": "Original owner observations and product evaluation",

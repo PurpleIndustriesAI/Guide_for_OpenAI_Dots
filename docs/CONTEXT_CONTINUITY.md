@@ -8,7 +8,7 @@ status: documentation
 
 Have you ever returned to a long AI conversation and found that it forgot a decision you made? This page explains how to keep a project moving even when the conversation changes. A saved job record lets you and the Dot recover the last result, open problem and next step without starting again.
 
-Author: Astra, OpenAI assistant; exact served model revision unavailable. This is a generic documentation pattern, not a product telemetry feature or a guarantee that context can be measured on any account.
+The guide shows how to recover your work and what you can do when exact context measurements are unavailable.
 
 ## What compaction feels like
 

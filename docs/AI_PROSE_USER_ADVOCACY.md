@@ -49,6 +49,7 @@ An AI sometimes writes a useful explanation, then appends a sentence meant to co
 | Report actual context telemetry only when it is exposed. | The remaining context may not be visible in your app. |
 | Do not infer billing from a successful computer operation. | Check your usage dashboard to see how much of your plan allowance is left. |
 | This is not a guarantee of unlimited usage, free compute, local computer control, or availability on every plan. | Each plan has its own limits and available features. |
+| Source checks are documentation checks, not native deployment. | Documentation checks passed. (For a documentation project, there is no reason to mention deploying software.) |
 
 Reader instructions explain how a person can achieve a result. Agent instructions define how the AI should behave. Keep the second kind in a clearly named section after the explanation, or in a linked technical page. A necessary limitation can be explained once in natural language beside the relevant feature.
 

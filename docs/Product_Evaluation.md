@@ -16,13 +16,13 @@ Dots can help you look after projects rather than just answer one question at a 
 
 Dots is useful because it can take responsibility for research, preparation and follow through, including work that continues between messages. In repeated owner reported use, however, long conversations have lost important context, task coordination has been uneven, and replies have sometimes sounded mechanical. These are experience reports, not measured product wide failure rates or a published context capacity.
 
-A useful response should sound like a person: lead with the outcome, name the actual blocker if there is one, and avoid repeating boilerplate. A restriction that adds friction without serving the requested goal should be investigated and corrected when supported. Necessary approval, privacy, account security and permissions remain in place. A more capable assistant makes those boundaries clear rather than attempting to bypass them.
+The best replies tell you what happened and what you need to do next. Generic warnings and repeated explanations can make a simple task feel much harder than it is. Some actions need your permission, especially when they involve account security or another person. Necessary approval steps should be easy to understand.
 
-The quickest improvement is to give the assistant a durable job record, a small set of clear instructions, and an independent way to verify results. When a conversation compacts, retrieve the existing record and resume the original attempt. When something genuinely needs a later check, use a supported schedule or an authorized local reminder, rather than expecting the model to remember on its own. The record and reminder are complementary, not competing schedulers.
+A saved job list helps the Dot stay on track. When a conversation gets too long, the Dot can look up the last result and continue. Reminders help it return to unfinished work without making you explain the same issue again.
 
-For software work, independent cloud research and review, a qualified local worker, and a supported computer adapter can share the same goal and evidence. Model choice, available context, enabled tools, account limits, computer availability and permissions determine what each route can actually do. A smaller local model such as Qwen 4 35B benefits from short typed requests, deterministic steps and precise readback. It still needs qualification for the intended action. Astra workers can research or review when available. Codex or another qualified worker may implement and test on the intended device with authorized tools. The Dot can perform direct supported checks when they meet the actual acceptance requirements. These worker labels illustrate responsibility allocation, not guaranteed model access or cost. A worker report is not completion until the effect is verified.
+For software work, the Dot can test an app and coordinate other AI tools. Astra can investigate and patch the code. Codex can install it on your computer. A smaller local model such as Qwen 4 35B can take on routine work once it has passed the relevant tests. You can see exactly how this works in the [repeatable workflow](WORKFLOW.md).
 
-Measure the same task before and after a correction: successful outcomes, missed requirements, duplicate effects, time to verified result and resource cost. Keep the original failure, patch the smallest cause, test independently, and repeat only a safe and authorized next step. Unknown effects must be reconciled before another attempt. Do not keep workers busy merely to create activity.
+The easiest way to tell whether the AI improved is to give it the same task before and after a fix. Compare the results, time and cost. Check the actual app rather than relying on a status message.
 
 ## Context and usage
 
@@ -50,21 +50,21 @@ Official references checked December 31, 2026:
 
 ## A repeatable improvement loop
 
-| Stage | Evidence to retain |
+| Step | What happens |
 | --- | --- |
-| Goal and scope | One job ID, target, approval and accepted outcome |
-| Current evidence | Source revision, model, worker, time and original attempt |
-| Correction | Small reviewed source delta, tests and rollback |
-| Delivery | Actual installed artifact or destination receipt |
-| Acceptance | Independent readback of the requested effect |
-| Recovery | Resume the original attempt or hold uncertain effects |
+| Decide what should happen | Describe the goal and how you will know it works. |
+| Find the problem | Test the app and save what went wrong. |
+| Fix it | Ask a worker to change the code and test it. |
+| Install the fix | Put the new version on the computer that will use it. |
+| Check the outcome | Repeat the original test. |
+| Continue | If the problem returns, save the result and repeat the loop. |
 
-For Qwen 4 35B: open the one authorized record; check the existing attempt and destination receipt; select the next supported operation; execute once; compare the actual result; save the correction and exact stage; stop on uncertainty or denial. Do not infer missing permissions, telemetry, model identity or completion. Keep personal context in an authorized private store.
+## Instructions for AI agents
 
-Model attribution: owner observations summarized by Astra, an OpenAI assistant. Exact served model is unavailable. Official documentation is OpenAI source material; diagram and prose are original. Source checks are documentation checks, not native deployment.
+For Qwen 4 35B: read the existing job record, check the previous attempt and actual destination result, and choose one supported next step. Execute it once, compare the result, save evidence and update the stage. If the effect is unclear, check before repeating. Keep personal context in authorized private storage. Preserve necessary approval and security controls.
 
 ## Contributors and verification
 
-Opening and latest wording: Orion, OpenAI assistant; exact served model unavailable. Earlier technical body: Astra source worker; exact served model unavailable. Detailed section attribution is recorded in the [attribution index](SECTION_ATTRIBUTION.json).
+Writing: Orion and Astra (exact model versions unavailable). [Section attribution and verification record](SECTION_ATTRIBUTION.json).
 
-Actual work attribution: Original owner observations and product evaluation by Astra source writer; Astra exact served variant unavailable; SVG revisions and visual check by Orion; Exact served model unavailable.
+Astra summarized the original observations. Orion revised the diagram, checked its appearance and tested the documentation.

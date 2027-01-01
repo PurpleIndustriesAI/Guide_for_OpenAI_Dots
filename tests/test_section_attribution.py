@@ -28,8 +28,8 @@ class Attribution(unittest.TestCase):
     def test_reader_context_prose(self):
         human=(ROOT/"docs/Product_Evaluation.md").read_text().split("## Context and usage",1)[1].split("## A repeatable improvement loop",1)[0]
         prose=(ROOT/"docs/AI_PROSE_USER_ADVOCACY.md").read_text()
-        for leaked in ("Report actual context telemetry only when it is exposed.","Do not infer billing from a successful computer operation."):
-            self.assertNotIn(leaked,human)
+        for leaked in ("Report actual context telemetry only when it is exposed.","Do not infer billing from a successful computer operation.","Source checks are documentation checks, not native deployment."):
+            self.assertNotIn(leaked,(ROOT/"docs/Product_Evaluation.md").read_text())
             self.assertIn(leaked,prose)
         for product in ("Dots","Codex","ChatGPT Classic"):
             self.assertIn(product,human)
