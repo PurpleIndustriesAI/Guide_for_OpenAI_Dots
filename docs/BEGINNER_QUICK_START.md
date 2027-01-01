@@ -2,12 +2,14 @@
 type: guide
 title: Start with ChatGPT, Dots and Codex
 id: GUIDE38
-tags: [beginner, desktop, computer_use, codex, automation, email, discord, simple_english]
+tags: [beginner, desktop, computer_use, codex, automation, email, discord, simple_english, guided_help]
 status: documented_workflow
 ---
 # Start with ChatGPT, Dots and Codex
 
 You do not need to know how to program to use these tools. Start with a task you do often. You can ask for help with a document, a spreadsheet, a website or a small app. Once the basic task works, ask the AI to improve it.
+
+You can ask the AI to help with every step below, including choosing a tool, installing the desktop app, explaining a permission, or fixing an error. Ask it to show you one step at a time and wait until you understand before moving on. If you are not sure how to begin, use [this setup prompt](GETTING_STARTED.md#ask-the-ai-to-guide-you).
 
 ## Table of contents
 
@@ -114,7 +116,7 @@ Start with one task. Check the result, then give the AI useful feedback. When yo
 
 ## For the AI helping a beginner
 
-Use simple words and explain a new tool before asking the person to use it. Show the exact available app menu, not a guessed label. Give one step at a time, the expected result and what to do if the result is different. Use a fictional test before any real email, file move or recurring action. Keep the actual permissions, version, device, model and test result in the job record.
+Use simple words and explain a new tool before asking the person to use it. Show the exact available app menu, not a guessed label. Give one step at a time, the expected result and what to do if the result is different. Use a fictional test before any real email, file move or recurring action. Keep the actual permissions, version, device, model and test result in the job record. Before access is available, give the person instructions they can follow themselves. Explain an approval in plain language and let the person decide.
 
 Sources checked January 1, 2027 UTC. Features depend on plan, region, workspace and current app version. Current plan prices and measured usage are in the [cost guide](COST_MINIMIZATION.md). No real app installation, email or Discord relay was performed for this instructional example. Source writer: Orion, OpenAI assistant, exact served model unavailable.
 

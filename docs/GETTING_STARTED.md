@@ -4,7 +4,7 @@ title: Getting started
 status: documentation
 id: GUIDE14
 category: Getting started
-tags: [setup, availability, activity, desktop_app, website, mobile, device_acceptance]
+tags: [setup, availability, activity, desktop_app, website, mobile, device_acceptance, guided_help]
 ---
 # Getting started
 
@@ -12,6 +12,7 @@ A Dot is a personal assistant that can carry a task forward between conversation
 
 ## Table of contents
 
+* [Ask the AI to guide you](#ask-the-ai-to-guide-you)
 * [Check access](#check-access)
 * [Choose your device](#choose-your-device)
 * [Connect only what the first job needs](#connect-only-what-the-first-job-needs)
@@ -19,11 +20,21 @@ A Dot is a personal assistant that can carry a task forward between conversation
 * [From a task to a responsibility](#from-a-task-to-a-responsibility)
 * [Contributors and verification](#contributors-and-verification)
 
+## Ask the AI to guide you
+
+You can ask ChatGPT or your Dot for help before you have set up anything. Ask it to guide you one step at a time, check what appeared on your screen and explain unfamiliar terms. If you cannot find a menu, ask what to look for in your app version. You can also ask what an approval permits, why it is needed and what happens if you decline. You make the decision.
+
+> I am new to this. Help me set up the tools one step at a time. Tell me what I should see, help me troubleshoot if it is different, and explain any permission before I choose.
+
+If your AI does not have access to the device or app yet, let it explain what you can do yourself. Share only the relevant screen or error, with private details hidden. See [beginner quick start](BEGINNER_QUICK_START.md) and [troubleshooting](TROUBLESHOOTING.md#ask-the-ai-to-help-you-troubleshoot).
+
 ## Check access
 
 On an eligible account, open Dots in a desktop browser or the ChatGPT desktop app. On mobile, use the latest ChatGPT app for iOS or Android; mobile web is not supported. The current availability includes adults on eligible Plus and Pro plans in supported regions, Business Standard and Premium seats, and eligible managed Enterprise, Edu and Healthcare workspaces. Rollout and workspace policy matter. Open the [official setup guide](https://help.openai.com/en/articles/20001530-getting-started-with-your-dot) for the current details. An eligible plan does not guarantee an individual account has a feature yet.
 
 If the entry is missing, check the account and workspace, update the app, and try desktop web. If this is a managed workspace, ask the administrator to check the applicable role. Do not sign out or buy another plan merely to troubleshoot.
+
+If you are unsure which account, app or plan you have, ask the AI to help you check the settings and explain the options before changing anything.
 
 ## Choose your device
 
@@ -37,6 +48,8 @@ The desktop website supports initial Dot setup. It is sufficient for conversatio
 
 [Official computer connection steps](https://learn.chatgpt.com/docs/dots/computers-and-apps) explain local access and revocation. If a target is unavailable, continue eligible independent cloud tasks; do not claim native acceptance from cloud results.
 
+Ask the AI to explain or demonstrate each of these steps before you try it. You can follow along on your own computer even before you allow Computer Use.
+
 ## Connect only what the first job needs
 
 On a new account, finish ordinary account setup first. Confirm the intended account and workspace, then open [Dots](https://chatgpt.com/dots) and follow the official prompts.
@@ -47,6 +60,8 @@ For repository work, follow [GitHub connection and verification](COMPUTERS_AND_P
 
 To save operating instructions, tell the Dot the outcome, scope and evidence you expect. On mobile, open Customize, select Behavior and the Dot if multiple tabs appear, then save the intended instructions. Review the actual saved text. This does not grant device or provider access or change mandatory approvals.
 
+If you are unsure about a plugin or access request, ask the AI to explain the account, requested access, purpose and available alternative before you approve anything.
+
 ## Five minute first task
 
 1. Follow the setup prompts and choose the name if you like.
@@ -54,6 +69,8 @@ To save operating instructions, tell the Dot the outcome, scope and evidence you
 3. State which source to use, the output and the limit. Example: "Compare the three public manuals I supplied. Return a table with links and mark anything you cannot verify. No purchases or account changes."
 4. Follow progress in Activity. Open the specific task to see its status, steps and any request for your input.
 5. Inspect the delivered output and sources. If it is wrong, give the correction in that task rather than starting unrelated duplicate work.
+
+If the first task does not work, ask the AI to help you check the result and fix the problem in the original task before trying another one.
 
 ## From a task to a responsibility
 

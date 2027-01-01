@@ -198,7 +198,8 @@
         "mobile",
         "device_acceptance",
         "author_voice",
-        "table_of_contents"
+        "table_of_contents",
+        "guided_help"
       ],
       "document": "docs/GETTING_STARTED.md"
     },
@@ -253,7 +254,8 @@
         "receipt",
         "recovery",
         "author_voice",
-        "table_of_contents"
+        "table_of_contents",
+        "guided_help"
       ],
       "document": "docs/TROUBLESHOOTING.md"
     },
@@ -574,7 +576,8 @@
         "discord",
         "simple_english",
         "author_voice",
-        "table_of_contents"
+        "table_of_contents",
+        "guided_help"
       ],
       "document": "docs/BEGINNER_QUICK_START.md"
     },
@@ -726,7 +729,8 @@
         "qwen",
         "acceptance",
         "author_voice",
-        "table_of_contents"
+        "table_of_contents",
+        "guided_help"
       ],
       "document": "docs/CAD_MACHINING_LIVE.md"
     },

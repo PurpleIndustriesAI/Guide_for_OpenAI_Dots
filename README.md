@@ -10,6 +10,12 @@ You do not need to read the whole guide yourself first. Copy the link and the pr
 
 Try saying something like: "Help me organize my inbox" or "Fix this app and test it until it works." If your AI cannot open the link, download or attach the relevant guide files instead. An independent fictional inbox exercise successfully found and followed the instructions from the repository link. See [how to load the guide into an AI chat](docs/AI_GUIDE_BOOTSTRAP.md) for the tested example and instructions the AI can use.
 
+**Ask the AI for help at any stage.** You can ask it to walk you through setup, explain unfamiliar words, find the right menu, troubleshoot an error, or explain what a permission would allow before you decide. You do not have to figure it out alone or finish setup before asking for help.
+
+> Guide me through this one step at a time. Explain what I should see after each step, help me if my screen is different, and tell me what any approval means before I decide.
+
+If the AI cannot see your screen, describe what you see or share a screenshot with private information hidden. It can still explain the next step. [Start with the setup guide](docs/GETTING_STARTED.md#ask-the-ai-to-guide-you) or [get help with a problem](docs/TROUBLESHOOTING.md#ask-the-ai-to-help-you-troubleshoot).
+
 ## Help improve this guide
 
 Have a workflow that works well, a confusing step or a useful example? [Contribute to the guide](CONTRIBUTING.md). Share a routine in [Discussions](https://github.com/PurpleIndustriesAI/Guide_for_OpenAI_Dots/discussions), report an issue or send a proposed change from your own fork. I review changes before they merge.
@@ -45,7 +51,7 @@ Check the result. When it works, give the AI another job. You do not need to be 
 | Give AI more independence | [Manual approval versus autonomy](docs/AUTONOMY_AND_APPROVALS.md), [autonomous job applications](docs/AUTONOMOUS_JOB_APPLICATIONS.md), [reminders and scheduling](docs/EXTERNAL_REMINDERS.md), [job board](docs/JOB_BOARD.md), [check memory before asking](docs/MEMORY_FIRST_INTAKE.md) |
 | Build and improve software | [Repeated tests and improvement](#make-your-ai-and-software-better-through-repeated-tests-recursive-harness-improvement), [full workflow](docs/WORKFLOW.md), [Git management](docs/GIT_KNOWLEDGE_STORE.md) |
 | Research and technical discovery | [Deep research playbook](docs/DEEP_RESEARCH_PLAYBOOK.md), [choose a stronger model](docs/MODEL_ROUTING.md#when-your-ai-needs-a-stronger-model) |
-| Design and machining | [Live CAD and 3D modeling](docs/CAD_MACHINING_LIVE.md) |
+| Design and machining | [Live CAD and 3D modeling](docs/CAD_MACHINING_LIVE.md), [work through each step together](docs/CAD_MACHINING_LIVE.md#work-through-each-step-together) |
 | Practical examples | [Voice and app development](#voice-guided-and-autonomous-development-use-cases), [everyday tasks](docs/EVERYDAY_WORKFLOWS.md), [career conversation](docs/CAREER_INTAKE_BY_VOICE.md), [organize documents](docs/DOCUMENT_EVIDENCE_PACKAGES.md) |
 | Cost and usage | [Save usage](#save-usage-and-improve-your-software-recursively), [measured comparison](docs/USAGE_BENCHMARK.md) |
 | Problems and security | [Unrequested restrictions](docs/LIMITATIONS.md), [honest product evaluation](#an-honest-view-of-dots), [troubleshooting](docs/TROUBLESHOOTING.md), [Daybreak](docs/DAYBREAK_TRUSTED_ACCESS.md) |

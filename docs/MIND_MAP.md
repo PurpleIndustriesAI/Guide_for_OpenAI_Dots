@@ -5,6 +5,9 @@ Follow this map from a job you assign to a result you can check. The branches sh
 ```mermaid
 flowchart TD
  A[Authorized goal] --> N[Reconcile request with existing jobs]
+ A --> O[Ask AI for help with setup or any unfamiliar step]
+ O --> P[Explain next step and what to expect]
+ P --> N
  N --> B[One job record]
  B --> C[Direct supported work or bounded delegation]
  B --> D[Verified scheduled check]
@@ -242,7 +245,7 @@ Start with [a guide link and goal in your AI chat](AI_GUIDE_BOOTSTRAP.md), then 
 
 ## Design and engineering
 
-[CAD and machining design](CAD_MACHINING_LIVE.md): voice or chat → exact CAD selection → one reversible sketch change → solid measurements → native source and exchange file readback.
+[CAD and machining design](CAD_MACHINING_LIVE.md): ask the AI to guide setup → voice or chat → exact CAD selection → one reversible sketch change → solid measurements → native source and exchange file readback. Ask for help with any step or approval using [the shared setup prompt](GETTING_STARTED.md#ask-the-ai-to-guide-you).
 
 ## Deep research and model choice
 

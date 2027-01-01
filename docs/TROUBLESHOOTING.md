@@ -4,11 +4,22 @@ title: Troubleshooting
 status: documentation
 id: GUIDE18
 category: Support
-tags: [troubleshooting, receipt, recovery]
+tags: [troubleshooting, receipt, recovery, guided_help]
 ---
 # Troubleshooting
 
 When your Dot gets stuck, start by finding the original task and the reason it stopped. A disconnected computer, expired sign in and unfinished worker job need different fixes. This page helps you recognize the problem without recreating the task or losing progress.
+
+## Table of contents
+
+* [Ask the AI to help you troubleshoot](#ask-the-ai-to-help-you-troubleshoot)
+* [Contributors and verification](#contributors-and-verification)
+
+## Ask the AI to help you troubleshoot
+
+You can ask your AI to explain an error as soon as it appears. You do not need to understand the technical wording first. Tell it what you were trying to do and what happened, or share the relevant screenshot with private details hidden. Ask it to explain what the error means, guide you through one check at a time and tell you what you should see. If a permission is involved, ask what it allows and whether it is required before you decide.
+
+> Help me figure out why this stopped. Explain it in plain English, guide me through each check, and help me verify that the original task can continue without repeating an action that may already have happened.
 
 Find the actual problem first. Preserve the original task and check the current state instead of repeatedly launching it.
 
@@ -36,10 +47,6 @@ Before declaring a routine access or retrieval gap, exhaust distinct reasonable 
 For a routine error, provide a concise receipt: task, expected result, actual result, time, source or version, and exact next step. Exclude secrets and personal data from reports you share outside your account. If a provider incident may be relevant, check [OpenAI status](https://status.openai.com/) before changing account or device settings.
 
 Sources: [official setup and troubleshooting](https://help.openai.com/en/articles/20001530-getting-started-with-your-dot), [privacy FAQ](https://help.openai.com/en/articles/20001529-dots-privacy-security-and-safety-faqs), [shared usage](https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-shared-usage-limits).
-
-## Table of contents
-
-* [Contributors and verification](#contributors-and-verification)
 
 ## Contributors and verification
 

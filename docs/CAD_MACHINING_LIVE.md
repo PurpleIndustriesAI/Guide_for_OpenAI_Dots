@@ -3,7 +3,7 @@ type: guide
 title: Design a part with AI and review it together
 id: GUIDE46
 category: Development
-tags: [cad, machining, 3d_modeling, voice, cursor_context, parametric, sketch, geometry_validation, step, stl, 3mf, qwen, acceptance]
+tags: [cad, machining, 3d_modeling, voice, cursor_context, parametric, sketch, geometry_validation, step, stl, 3mf, qwen, acceptance, guided_help]
 status: documented_workflow_and_arithmetic_fixture
 ---
 # Design a part with AI and review it together
@@ -14,6 +14,7 @@ CAD means computer aided design. A parametric model stores the values and relati
 
 ## Table of contents
 
+* [Work through each step together](#work-through-each-step-together)
 * [Choose a tool](#choose-a-tool)
 * [Show the AI exactly what you mean](#show-the-ai-exactly-what-you-mean)
 * [Try a simple plate together](#try-a-simple-plate-together)
@@ -22,6 +23,14 @@ CAD means computer aided design. A parametric model stores the values and relati
 * [Copy this prompt into your AI chat](#copy-this-prompt-into-your-ai-chat)
 * [Models, access and cost](#models-access-and-cost)
 * [Instructions for the AI and Qwen 4 35B](#instructions-for-the-ai-and-qwen-4-35b)
+
+## Work through each step together
+
+You do not need to know CAD before you start. At any stage, ask the AI to explain what a term means, tell you what to click next, walk through a sketch or help you fix an error. If you have not installed a CAD program, ask for help choosing and setting one up first. If you are asked to connect an app or approve access, ask what that permission allows before you decide.
+
+> I am new to CAD. Walk me through this guide one step at a time. Explain the tools and what I should see, and help me if my screen or result is different. Let me review each change before moving on.
+
+You can follow the directions yourself or let the AI help through an available and approved interface. If it cannot see the app, tell it what is on screen or share a relevant screenshot with private information hidden. See [setting up your AI](GETTING_STARTED.md#ask-the-ai-to-guide-you) and [getting help when something goes wrong](TROUBLESHOOTING.md#ask-the-ai-to-help-you-troubleshoot).
 
 ## Choose a tool
 
@@ -34,6 +43,8 @@ CAD means computer aided design. A parametric model stores the values and relati
 | Ask the AI to interact with the actual design | Approved Computer Use or a documented CAD integration |
 
 [FreeCAD](https://www.freecad.org/features/) documents its parametric geometry, undo history and file formats. [Fusion](https://help.autodesk.com/cloudhelp/ENU/Fusion-Designs/files/TPD-SUPPORTED-FILE-FORMATS.htm) publishes its file support and licensing conditions. Exact features, export options and model availability vary. Use the tool you already have and know, and check the actual project requirements.
+
+If you are unsure which program to choose, ask the AI to compare your options for this part, help you install the one you choose and explain how to open a new design.
 
 ## Show the AI exactly what you mean
 
@@ -48,6 +59,8 @@ A voice conversation can carry your explanation and feedback. Do not assume the 
 
 Official [Computer Use setup](https://learn.chatgpt.com/docs/computer-use), [connect a computer](https://learn.chatgpt.com/docs/dots/computers-and-apps) and [message or call your Dot](https://learn.chatgpt.com/docs/dots/channels) describe supported surfaces and access. See [voice guided app refinement](VOICE_GUIDED_APP_REFINEMENT.md) for a related feedback workflow.
 
+If you are not sure how to select a sketch, face or line, ask the AI to walk you through the selection in the program you are using.
+
 ## Try a simple plate together
 
 This fictional teaching part is a flat practice plate, not a structural, vehicle, machine safety or other critical component. It demonstrates how to make and revise an editable CAD shape. No machine operation is part of the exercise.
@@ -58,6 +71,8 @@ This fictional teaching part is a flat practice plate, not a structural, vehicle
 4. Extrude the closed plate profile to a thickness of 6 mm in the positive Z direction. The holes remain open through the thickness. Recompute the part and inspect the resulting single solid.
 5. Edit only the corner angle from 45 to 30 degrees. Keep the other dimensions unchanged. With the same vertical offset, the new top edge intersection should be about (42.6795, 40). The lower right intersection remains (60, 30). Check the actual sketch dimension and body after recalculation. Some tools display the supplementary angle depending on which line direction you select. The equivalent interior corner angles are 135 and 150 degrees. Confirm the endpoints and acute angle rather than relying on the label alone.
 6. Undo the angle change and confirm the original 45 degree geometry returns. Apply the 30 degree change again and save a new editable version suitable for review.
+
+Ask the AI to guide you through each numbered step, explain what the sketch should look like, and help you check or correct it before moving to the next step.
 
 In Fusion, the Design sketch environment includes a Sketch Dimension command for length, diameter and angle. Edit an existing driving dimension to change the geometry. In FreeCAD, use its parametric sketch and solid feature workflow. Confirm the actual tool version and controls rather than assuming both interfaces use the same menu.
 
@@ -83,6 +98,8 @@ A render can look correct while dimensions are wrong. A solid CAD model defines 
 
 The fixture length tolerance is 0.01 mm, angle tolerance 0.01 degrees and volume check tolerance 0.1 cubic mm. Those are numerical acceptance values for this virtual exercise, not manufacturing tolerances. A real drawing needs purpose, material, actual manufacturing tolerance, finish, fit and inspection requirements chosen by the responsible person.
 
+If a measurement is different from the table, ask the AI to help you find out why and check the corrected model with you.
+
 ## Save an editable design and exchange files
 
 * Save the native design with its feature history, sketch and dimensions. This is the version you can continue editing.
@@ -94,9 +111,11 @@ Official sources: [Fusion export designs](https://help.autodesk.com/cloudhelp/EN
 
 For a machining discussion, the validated design and drawing can become inputs to a separate review of process, materials, fixture clearance, inspection and machine capability. A responsible qualified operator must approve any actual manufacturing setup. CAD checks alone do not certify that a part can be machined or is safe for use. Do not interpret this practice exercise as authorization to run machinery.
 
+If you do not know which file format to choose or how to export it, ask the AI to explain the options, guide you through saving the file and help you reopen it to check the result.
+
 ## Copy this prompt into your AI chat
 
-> Help me design a small practice plate in the CAD program I choose. I may point at geometry while explaining what I want. If you can use the actual CAD app, read back the active design, selected feature, workplane, coordinate system, units and current dimension before changing it. If you cannot observe the selection, ask me to select or name it. Make one reversible change at a time and show the result. Use an editable sketch with the values in the guide. Change the corner angle to 30 degrees, verify all unchanged dimensions, undo once, then apply the same change again. Save the editable design and any supported exchange files I request. Reopen each actual file and check the geometry. Keep the original intact. Record model, tool, measurements, timing and costs. No upload, machine connection or manufacturing operation is included.
+> Help me design a small practice plate in the CAD program I choose. Walk me through any setup or unfamiliar step, explain each tool and approval, and help me troubleshoot if the result is different. I may point at geometry while explaining what I want. If you can use the actual CAD app, read back the active design, selected feature, workplane, coordinate system, units and current dimension before changing it. If you cannot observe the selection, ask me to select or name it. Make one reversible change at a time and show the result. Use an editable sketch with the values in the guide. Change the corner angle to 30 degrees, verify all unchanged dimensions, undo once, then apply the same change again. Save the editable design and any supported exchange files I request. Reopen each actual file and check the geometry. Keep the original intact. Record model, tool, measurements, timing and costs. No upload, machine connection or manufacturing operation is included.
 
 ## Models, access and cost
 
@@ -106,7 +125,11 @@ Direct Dot work, separate ChatGPT or Codex tasks, local compute, CAD licenses an
 
 Keep design drawings, real client work, screenshots and account details private. Share only selected material with authorized tools. Public examples should be fictional and free of identifiable designs and licensing information.
 
+If you are unsure about access, model choice, cost or an unfamiliar approval, ask the AI to explain what is available and what the choice would allow. You can proceed manually while checking the design if an acting interface is unavailable.
+
 ## Instructions for the AI and Qwen 4 35B
+
+Explain each stage in plain language when the person asks. Show the available tool or manual step, the expected result and how to check it. Preserve the person's decision on permissions and keep actual machine operation separate from this practice exercise.
 
 Record one job, selected CAD application and version, model and effort if observed, actual execution route, target document and revision, allowed write scope, units, workplane and origin, coordinate convention, geometry identity, current and expected value, stop condition, and budget.
 

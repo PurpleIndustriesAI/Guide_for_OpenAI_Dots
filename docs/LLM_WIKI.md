@@ -39,6 +39,7 @@ Model attribution: retain verified actual model/revision per reported job, mark 
 
 ## Start and verify
 
+* [Ask for help at any stage](GETTING_STARTED.md#ask-the-ai-to-guide-you): setup, unfamiliar controls, approval explanations, manual steps and troubleshooting.
 * [Getting started](GETTING_STARTED.md): account eligibility, website or desktop app choice, target setup, Android and iOS coordination and first harmless read.
 * [Everyday workflows](EVERYDAY_WORKFLOWS.md): calendar, inbox, meeting and document examples.
 * [Computers and permissions](COMPUTERS_AND_PERMISSIONS.md): cloud and local identity, desktop setup, independent target read, scoped app access and secure sign in.
@@ -149,9 +150,9 @@ Each row has its stable ID and tags. The [machine catalog](../catalog.json) cont
 
 | ID | Guide | Tags |
 | --- | --- | --- |
-| GUIDE14 | [Getting started](GETTING_STARTED.md) | setup, availability, activity, desktop_app, website, mobile, device_acceptance |
+| GUIDE14 | [Getting started](GETTING_STARTED.md) | setup, availability, activity, desktop_app, website, mobile, device_acceptance, guided_help |
 | GUIDE21 | [Offline setup companion](SETUP_RELEASE.md) | offline, setup, cross_platform, human, agent, release |
-| GUIDE38 | [Start with ChatGPT, Dots and Codex](BEGINNER_QUICK_START.md) | beginner, desktop, computer_use, codex, automation, email, discord, simple_english |
+| GUIDE38 | [Start with ChatGPT, Dots and Codex](BEGINNER_QUICK_START.md) | beginner, desktop, computer_use, codex, automation, email, discord, simple_english, guided_help |
 | GUIDE42 | [Talk through your career and build a reusable profile](CAREER_INTAKE_BY_VOICE.md) | voice, employment, career, private_profile, resume, beginner, consent, portable |
 
 ### Knowledge
@@ -208,7 +209,7 @@ Each row has its stable ID and tags. The [machine catalog](../catalog.json) cont
 
 | ID | Guide | Tags |
 | --- | --- | --- |
-| GUIDE18 | [Troubleshooting](TROUBLESHOOTING.md) | troubleshooting, receipt, recovery |
+| GUIDE18 | [Troubleshooting](TROUBLESHOOTING.md) | troubleshooting, receipt, recovery, guided_help |
 
 ### Writing and advocacy
 
@@ -238,7 +239,7 @@ Each row has its stable ID and tags. The [machine catalog](../catalog.json) cont
 
 | ID | Guide | Tags |
 | --- | --- | --- |
-| GUIDE46 | [Design a part with AI and review it together](CAD_MACHINING_LIVE.md) | cad, machining, 3d_modeling, voice, cursor_context, parametric, sketch, geometry_validation, step, stl, 3mf, qwen, acceptance |
+| GUIDE46 | [Design a part with AI and review it together](CAD_MACHINING_LIVE.md) | cad, machining, 3d_modeling, voice, cursor_context, parametric, sketch, geometry_validation, step, stl, 3mf, qwen, acceptance, guided_help |
 
 [Practice plate arithmetic fixture](CAD_PLATE_FIXTURE.json).
 

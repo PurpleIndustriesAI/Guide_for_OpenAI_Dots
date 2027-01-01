@@ -21,7 +21,12 @@
         "model": "GPT 6.2 Chat Thinking (ChatGPT)",
         "status": "revised"
       },
-      "navigation": "linked_page_contents"
+      "navigation": "linked_page_contents",
+      "guided_help_review": {
+        "date": "2027-01-01",
+        "model": "OpenAI assistant in Astra source role; exact served model unavailable",
+        "status": "added_plain_language_and_contextual_help"
+      }
     },
     {
       "path": "SECURITY.md",
@@ -211,7 +216,12 @@
         "model": "GPT 6.2 Chat Thinking (ChatGPT)",
         "status": "revised"
       },
-      "navigation": "linked_page_contents"
+      "navigation": "linked_page_contents",
+      "guided_help_review": {
+        "date": "2027-01-01",
+        "model": "OpenAI assistant in Astra source role; exact served model unavailable",
+        "status": "added_plain_language_and_contextual_help"
+      }
     },
     {
       "path": "docs/CAD_MACHINING_LIVE.md",
@@ -221,7 +231,12 @@
         "model": "GPT 6.2 Chat Thinking (ChatGPT)",
         "status": "revised"
       },
-      "navigation": "linked_page_contents"
+      "navigation": "linked_page_contents",
+      "guided_help_review": {
+        "date": "2027-01-01",
+        "model": "OpenAI assistant in Astra source role; exact served model unavailable",
+        "status": "added_plain_language_and_contextual_help"
+      }
     },
     {
       "path": "docs/CAREER_INTAKE_BY_VOICE.md",
@@ -361,7 +376,12 @@
         "model": "GPT 6.2 Chat Thinking (ChatGPT)",
         "status": "revised"
       },
-      "navigation": "linked_page_contents"
+      "navigation": "linked_page_contents",
+      "guided_help_review": {
+        "date": "2027-01-01",
+        "model": "OpenAI assistant in Astra source role; exact served model unavailable",
+        "status": "added_plain_language_and_contextual_help"
+      }
     },
     {
       "path": "docs/GIT_KNOWLEDGE_STORE.md",
@@ -401,7 +421,12 @@
         "model": "GPT 6.2 Chat Thinking (ChatGPT)",
         "status": "revised"
       },
-      "navigation": "linked_page_contents"
+      "navigation": "linked_page_contents",
+      "guided_help_review": {
+        "date": "2027-01-01",
+        "model": "OpenAI assistant in Astra source role; exact served model unavailable",
+        "status": "added_plain_language_and_contextual_help"
+      }
     },
     {
       "path": "docs/MEASUREMENT.md",
@@ -421,7 +446,12 @@
         "model": "GPT 6.2 Chat Thinking (ChatGPT)",
         "status": "revised"
       },
-      "navigation": "linked_page_contents"
+      "navigation": "linked_page_contents",
+      "guided_help_review": {
+        "date": "2027-01-01",
+        "model": "OpenAI assistant in Astra source role; exact served model unavailable",
+        "status": "added_plain_language_and_contextual_help"
+      }
     },
     {
       "path": "docs/MODEL_ROUTING.md",
@@ -531,7 +561,12 @@
         "model": "GPT 6.2 Chat Thinking (ChatGPT)",
         "status": "revised"
       },
-      "navigation": "linked_page_contents"
+      "navigation": "linked_page_contents",
+      "guided_help_review": {
+        "date": "2027-01-01",
+        "model": "OpenAI assistant in Astra source role; exact served model unavailable",
+        "status": "added_plain_language_and_contextual_help"
+      }
     },
     {
       "path": "docs/USAGE_BENCHMARK.md",

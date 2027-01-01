@@ -107,6 +107,10 @@
         {
           "section": "Memory first intake cross reference and before first question guidance",
           "writer": "OpenAI assistant in Astra source role; exact served model unavailable"
+        },
+        {
+          "section": "Ask for AI help at every stage, including setup, troubleshooting and approval explanations",
+          "writer": "OpenAI assistant in Astra source role; exact served model unavailable"
         }
       ],
       "verification": "Documentation and local fixture checks; no live action implied.",
@@ -612,6 +616,10 @@
         {
           "section": "Table of contents",
           "writer": "GPT 6.2 Chat Thinking (ChatGPT)"
+        },
+        {
+          "section": "Ask for AI help at every stage, including setup, troubleshooting and approval explanations",
+          "writer": "OpenAI assistant in Astra source role; exact served model unavailable"
         }
       ],
       "verification": "Documentation and local fixture checks; no live action implied.",
@@ -1177,6 +1185,10 @@
         {
           "section": "Table of contents",
           "writer": "GPT 6.2 Chat Thinking (ChatGPT)"
+        },
+        {
+          "section": "Ask for AI help at every stage, including setup, troubleshooting and approval explanations",
+          "writer": "OpenAI assistant in Astra source role; exact served model unavailable"
         }
       ],
       "verification": "Documentation and local fixture checks; no live action implied.",
@@ -1425,6 +1437,10 @@
         {
           "section": "Memory first intake cross reference and before first question guidance",
           "writer": "OpenAI assistant in Astra source role; exact served model unavailable"
+        },
+        {
+          "section": "Ask for AI help at every stage, including setup, troubleshooting and approval explanations",
+          "writer": "OpenAI assistant in Astra source role; exact served model unavailable"
         }
       ],
       "verification": "Documentation and local fixture checks; no live action implied.",
@@ -1546,6 +1562,10 @@
         },
         {
           "section": "Memory first intake cross reference and before first question guidance",
+          "writer": "OpenAI assistant in Astra source role; exact served model unavailable"
+        },
+        {
+          "section": "Ask for AI help at every stage, including setup, troubleshooting and approval explanations",
           "writer": "OpenAI assistant in Astra source role; exact served model unavailable"
         }
       ],
@@ -1955,6 +1975,10 @@
         },
         {
           "section": "Memory first intake cross reference and before first question guidance",
+          "writer": "OpenAI assistant in Astra source role; exact served model unavailable"
+        },
+        {
+          "section": "Ask for AI help at every stage, including setup, troubleshooting and approval explanations",
           "writer": "OpenAI assistant in Astra source role; exact served model unavailable"
         }
       ],
@@ -2503,6 +2527,10 @@
         {
           "section": "Table of contents",
           "writer": "GPT 6.2 Chat Thinking (ChatGPT)"
+        },
+        {
+          "section": "Ask for AI help at every stage, including setup, troubleshooting and approval explanations",
+          "writer": "OpenAI assistant in Astra source role; exact served model unavailable"
         }
       ],
       "verification": "Official references, fictional arithmetic and documentation checks; no CAD app or fabrication run.",
