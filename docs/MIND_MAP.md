@@ -212,6 +212,10 @@ Start with [a guide link and goal in your AI chat](AI_GUIDE_BOOTSTRAP.md), then 
 
 [Contribute to the guide](../CONTRIBUTING.md): issue or fork → fictional reproduction → evidence and privacy review → owner approval → merge.
 
+## Model and agent routing
+
+[Choose models and work together with agents](MODEL_ROUTING.md): goal → available model and effort → independent tasks → exact source and native tests → observed usage and receipt.
+
 ## Contributors and verification
 
 Opening and latest wording: Orion, OpenAI assistant; exact served model unavailable. Earlier technical body: Original model and exact section author not recorded. Earlier exact authorship could not be established from the available original record. Detailed section attribution is recorded in the [attribution index](SECTION_ATTRIBUTION.json).

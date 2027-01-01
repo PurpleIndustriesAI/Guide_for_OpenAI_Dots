@@ -218,6 +218,12 @@ Each row has its stable ID and tags. The [machine catalog](../catalog.json) cont
 | --- | --- | --- |
 | GUIDE44 | [Help improve the guide](../CONTRIBUTING.md) | contributions, forks, pull_requests, issues, owner_review, privacy, model_attribution, Qwen4 |
 
+### Model and agent routing
+
+| ID | Guide | Tags |
+| --- | --- | --- |
+| GUIDE45 | [Choose models and work together with agents](MODEL_ROUTING.md) | model_selection, reasoning_effort, astra, sol, qwen, swarm, persistent, usage, acceptance |
+
 ## Contributors and verification
 
 Opening and latest wording: Orion, OpenAI assistant; exact served model unavailable. Earlier technical body: Original model and exact section author not recorded. Earlier exact authorship could not be established from the available original record. Detailed section attribution is recorded in the [attribution index](SECTION_ATTRIBUTION.json).

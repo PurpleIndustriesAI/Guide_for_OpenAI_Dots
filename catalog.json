@@ -1,5 +1,5 @@
 {
-  "edition": "1.4.2",
+  "edition": "1.4.3",
   "checked": "2027-01-01",
   "topics": [
     {
@@ -592,6 +592,22 @@
         "Qwen4"
       ],
       "document": "CONTRIBUTING.md"
+    },
+    {
+      "id": "GUIDE45",
+      "category": "Development",
+      "tags": [
+        "model_selection",
+        "reasoning_effort",
+        "astra",
+        "sol",
+        "qwen",
+        "swarm",
+        "persistent",
+        "usage",
+        "acceptance"
+      ],
+      "document": "docs/MODEL_ROUTING.md"
     }
   ],
   "scheduling_checked": "2026-12-31",

@@ -69,6 +69,10 @@ Download the [official desktop app](https://chatgpt.com/download/). Sign in to t
 
 **New to AI?** Start with a document, a small file organizer, an email reply program or a Discord to email relay. You do not need to be a programmer. The [beginner guide](docs/BEGINNER_QUICK_START.md) includes prompts, examples and expected results.
 
+## Choose the right AI model and team
+
+Ask for an available model, reasoning effort or independent workers for your goal. [Choose models, reasoning levels and swarms](docs/MODEL_ROUTING.md) shows how to use Astra, Sol, Persistent mode and local Qwen, and when a simple chat or your Dot is enough.
+
 ## Make your AI and software better through repeated tests (Recursive Harness Improvement)
 
 Improve the instructions and tools around an AI model by checking what works and what fails. This is called recursive harness improvement. Our [Automation Bot Program case study](docs/AUTOMATION_BOT_CASE_STUDY.md) shows real test results from a smaller local AI model, fixes to the tools around it and a new test that passed all eight questions. The case explains how to improve Qwen without changing the model weights or promising a fixed saving.

@@ -12,6 +12,9 @@ Checked December 31, 2026. The guide is independent documentation. These officia
 
 | Reference | Scope checked |
 | --- | --- |
+| [Models](https://learn.chatgpt.com/docs/models) | Available model and reasoning controls; January 1, 2027 |
+| [Developer commands](https://learn.chatgpt.com/docs/developer-commands) | Codex interactive model and goal commands; January 1, 2027 |
+| [Subagents](https://learn.chatgpt.com/docs/agent-configuration/subagents) | Eligible parallel agent routes and usage; January 1, 2027 |
 | [Getting started with your Dot](https://help.openai.com/en/articles/20001530-getting-started-with-your-dot) | Plans, adult eligibility, clients, Activity, connected computer, reminders and texting |
 | [Current ChatGPT desktop transition](https://help.openai.com/en/articles/20001276-moving-to-the-new-chatgpt-desktop-app) | Windows and macOS app selection, Classic transition and desktop versus remote task navigation; refreshed January 1, 2027 |
 | [macOS compatibility](https://help.openai.com/en/articles/9275200-downloading-the-chatgpt-macos-app) | macOS 14 minimum and scheduled Intel support end January 15, 2027; refreshed January 1, 2027 |

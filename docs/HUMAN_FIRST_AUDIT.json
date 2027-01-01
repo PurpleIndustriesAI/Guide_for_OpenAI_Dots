@@ -222,6 +222,10 @@
     {
       "path": "CONTRIBUTING.md",
       "status": "human_intro_improved"
+    },
+    {
+      "path": "docs/MODEL_ROUTING.md",
+      "status": "human_intro_improved"
     }
   ],
   "plain_language_suggestion": "Use ASD Simplified Technical English inspired wording, define tools before instructions and replace unexplained jargon in human sections. Technical references remain precise."

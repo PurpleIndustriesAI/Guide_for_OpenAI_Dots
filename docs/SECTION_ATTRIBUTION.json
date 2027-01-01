@@ -83,6 +83,10 @@
         {
           "section": "Help improve this guide",
           "writer": "OpenAI source assistant; exact served model unavailable"
+        },
+        {
+          "section": "Choose the right AI model and team",
+          "writer": "OpenAI source assistant; exact served model unavailable"
         }
       ],
       "verification": "Documentation and local fixture checks; no live action implied."
@@ -1908,6 +1912,54 @@
         },
         {
           "scope": "Discussion configuration and final documentation checks",
+          "worker": "Orion",
+          "model": "Exact served model unavailable"
+        }
+      ]
+    },
+    {
+      "path": "docs/MODEL_ROUTING.md",
+      "opening_writer": "OpenAI source assistant; exact served model unavailable",
+      "body_writer": "OpenAI source assistant; exact served model unavailable",
+      "sections": [
+        {
+          "section": "Which model should I choose?",
+          "writer": "OpenAI source assistant; Orion reader prose edits; exact served model versions unavailable"
+        },
+        {
+          "section": "A simple job does not need a large team",
+          "writer": "OpenAI source assistant; Orion reader prose edits; exact served model versions unavailable"
+        },
+        {
+          "section": "Change the actual model or effort",
+          "writer": "OpenAI source assistant; Orion reader prose edits; exact served model versions unavailable"
+        },
+        {
+          "section": "Let a small swarm solve a problem",
+          "writer": "OpenAI source assistant; Orion reader prose edits; exact served model versions unavailable"
+        },
+        {
+          "section": "Improve a smaller model carefully",
+          "writer": "OpenAI source assistant; Orion reader prose edits; exact served model versions unavailable"
+        },
+        {
+          "section": "What will the work use?",
+          "writer": "OpenAI source assistant; Orion reader prose edits; exact served model versions unavailable"
+        },
+        {
+          "section": "Instructions for the coordinating AI",
+          "writer": "OpenAI source assistant; Orion reader prose edits; exact served model versions unavailable"
+        }
+      ],
+      "verification": "Official product source retrieval and 120 local documentation checks, independently rerun by Orion.",
+      "actual_workers": [
+        {
+          "scope": "Official source retrieval and guide drafting",
+          "worker": "OpenAI source assistant",
+          "model": "Exact served model unavailable"
+        },
+        {
+          "scope": "Documentation review and local tests",
           "worker": "Orion",
           "model": "Exact served model unavailable"
         }
