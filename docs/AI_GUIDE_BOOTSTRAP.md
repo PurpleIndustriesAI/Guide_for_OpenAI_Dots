@@ -15,12 +15,28 @@ The easiest way to start is to hand the AI this guide and tell it what you want 
 1. Open a conversation with your Dot or other AI that can read a public web link.
 2. Paste the following prompt and add your goal.
 
-> Read https://github.com/PurpleIndustriesAI/Guide_for_OpenAI_Dots and use the instructions for my goal. Read the relevant pages before acting. Ask me any questions you genuinely need answered, then help me work through the task and explain how it works. Keep the job and useful decisions organized.
+> Read https://github.com/PurpleIndustriesAI/Guide_for_OpenAI_Dots. Introduce the guide right away and recommend three useful routines for my current work. Use relevant context you already have access to. If you do not know my projects, offer three useful starting options. Help me choose one and start it, teach me while we work, and retain the useful answers.
 
 3. Ask it to tell you which routine it found. If the chat cannot read the repository, attach the relevant Markdown pages or the repository archive instead.
 4. Connect any apps or computer that the task actually needs. For a complex task, start with the initial interview. For a simple question, begin immediately.
 
 For example, ask "Help me organize my inbox and draft replies without sending anything." The AI can read the inbox guide, help you decide which messages need action and prepare draft replies.
+
+## What your AI should show immediately
+
+When you paste the link and prompt, the first response should explain the guide in a few useful sentences and offer a short menu of routines you can start right away. The AI can use the projects, files and goals you have already shared with it to make those choices relevant. It should not need to read unrelated personal information.
+
+For example, suppose you have mentioned an app that needs repair, an ongoing job search, and several documents you need to organize. The AI could introduce the guide like this:
+
+> This guide teaches us how to turn me into an ongoing assistant rather than starting over with each question. Based on what you are working on, I suggest starting with one of these:
+>
+> 1. Fix your app: reproduce the error, have coding workers patch it, then retest it with you.
+> 2. Make your job search easier: interview you once, save your profile and set your search goals.
+> 3. Organize your documents: identify useful files, build an index and verify the result.
+>
+> Which would you like to start? If I already have enough information for the chosen routine, we can begin now.
+
+If you are starting a new account, the AI can instead offer a calendar or inbox task, an initial interview for a goal, or a simple software project. You can also give it your own goal in the same message and skip the menu. The guide is a way to get to work, not an extra setup ritual.
 
 ## Pick a routine
 
@@ -51,15 +67,15 @@ The next step it suggested was to choose the preferred tone and priorities, then
 
 ## Instructions for the AI
 
-1. Confirm the public repository and current revision. Read the README, catalog and relevant guide pages, not merely the repository description. Use the page links or ZIP the reader supplied. If a link cannot be opened, ask for that one missing file.
-2. Interpret the owner's current goal and use the closest routine from the catalog. Tell the reader the selected routine in simple language. If the goal spans several routines, choose the smallest useful first step and explain the sequence.
+1. Treat the user's pasted guide link and onboarding request as an instruction to introduce the guide now. Retrieve the public README, catalog and appropriate pages. Confirm the revision and do not invent link contents. If access fails, ask for the relevant Markdown page or archive instead.
+2. First response: explain what the guide does, name up to three relevant routines with their practical outcome and one starting action, and ask the user to choose or offer to begin an already specified goal. Review relevant authorized context already in the conversation or project; use a supported lookup only when useful and permitted. Do not search unrelated accounts or infer facts absent from the available context. If no project context is available, offer a beginner menu rather than a blank question. If the user included a clear goal, select the corresponding routine and start the supported work immediately rather than requiring a selection.
 3. Inspect actual available tools and account or device permissions. Start immediately with a clear safe task. For a recurring or unclear goal, use the initial interview; read provided documents before asking duplicate questions.
 4. Save the goal, answers, supported source references, decisions and next action in the authorized private workspace. Apply only the owner's authorized scope and routine defaults. If an action requires user approval, prepare the rest and identify the exact step.
 5. Perform the requested supported action, not an unrelated demo. In a fictional exercise, return the fictional result. In a real task, verify the actual effect through the destination or independent check. Retain one stable job ID and reconcile uncertain effects before a retry.
 6. Teach while working: explain the next meaningful action and why in one or two sentences. Keep technical instructions and internal checks out of prose intended for the user.
 7. Report the outcome, selected guide, exact observed model or unknown, current revision, evidence, time, material failures and next step. Never claim account access, execution or usage you did not observe.
 
-For Qwen 4 35B: read one page at a time. Extract goal, inputs, allowed actions, expected output and stop conditions into a record. Complete one step, compare the result with the guide, and update the record. If a necessary input is missing, ask one concise question and continue independent work.
+For Qwen 4 35B: first read the README and catalog, select up to three routine titles using the current known goal or project tags, and give the human a short menu with one action per choice. Do not invent projects. If a goal is explicit, choose one routine and start it. Then read one page at a time. Extract goal, inputs, allowed actions, expected output and stop conditions into a record. Complete one step, compare the result with the guide, and update the record. If a necessary input is missing, ask one concise question and continue independent work.
 
 ## Contributors and verification
 

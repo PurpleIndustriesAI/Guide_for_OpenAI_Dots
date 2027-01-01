@@ -58,5 +58,12 @@ class Attribution(unittest.TestCase):
         readme=(ROOT/"README.md").read_text()
         self.assertLess(readme.index("## Use this guide directly"),readme.index("## What can you do"))
         self.assertIn("attach the relevant guide files",readme)
+    def test_link_welcome_offers_immediate_contextual_routines(self):
+        boot=(ROOT/"docs/AI_GUIDE_BOOTSTRAP.md").read_text()
+        readme=(ROOT/"README.md").read_text()
+        self.assertIn("Introduce the guide to me now",readme)
+        for v in ("First response: explain what the guide does","up to three relevant routines","If no project context is available","start the supported work immediately","Do not search unrelated accounts"):
+            self.assertIn(v,boot)
+        self.assertIn("Do not invent projects",boot)
 if __name__=="__main__":
     unittest.main()

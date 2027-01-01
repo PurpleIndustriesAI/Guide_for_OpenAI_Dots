@@ -1,5 +1,5 @@
 {
-  "edition": "1.4.1",
+  "edition": "1.4.2",
   "checked": "2027-01-01",
   "topics": [
     {
@@ -572,7 +572,9 @@
         "learning",
         "goal",
         "retrieval",
-        "agent_instructions"
+        "agent_instructions",
+        "welcome",
+        "contextual_recommendations"
       ],
       "document": "docs/AI_GUIDE_BOOTSTRAP.md"
     }

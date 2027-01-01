@@ -1845,6 +1845,10 @@
         {
           "section": "Instructions for the AI",
           "writer": "Orion, OpenAI assistant; exact served model unavailable"
+        },
+        {
+          "section": "What your AI should show immediately",
+          "writer": "Orion, OpenAI assistant; exact served model unavailable"
         }
       ],
       "verification": "Independent fictional inbox exercise and documentation checks.",

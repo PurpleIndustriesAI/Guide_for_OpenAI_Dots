@@ -210,7 +210,7 @@ Each row has its stable ID and tags. The [machine catalog](../catalog.json) cont
 
 | ID | Guide | Tags |
 | --- | --- | --- |
-| GUIDE43 | [Use the guide in your AI chat](AI_GUIDE_BOOTSTRAP.md) | guide_link, onboarding, routines, learning, goal, retrieval, agent_instructions |
+| GUIDE43 | [Use the guide in your AI chat](AI_GUIDE_BOOTSTRAP.md) | guide_link, onboarding, routines, learning, goal, retrieval, agent_instructions, welcome, contextual_recommendations |
 
 ## Contributors and verification
 

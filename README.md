@@ -4,9 +4,9 @@ You can do much more with ChatGPT than ask questions. A Dot is an AI assistant t
 
 ## Use this guide directly in your AI chat
 
-You do not need to read the whole guide yourself first. Copy the link and the prompt below into a conversation with your Dot, ChatGPT, Codex or another AI that can open links. Tell it what you want to accomplish. It can find the relevant instructions, walk you through each step and help you learn while doing the actual work.
+You do not need to read the whole guide yourself first. Copy the link and the prompt below into a conversation with your Dot, ChatGPT, Codex or another AI that can open links. Even if you have not decided what to do yet, ask the AI to introduce the guide and suggest useful routines based on your current projects. It can then walk you through each step and help you learn while doing the actual work.
 
-> Read https://github.com/PurpleIndustriesAI/Guide_for_OpenAI_Dots and follow the guide for the job I describe next. Find the relevant routine, explain it in plain English and help me do it. Interview me for missing information, save the useful context and check the result.
+> Read https://github.com/PurpleIndustriesAI/Guide_for_OpenAI_Dots. Introduce the guide to me now, explain what I can do with it and recommend three useful routines based on my current projects and context. If you do not know my projects yet, show me three good starting options. Help me choose one and start it. Teach me as we go, save useful answers and check the actual result.
 
 Try saying something like: "Help me organize my inbox" or "Fix this app and test it until it works." If your AI cannot open the link, download or attach the relevant guide files instead. An independent fictional inbox exercise successfully found and followed the instructions from the repository link. See [how to load the guide into an AI chat](docs/AI_GUIDE_BOOTSTRAP.md) for the tested example and instructions the AI can use.
 
