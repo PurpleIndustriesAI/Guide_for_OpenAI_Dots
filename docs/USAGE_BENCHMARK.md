@@ -6,6 +6,8 @@ status: initial_measured_observation
 ---
 # Measured Dot, Codex and Classic ChatGPT usage
 
+Is using a Dot to coordinate your software work more economical than doing everything in Codex? We are measuring real work against the visible shared usage meter. The purpose is to show the difference where it can actually be observed, not promise savings that a rounded counter cannot measure.
+
 First paired observation: January 1, 2027 UTC. No private account identifiers, absolute allowance values, credit balance, billing details, local paths or private session identifiers are published. All inputs are fictional.
 
 The purpose is to measure the actual work rather than promise a fixed saving. The account allowance interface displayed rounded percentage points, not a per task bill. The same meter was sampled before and after each run. Other account activity could not be excluded completely, and there was no independent token or per task cost reading. A zero visible change is therefore **not** a finding of zero consumption, unlimited usage, or identical underlying costs.

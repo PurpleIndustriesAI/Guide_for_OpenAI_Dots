@@ -8,6 +8,8 @@ tags: [troubleshooting, receipt, recovery]
 ---
 # Troubleshooting
 
+When your Dot gets stuck, start by finding the original task and the reason it stopped. A disconnected computer, expired sign in and unfinished worker job need different fixes. This page helps you recognize the problem without recreating the task or losing progress.
+
 Find the actual problem first. Preserve the original task and check the current state instead of repeatedly launching it.
 
 | Symptom | What to check | What to do |

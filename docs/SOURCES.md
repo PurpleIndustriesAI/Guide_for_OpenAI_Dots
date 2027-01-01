@@ -6,6 +6,8 @@ status: documentation
 ---
 # Source register
 
+If you want to know where a claim about Dots, pricing or computer access came from, start here. The source register links the original public documentation and records when it was checked.
+
 Checked December 31, 2026. The guide is independent documentation. These official sources establish the public product behavior stated on that date; they do not establish any individual user's access or actual task execution.
 
 | Reference | Scope checked |

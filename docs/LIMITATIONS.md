@@ -6,7 +6,21 @@ status: documentation
 ---
 # Avoid unrequested restrictions and disclose material limitations
 
-Use the requested outcome and agreed acceptance criteria as the design target. Do not quietly add restrictions, disabled controls, forced workflows or hidden prerequisites that the user did not request. This is sometimes called an antifeature. A legitimate boundary for safety, privacy, security, authorization or real compatibility is not itself a defect and must not be removed to improve a completion score.
+## What happens and why you should care
+
+Imagine asking an AI to make a new export button. It builds the button, but quietly decides that you should only be able to export to one folder. You did not ask for that limitation, and it makes the app less useful. This is the kind of unrequested change we call an **antifeature**. The same problem can occur when an AI adds a review screen, changes a default or inserts unnecessary disclaimers into documents.
+
+Sometimes the AI is describing a real requirement, such as a website sign in or permission to access another person's files. That is different from an unwanted product design choice. You should be able to see why a restriction exists, what it changes and what action is available to you.
+
+If your app behaves differently than you requested, ask your Dot:
+
+> Show me the features or restrictions you added beyond my request. Tell me what they do and why they exist. Mark their source code and show me how you will test the correction. Keep required protections working.
+
+You should get a clear comparison of what you asked for and what the current app actually does, with prominent labels beside any significant unexpected behavior.
+
+## Instructions for the agent
+
+Use the requested outcome and agreed acceptance criteria as the design target. Do not quietly add restrictions, disabled controls, forced workflows or hidden prerequisites that the user did not request. A legitimate boundary for safety, privacy, security, authorization or real compatibility is not itself a defect and must not be removed to improve a completion score.
 
 ## Resolve the behavior, not just the warning
 

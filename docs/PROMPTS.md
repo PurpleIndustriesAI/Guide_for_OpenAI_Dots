@@ -8,6 +8,8 @@ status: documentation
 ---
 # Copyable prompts
 
+You can copy a prompt from this page, replace the bracketed details with your goal, and send it to your Dot. Begin with a clear description of what you want and how you will know it worked; the later instructions give the AI the details it needs to act reliably.
+
 ## Single request
 
 > Complete [objective] with [authorized scope], preserving [existing behavior and data]. Success is [observable acceptance tests]. Use direct Dot work and supported tools when feasible; delegate to ChatGPT or Codex only for demonstrated gaps and account for their shared allowance use. Split independent source research, implementation and review among eligible workers when beneficial; assign one writer per overlapping scope. Keep one stable job record per intended effect with tags, pinned revisions, exact evidence, regression tests, rollback and a next action. Return specific failures to the implementer and repeat bounded corrections. Continue independent authorized work while another job is held. Do not create new charges, expand permissions or retry uncertain effects without authorization and readback. Close only verified outcomes; stop at the agreed budget, attempt limit or completion.

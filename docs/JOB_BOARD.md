@@ -8,6 +8,8 @@ status: documentation
 ---
 # Job board and ledger
 
+A job board is your checklist for everything the AI is doing. It answers three questions: what is finished, what is still being worked on, and what needs your attention? Each job gets one permanent record so that repeated reminders and multiple workers do not create copies of the same task.
+
 Use a stable record for every intended effect. Keep attempts and notifications separate.
 
 | Field | Purpose |

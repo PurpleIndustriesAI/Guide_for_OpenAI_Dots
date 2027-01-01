@@ -1,0 +1,191 @@
+{
+  "checked_utc": "2027-01-01T06:07:00Z",
+  "author": "Orion, OpenAI assistant, exact served variant unavailable",
+  "purpose": "Human explanation before procedural instructions. Deliberately technical reference files preserve their audience and published release integrity.",
+  "pages": [
+    {
+      "path": "README.md",
+      "status": "existing_human_intro_retained"
+    },
+    {
+      "path": "SECURITY.md",
+      "status": "human_intro_improved"
+    },
+    {
+      "path": "apps/dots_setup_guide/CHANGELOG.md",
+      "status": "technical_reference_by_design"
+    },
+    {
+      "path": "apps/dots_setup_guide/QWEN.md",
+      "status": "technical_reference_by_design"
+    },
+    {
+      "path": "apps/dots_setup_guide/README.md",
+      "status": "existing_human_intro_retained"
+    },
+    {
+      "path": "apps/local_schedule_manager/README.md",
+      "status": "separate_reminder_expansion_in_progress"
+    },
+    {
+      "path": "apps/local_schedule_manager/WINDOWS_ACCEPTANCE.md",
+      "status": "technical_reference_by_design"
+    },
+    {
+      "path": "apps/local_schedule_manager/docs/INDEX.md",
+      "status": "technical_reference_by_design"
+    },
+    {
+      "path": "apps/local_schedule_manager/docs/MIND_MAP.md",
+      "status": "technical_reference_by_design"
+    },
+    {
+      "path": "apps/local_schedule_manager/docs/Provider_Adapter.md",
+      "status": "technical_reference_by_design"
+    },
+    {
+      "path": "apps/local_schedule_manager/docs/QWEN.md",
+      "status": "technical_reference_by_design"
+    },
+    {
+      "path": "apps/local_schedule_manager/docs/WIKI.md",
+      "status": "technical_reference_by_design"
+    },
+    {
+      "path": "docs/AI_PROSE_USER_ADVOCACY.md",
+      "status": "human_intro_improved"
+    },
+    {
+      "path": "docs/AUTOMATION_BOT_CASE_STUDY.md",
+      "status": "human_intro_improved"
+    },
+    {
+      "path": "docs/AUTONOMOUS_APP_REFINEMENT.md",
+      "status": "human_intro_improved"
+    },
+    {
+      "path": "docs/CLOUD_BROWSER_LOCAL_AUTOMATION.md",
+      "status": "human_intro_improved"
+    },
+    {
+      "path": "docs/COMPUTERS_AND_PERMISSIONS.md",
+      "status": "human_intro_improved"
+    },
+    {
+      "path": "docs/CONTEXT_CONTINUITY.md",
+      "status": "human_intro_improved"
+    },
+    {
+      "path": "docs/COST_MINIMIZATION.md",
+      "status": "human_intro_improved"
+    },
+    {
+      "path": "docs/DAYBREAK_TRUSTED_ACCESS.md",
+      "status": "human_intro_improved"
+    },
+    {
+      "path": "docs/DEVELOPER_PLAYBOOK.md",
+      "status": "human_intro_improved"
+    },
+    {
+      "path": "docs/DOTS_ACCESS.md",
+      "status": "existing_human_intro_retained"
+    },
+    {
+      "path": "docs/EMAIL_COMPOSITION_FIELD_REPAIR.md",
+      "status": "human_intro_improved"
+    },
+    {
+      "path": "docs/EVERYDAY_WORKFLOWS.md",
+      "status": "existing_human_intro_retained"
+    },
+    {
+      "path": "docs/GETTING_STARTED.md",
+      "status": "existing_human_intro_retained"
+    },
+    {
+      "path": "docs/GIT_KNOWLEDGE_STORE.md",
+      "status": "human_intro_improved"
+    },
+    {
+      "path": "docs/JOB_BOARD.md",
+      "status": "human_intro_improved"
+    },
+    {
+      "path": "docs/LIMITATIONS.md",
+      "status": "human_intro_improved"
+    },
+    {
+      "path": "docs/LLM_WIKI.md",
+      "status": "human_intro_improved"
+    },
+    {
+      "path": "docs/MEASUREMENT.md",
+      "status": "human_intro_improved"
+    },
+    {
+      "path": "docs/MIND_MAP.md",
+      "status": "human_intro_improved"
+    },
+    {
+      "path": "docs/PROJECT_CALENDAR.md",
+      "status": "human_intro_improved"
+    },
+    {
+      "path": "docs/PROJECT_INSTRUCTION_PACKS.md",
+      "status": "human_intro_improved"
+    },
+    {
+      "path": "docs/PROMPTS.md",
+      "status": "human_intro_improved"
+    },
+    {
+      "path": "docs/Product_Evaluation.md",
+      "status": "human_intro_improved"
+    },
+    {
+      "path": "docs/RELIABILITY.md",
+      "status": "human_intro_improved"
+    },
+    {
+      "path": "docs/REQUEST_CONTINUITY.md",
+      "status": "human_intro_improved"
+    },
+    {
+      "path": "docs/SCHEDULING.md",
+      "status": "separate_reminder_expansion_in_progress"
+    },
+    {
+      "path": "docs/SETUP_RELEASE.md",
+      "status": "existing_human_intro_retained"
+    },
+    {
+      "path": "docs/SOURCES.md",
+      "status": "human_intro_improved"
+    },
+    {
+      "path": "docs/TROUBLESHOOTING.md",
+      "status": "human_intro_improved"
+    },
+    {
+      "path": "docs/USAGE_BENCHMARK.md",
+      "status": "human_intro_improved"
+    },
+    {
+      "path": "docs/VERIFIED_PROFILE.md",
+      "status": "human_intro_improved"
+    },
+    {
+      "path": "docs/VOICE_GUIDED_APP_REFINEMENT.md",
+      "status": "human_intro_improved"
+    },
+    {
+      "path": "docs/WORKFLOW.md",
+      "status": "existing_human_intro_retained"
+    },
+    {
+      "path": "docs/YOUTUBE_ACCEPTANCE_BATTERY.md",
+      "status": "human_intro_improved"
+    }
+  ]
+}

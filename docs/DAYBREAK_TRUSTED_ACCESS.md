@@ -6,6 +6,8 @@ status: documentation
 ---
 # OpenAI Daybreak Trusted Access for defensive cybersecurity
 
+If you work in cybersecurity, some legitimate defensive tasks need more specialized AI assistance than ordinary code review. Daybreak is a trusted access route for eligible users. This page explains what it is for, what you need to check before using it, and how to choose the appropriate workflow.
+
 Official public references checked January 1, 2027 UTC. This independent guide explains eligibility, actual approved model access and a secure defensive workflow. It is not an application, proof of individual enrollment, a credential, an unrestricted security tool or a promise of reduced refusals. Always check the current program controls and your actual eligible account.
 
 ## Which route fits your work?

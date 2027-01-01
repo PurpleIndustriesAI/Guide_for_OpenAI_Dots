@@ -6,6 +6,8 @@ status: documentation
 ---
 # Knowledge index
 
+Use this page as the guide library. Choose the subject closest to your question rather than reading every file in order. The same index gives another AI a quick way to find the relevant instructions.
+
 Original guide: independent reference, not an affiliated product or installer. Read only the relevant topic before taking a task. Confirm actual product availability, authorized scope, and current pricing from primary official documentation.
 
 * [Costs and usage](COST_MINIMIZATION.md): direct vs delegated route, separate allowance and budget, current dated references.
@@ -62,3 +64,5 @@ See [candid product evaluation](Product_Evaluation.md) for the owner reported ex
 * [Cloud browser and local desktop automation](CLOUD_BROWSER_LOCAL_AUTOMATION.md): route choice, scoped authentication and actual acceptance.
 
 * [Project instruction packs](PROJECT_INSTRUCTION_PACKS.md): select → inspect conflicts → activate → test → record → retire or restore.
+
+[Human reading order audit](HUMAN_FIRST_AUDIT.json) records the reviewed pages and which explanations were updated. Use plain language to introduce a problem, show a concrete example and explain practical value before detailed agent commands. Specialist code and reference pages can retain their explicit technical purpose.

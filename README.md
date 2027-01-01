@@ -8,6 +8,8 @@ Start with one real task. You do not need a swarm, a special prompt or a complic
 
 Review the saved task and the first result. Once it works, add another responsibility.
 
+Most guides begin with an explanation for people and practical examples. Detailed instructions for Dots, coding agents and smaller models follow. See the [reading order audit](docs/HUMAN_FIRST_AUDIT.json) for the guide maintenance standard.
+
 ## Website or desktop app?
 
 **For the full local engineering workflow, download the current ChatGPT desktop app on the computer you want your Dot to use.** The website is useful for chat, Dot coordination, connected app research and eligible cloud work. Opening a Dot on the website does not connect your computer.

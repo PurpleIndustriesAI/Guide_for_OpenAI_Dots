@@ -8,6 +8,8 @@ status: documentation
 ---
 # Reliable handoffs and acceptance
 
+An AI may say it handed a job to a worker, but that is not the same as the job being done. If you ask it to repair a button, you want to see the button work in the actual app. The examples below show how to verify the result and recover if work stops or disappears.
+
 A dispatch receipt, scheduled check or worker message is not proof of completion. Verify the intended effect independently.
 
 | Failure mode | Recovery |

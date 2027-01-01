@@ -1,5 +1,7 @@
 # Git management and a versioned knowledge store
 
+Think of Git as a history of changes to your project, and GitHub as one place to share that history. You can also use a repository as a searchable knowledge library for your AI. Knowing which record is private, which version is current and how to find it makes work easier to recover.
+
 Topic GUIDE33. Public guide source author: Astra, exact served model revision unavailable. References checked January 1, 2027 UTC. This workflow is an independent recommendation, not a built in Dot feature.
 
 ## Choose the authoritative repository

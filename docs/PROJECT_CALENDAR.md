@@ -6,6 +6,8 @@ status: documentation
 ---
 # Private project calendar view
 
+When many projects are underway, a separate calendar can show what is due, what is waiting and what the AI already finished. You can use it to plan your day without confusing a development deadline with an appointment or a reminder that fires automatically.
+
 Author: Astra style source contributor, exact served model unavailable. Design and source review only; no live calendar service integration is established here.
 
 A project calendar is a read only view of approved private work records, not a separate execution engine. Provide month and agenda views, an explicit refresh, the calendar timezone, and a separate owner action and worker action. Record the target device only when verified. Clearly identify dates that are scheduled, deadlines that are due, and overdue work that has no verified completion. Leave unavailable timestamps blank rather than guessing. A date only deadline expires after that local date; explicit instants need an offset or time zone. Never infer event duration.

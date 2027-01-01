@@ -6,6 +6,8 @@ status: documentation
 ---
 # Long request continuity and recurring reconciliation
 
+A long message can contain several jobs and decisions. If the Dot works on only the last sentence, important requests may get lost. This workflow turns what you said into a checklist that the Dot can review again whenever it returns to the project.
+
 Author: Astra, OpenAI assistant; exact served model revision unavailable. Written and checked 2026-12-31 UTC. Documentation pattern only.
 
 ## Intake and continuity

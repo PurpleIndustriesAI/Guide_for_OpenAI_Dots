@@ -6,6 +6,8 @@ status: documentation
 ---
 # Central verified private profile
 
+If your Dot keeps asking you for information you already gave it, a private profile can help. Keep important facts and source documents in one place, then let the Dot use the relevant confirmed information for a new job rather than asking you to repeat it. You decide what is stored and where it can be used.
+
 Author: Astra, OpenAI assistant; exact served model revision unavailable. This is a generic documentation pattern, not a service that collects or synchronizes personal information.
 
 ## Keep one private source of truth

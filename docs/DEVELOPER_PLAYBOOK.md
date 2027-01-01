@@ -8,6 +8,8 @@ tags: [github, codex, review, Qwen4]
 ---
 # Developer playbook
 
+Imagine asking a Dot to repair a broken feature in an app. You want it to figure out what broke, assign the fix to the right worker, and show you that the installed app now works. This page breaks that journey into small steps so a failed build or another worker does not erase your progress.
+
 Use a small, well defined change as the unit of delivery. A source change, a build and a native deployment are different deliverables. Parallel work is useful when the tasks do not compete for the same code, files, credentials, devices or budget.
 
 ## One change, one accountable owner

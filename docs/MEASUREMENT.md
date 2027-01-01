@@ -8,6 +8,8 @@ status: documentation
 ---
 # Measure cost per verified outcome
 
+When comparing two ways of using AI, count finished results, not just how many messages or tokens you used. For example, compare the time and visible allowance change needed to fix the same broken feature, including any retries and final testing.
+
 The direct Dot shared allowance deduction is currently zero under the published terms. This is a route classification, not an account measurement or a claim about separate charges. A separately launched Astra, ChatGPT or Codex task must be classified by its actual product and meter.
 
 ## Equal scope example

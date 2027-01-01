@@ -8,6 +8,8 @@ status: documentation
 ---
 # Cost minimization and current usage
 
+If you are paying for ChatGPT, you want to know which kinds of AI work consume your shared allowance. Start with the simplest capable tool, then use a separate coding task only when needed. Compare the result you actually receive and the usage you can observe.
+
 Verified against the official documentation on December 31, 2026. Product terms can change.
 
 ## Direct Dot work and the shared allowance

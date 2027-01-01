@@ -7,6 +7,8 @@ status: documented_workflow
 ---
 # AI prose and user advocacy
 
+You want an AI to write something that sounds appropriate for you and helps you accomplish your goal. You do not want its private notes, generic filler or unnecessary negative language to appear in a resume, complaint or program. This guide explains how to spot those problems and ask for better output.
+
 **Use case PR01.** Write for the actual user and reader, rather than allowing private deliberation or generic model wording to become part of an outgoing document or product. This guide incorporates the public [AI Prose standard](https://github.com/PurpleIndustriesAI/AI_Prose) and [client advocacy guidance](https://github.com/PurpleIndustriesAI/AI_Prose/blob/main/docs/CLIENT_ADVOCACY.md). Sources and examples checked January 1, 2027 UTC. The examples are anonymous paraphrases of recurring editorial corrections, not private records or claims about a particular person.
 
 ## Immediate user prompt

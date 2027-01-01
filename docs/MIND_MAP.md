@@ -1,5 +1,7 @@
 # Delivery and scheduling map
 
+Follow this map from a job you assign to a result you can check. The branches show when the Dot can work directly, when a worker is useful, how scheduled reminders keep the job moving, and why a saved project record matters.
+
 ```mermaid
 flowchart TD
  A[Authorized goal] --> N[Reconcile request with existing jobs]

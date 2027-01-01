@@ -6,6 +6,8 @@ status: documented_workflow
 ---
 # Project instruction packs and agent scaffolding
 
+If you tell an AI how to work on one particular project, you do not want that temporary advice to become a rule for every other project. A versioned instruction pack lets you switch between projects while preserving the instructions that belong to each one.
+
 Checked January 1, 2027 at 05:59 UTC. Product interfaces, instruction scope and costs can change.
 
 ## Why this matters

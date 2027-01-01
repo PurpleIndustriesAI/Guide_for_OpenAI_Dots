@@ -1,5 +1,7 @@
 # Dot cloud browser and local desktop automation
 
+Your Dot can sometimes open a website on its own cloud computer or use an app you connected. It can also work on your actual desktop when you connect it. These are different places with different sign ins, files and capabilities. Start by choosing the one that already has what your task needs.
+
 Topic GUIDE34. Source author: Astra, exact served model revision unavailable. Official references checked January 1, 2027 UTC. This is a route selection and acceptance guide, not a universal browser capability claim.
 
 ## Which route should I use?

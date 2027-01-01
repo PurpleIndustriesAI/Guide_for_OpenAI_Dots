@@ -6,6 +6,8 @@ status: measured_scope_and_open_qualification
 ---
 # Recursive Harness Improvement with the Automation Bot Program
 
+Can a smaller local AI learn to handle a job it previously failed? This case study shows how changing its surrounding instructions and tools can improve actual results, then uses tests to check whether the change helped. It also explains which measurements are still missing.
+
 Measured engineering case study, January 1, 2027 UTC. The Automation Bot Program is an anonymous local automation development project. The goal is to make a smaller model reliably carry out routine work and eventually qualify it for selected development jobs. This account uses only approved anonymous aggregate observations; original private inputs, logs, host identity and account records are retained separately. A source fixture score, actual model inference result and a verified computer effect are separate kinds of evidence.
 
 ## What Recursive Harness Improvement means

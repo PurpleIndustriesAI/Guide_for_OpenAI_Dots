@@ -8,6 +8,8 @@ tags: [computer, plugins, auth, privacy, desktop_app, website, mobile, device_ac
 ---
 # Computers, apps and permissions
 
+If you want your Dot to look something up, it may be able to work in the cloud without touching your laptop. If you want it to install an app or test a window on your computer, connect that actual computer. The table below helps you choose the right place to do the work, before worrying about tools or model names.
+
 ## Choose the right surface
 
 | Surface | Good fit | What it does not imply |

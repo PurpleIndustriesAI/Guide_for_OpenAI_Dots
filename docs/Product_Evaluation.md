@@ -8,6 +8,8 @@ status: documentation
 ---
 # A candid evaluation of Dots
 
+Dots can help you look after projects rather than just answer one question at a time. Like any developing product, it also has frustrating limitations. This page explains what to expect and practical ways to get better results.
+
 ![How a Dot gets work done: save the job, assign workers, verify the result, and resume the same job after a reminder](Orchestration.svg)
 
 ## Where Dots works well, and where it needs work

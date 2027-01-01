@@ -6,6 +6,8 @@ status: proposed_battery
 ---
 # YouTube playback acceptance battery
 
+You can test whether your AI understands a media player by comparing what it sees with what you see. Choose a familiar artist and check song titles, official channels and order. Use a permitted playback fixture to test whether the controls work before trusting the agent with more complicated computer tasks.
+
 **Use case YT01.** This proposed test battery illustrates how a Dot can qualify an agent to read and control a media player safely. No real YouTube playback, external account interaction or native test was performed for this guide.
 
 Official product sources and player documentation checked January 1, 2027 at 05:41 UTC. Recheck availability, account, app version, selected target and permissions before execution.

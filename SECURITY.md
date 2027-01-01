@@ -1,5 +1,7 @@
 # Security and privacy
 
+When you share a project with an AI, you want it to have enough access to do the job without exposing passwords or private records. This page explains how to keep your personal information and project credentials out of a public repository.
+
 This is a documentation toolkit. It contains no live credentials, installer, hosted service, telemetry, automatic execution or access grants.
 
 * Use least privilege and scope each action to the authorized target.

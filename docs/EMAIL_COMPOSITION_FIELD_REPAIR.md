@@ -6,6 +6,8 @@ status: proposed_workflow
 ---
 # Email composition field placement repair
 
+If an automation bot types your email message into the subject line or selects the wrong account, you can improve it without sending test emails to real people. Show the Dot the problem, use a fictional draft, then test all the fields again after the fix.
+
 **Use case EM01.** Correct an automation bot that selects the wrong email account or types the message body into the subject field. This is an instructional workflow with fictional or draft only acceptance. No external email has been sent or tested for this case.
 
 Product and rates checked January 1, 2027 at 05:41 UTC. Before the job, confirm account and route availability, actual client and model, permission scope, usage and current price.
