@@ -1,0 +1,24 @@
+"""Astra source checks for candid evaluation, no actual runtime or account access."""
+import unittest, pathlib, xml.etree.ElementTree as ET
+ROOT=pathlib.Path(__file__).resolve().parents[1]
+class Evaluation(unittest.TestCase):
+ def test_source_disclosure(self):
+  t=(ROOT/'docs/Product_Evaluation.md').read_text()
+  for v in ('owner reported','not measured product wide','does not establish a fixed token limit','Necessary approval','separately launched ChatGPT Work or Codex','not a guarantee of unlimited usage','Unknown effects','Qwen 4 35B','Exact served model is unavailable'):
+   self.assertIn(v,t)
+ def test_document_links(self):
+  self.assertIn('docs/Product_Evaluation.md',(ROOT/'README.md').read_text())
+  self.assertIn('Orchestration.svg',(ROOT/'docs/Product_Evaluation.md').read_text())
+ def test_diagram_accessibility(self):
+  root=ET.parse(ROOT/'docs/Orchestration.svg').getroot()
+  ns={'s':'http://www.w3.org/2000/svg'}
+  self.assertEqual(root.attrib['role'],'img')
+  self.assertTrue(root.find('s:title',ns).text and root.find('s:desc',ns).text)
+  self.assertFalse(any(n.tag.split('}')[-1] in ('script','foreignObject','image','a') for n in root.iter()))
+  self.assertFalse(any(k.lower().startswith('on') for n in root.iter() for k in n.attrib))
+  self.assertTrue(all(v in ''.join(root.itertext()) for v in ('Durable job record','Independent receipt','Hold uncertain effect')))
+ def test_no_authored_dash_prose(self):
+  for line in (ROOT/'docs/Product_Evaluation.md').read_text().splitlines():
+   if 'https://' in line or line.startswith('| ---') or line.startswith('<!--'):continue
+   self.assertFalse(any(x in line for x in ('—','–','-')),line)
+if __name__=='__main__':unittest.main()

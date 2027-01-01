@@ -266,6 +266,19 @@
         "Qwen4"
       ],
       "document": "docs/VERIFIED_PROFILE.md"
+    },
+    {
+      "id": "GUIDE25",
+      "category": "Reliability",
+      "tags": [
+        "product_evaluation",
+        "orchestration",
+        "context",
+        "receipts",
+        "Qwen4",
+        "security"
+      ],
+      "document": "docs/Product_Evaluation.md"
     }
   ],
   "scheduling_checked": "2026-12-31",

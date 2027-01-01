@@ -42,3 +42,5 @@ Model attribution: retain verified actual model/revision per reported job, mark 
 * [Context continuity](CONTEXT_CONTINUITY.md): observed transitions and telemetry, unknown estimates, blocker first retrieval, carry forward, stable reminders and actual outcome receipts.
 
 * [Verified private profile](VERIFIED_PROFILE.md): local owner controlled source of truth, field evidence and dates, conflict custody, narrow authorized lookup, data separation and public source audit.
+
+See [candid product evaluation](Product_Evaluation.md) for the owner reported experience, documented product constraints, evidence based improvement and [orchestration diagram](Orchestration.svg).

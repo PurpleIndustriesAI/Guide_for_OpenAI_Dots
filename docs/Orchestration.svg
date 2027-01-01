@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 540" role="img" aria-labelledby="title desc">
+<title id="title">Reliable assistant orchestration</title>
+<desc id="desc">A durable job record directs authorized cloud review and a qualified device adapter. Both feed verified receipts. A reminder or context transition returns to the existing record. Uncertain effects are held before replay.</desc>
+<defs><marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto"><path d="M0 0L9 4.5L0 9Z" fill="#98a4c7"/></marker></defs>
+<rect width="920" height="540" rx="20" fill="#151827"/>
+<g font-family="system-ui, sans-serif" text-anchor="middle">
+<text x="460" y="40" font-size="24" font-weight="700" fill="#f2f3ff">Work that survives context changes</text>
+<g fill="#2a3049" stroke="#808cc0" stroke-width="2">
+<rect x="320" y="65" width="280" height="68" rx="12"/><rect x="65" y="190" width="260" height="74" rx="12"/><rect x="595" y="190" width="260" height="74" rx="12"/>
+<rect x="320" y="321" width="280" height="72" rx="12"/><rect x="65" y="448" width="280" height="62" rx="12"/><rect x="575" y="448" width="280" height="62" rx="12"/>
+</g><g fill="#f2f3ff" font-size="17" font-weight="600">
+<text x="460" y="91">Durable job record</text><text x="195" y="219">Cloud review</text><text x="725" y="219">Qualified device adapter</text>
+<text x="460" y="350">Independent receipt</text><text x="205" y="474">Resume original attempt</text><text x="715" y="474">Hold uncertain effect</text>
+</g><g fill="#c4cbe7" font-size="14">
+<text x="460" y="114">Goal, scope, prior state</text><text x="195" y="242">Research, source, tests</text><text x="725" y="242">Supported actual operation</text>
+<text x="460" y="373">Check requested outcome</text><text x="205" y="494">Reminder or context transition</text><text x="715" y="494">Reconcile before any repeat</text></g>
+<g fill="none" stroke="#98a4c7" stroke-width="2.5" marker-end="url(#arrow)">
+<path d="M410 133V160H195V190"/><path d="M510 133V160H725V190"/>
+<path d="M195 264V293H410V321"/><path d="M725 264V293H510V321"/>
+<path d="M410 393V418H205V448"/><path d="M510 393V418H715V448"/>
+<path d="M65 480H34V100H320"/>
+</g>
+</g></svg>

@@ -8,6 +8,12 @@ Start with one real task. You do not need a swarm, a special prompt or a complic
 
 Review the saved task and the first result. Once it works, add another responsibility.
 
+## An honest view of Dots
+
+Dots is useful, but in owner reported use context loss, uneven coordination and mechanical replies sometimes get in the way. A durable job record, careful scheduling and independent acceptance can make the experience more dependable. Read the [candid product evaluation](docs/Product_Evaluation.md) for what works, what needs improvement, and the real permission and usage boundaries.
+
+![Reliable assistant orchestration](docs/Orchestration.svg)
+
 ## Find your starting point
 
 | I want to… | Read |

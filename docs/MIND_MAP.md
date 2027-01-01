@@ -99,3 +99,5 @@ flowchart TD
 ```
 
 See [verified private profile](VERIFIED_PROFILE.md). This is a documentation pattern, not a profile service.
+
+See [candid product evaluation](Product_Evaluation.md) for the owner reported experience, documented product constraints, evidence based improvement and [orchestration diagram](Orchestration.svg).
