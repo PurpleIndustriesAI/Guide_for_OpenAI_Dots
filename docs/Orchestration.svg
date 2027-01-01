@@ -1,23 +1,45 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 540" role="img" aria-labelledby="title desc">
-<title id="title">Reliable assistant orchestration</title>
-<desc id="desc">A durable job record directs authorized cloud review and a qualified device adapter. Both feed verified receipts. A reminder or context transition returns to the existing record. Uncertain effects are held before replay.</desc>
-<defs><marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto"><path d="M0 0L9 4.5L0 9Z" fill="#98a4c7"/></marker></defs>
-<rect width="920" height="540" rx="20" fill="#151827"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 680" role="img" aria-labelledby="title desc">
+<title id="title">How a Dot gets work done</title>
+<desc id="desc">You give the Dot a goal. The Dot saves the job and chooses the right worker. Astra researches and reviews code in the cloud. Codex or a qualified local model performs necessary computer work. The Dot checks the actual result. Completed work is recorded. If more work remains, a reminder resumes the same job. Unclear results are checked before repeating any action.</desc>
+<defs><marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto"><path d="M0 0L9 4.5L0 9Z" fill="#aab8dc"/></marker></defs>
+<rect width="840" height="680" rx="24" fill="#151827"/>
 <g font-family="system-ui, sans-serif" text-anchor="middle">
-<text x="460" y="40" font-size="24" font-weight="700" fill="#f2f3ff">Work that survives context changes</text>
-<g fill="#2a3049" stroke="#808cc0" stroke-width="2">
-<rect x="320" y="65" width="280" height="68" rx="12"/><rect x="65" y="190" width="260" height="74" rx="12"/><rect x="595" y="190" width="260" height="74" rx="12"/>
-<rect x="320" y="321" width="280" height="72" rx="12"/><rect x="65" y="448" width="280" height="62" rx="12"/><rect x="575" y="448" width="280" height="62" rx="12"/>
-</g><g fill="#f2f3ff" font-size="17" font-weight="600">
-<text x="460" y="91">Durable job record</text><text x="195" y="219">Cloud review</text><text x="725" y="219">Qualified device adapter</text>
-<text x="460" y="350">Independent receipt</text><text x="205" y="474">Resume original attempt</text><text x="715" y="474">Hold uncertain effect</text>
-</g><g fill="#c4cbe7" font-size="14">
-<text x="460" y="114">Goal, scope, prior state</text><text x="195" y="242">Research, source, tests</text><text x="725" y="242">Supported actual operation</text>
-<text x="460" y="373">Check requested outcome</text><text x="205" y="494">Reminder or context transition</text><text x="715" y="494">Reconcile before any repeat</text></g>
-<g fill="none" stroke="#98a4c7" stroke-width="2.5" marker-end="url(#arrow)">
-<path d="M410 133V160H195V190"/><path d="M510 133V160H725V190"/>
-<path d="M195 264V293H410V321"/><path d="M725 264V293H510V321"/>
-<path d="M410 393V418H205V448"/><path d="M510 393V418H715V448"/>
-<path d="M65 480H34V100H320"/>
+<text x="420" y="43" font-size="27" font-weight="700" fill="#f2f3ff">How a Dot gets work done</text>
+<g stroke-width="2">
+<rect x="130" y="65" width="580" height="68" rx="14" fill="#36305b" stroke="#a596df"/>
+<rect x="130" y="170" width="580" height="76" rx="14" fill="#2a3049" stroke="#808cc0"/>
+<rect x="45" y="295" width="365" height="94" rx="14" fill="#24354c" stroke="#8ca9de"/>
+<rect x="430" y="295" width="365" height="94" rx="14" fill="#24354c" stroke="#8ca9de"/>
+<rect x="130" y="435" width="580" height="78" rx="14" fill="#36305b" stroke="#a596df"/>
+<rect x="45" y="563" width="365" height="92" rx="14" fill="#203d35" stroke="#82c4ae"/>
+<rect x="430" y="563" width="365" height="92" rx="14" fill="#413650" stroke="#b2a3dc"/>
+</g>
+<g fill="#f2f3ff" font-size="22" font-weight="650">
+<text x="420" y="93">1. You give the Dot a job</text>
+<text x="420" y="199">2. Dot saves the job and assigns work</text>
+<text x="227" y="324">Astra in the cloud</text>
+<text x="612" y="324">Codex or local model</text>
+<text x="420" y="465">3. Dot checks the actual result</text>
+<text x="227" y="593">Done</text>
+<text x="612" y="593">Still needs work</text>
+</g>
+<g fill="#c8cfea" font-size="17">
+<text x="420" y="117">Describe the goal and what success looks like.</text>
+<text x="420" y="224">Keeps the next step even if the chat resets.</text>
+<text x="227" y="350">Research, code review, tests</text>
+<text x="227" y="372">and independent fixes</text>
+<text x="612" y="350">Install, run and test</text>
+<text x="612" y="372">on the actual computer</text>
+<text x="420" y="490">Verify the change works and save the evidence.</text>
+<text x="227" y="619">Save proof and close the job.</text>
+<text x="227" y="641">Move on to the next job.</text>
+<text x="612" y="619">Reminder resumes the same job.</text>
+<text x="612" y="641">Check before repeating an action.</text>
+</g>
+<g fill="none" stroke="#aab8dc" stroke-width="2.5" marker-end="url(#arrow)">
+<path d="M420 133V170"/><path d="M360 246V267H227V295"/><path d="M480 246V267H612V295"/>
+<path d="M227 389V413H360V435"/><path d="M612 389V413H480V435"/>
+<path d="M360 513V540H227V563"/><path d="M480 513V540H612V563"/>
+<path d="M795 609H820V208H710"/>
 </g>
 </g></svg>

@@ -16,7 +16,7 @@ class Evaluation(unittest.TestCase):
   self.assertTrue(root.find('s:title',ns).text and root.find('s:desc',ns).text)
   self.assertFalse(any(n.tag.split('}')[-1] in ('script','foreignObject','image','a') for n in root.iter()))
   self.assertFalse(any(k.lower().startswith('on') for n in root.iter() for k in n.attrib))
-  self.assertTrue(all(v in ''.join(root.itertext()) for v in ('Durable job record','Independent receipt','Hold uncertain effect')))
+  self.assertTrue(all(v in ''.join(root.itertext()) for v in ('You give the Dot a job','Dot saves the job and assigns work','Astra in the cloud','Codex or local model','Dot checks the actual result','Reminder resumes the same job.','Check before repeating an action.')))
  def test_no_authored_dash_prose(self):
   for line in (ROOT/'docs/Product_Evaluation.md').read_text().splitlines():
    if line == '---' or line.startswith('| ---') or line.startswith('<!--'):continue

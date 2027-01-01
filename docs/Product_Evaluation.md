@@ -8,7 +8,7 @@ status: documentation
 ---
 # A candid evaluation of Dots
 
-![Durable job record, cloud and device work, independent receipts and recovery](Orchestration.svg)
+![How a Dot gets work done: save the job, assign workers, verify the result, and resume the same job after a reminder](Orchestration.svg)
 
 ## Where Dots works well, and where it needs work
 
