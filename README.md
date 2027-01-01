@@ -88,7 +88,7 @@ The best way to make your Dot independent is to spend a little time teaching it 
 
 You can also approve sensible defaults in advance. If the Dot encounters a new question, it can look at what you already told it, use a reasonable inference within your instructions, and tell you what it decided. A missing fact or a decision outside the scope may still need your help.
 
-Start with the [initial interview and autonomy guide](docs/AUTONOMY_AND_APPROVALS.md). Then try the [job application example](docs/AUTONOMOUS_JOB_APPLICATIONS.md), where the Dot builds a reusable career profile and learns how to search, prepare and apply for jobs.
+Start with the [initial interview and autonomy guide](docs/AUTONOMY_AND_APPROVALS.md). Use it for any goal, from shopping and travel to emails, documents or software. The guide also covers [payments](docs/AUTONOMY_AND_APPROVALS.md#let-your-dot-prepare-purchases), [secure storage](docs/CLOUD_BROWSER_LOCAL_AUTOMATION.md#store-important-information-securely) and [GPT 6.3 Astra Persistent mode](docs/COST_MINIMIZATION.md#gpt-63-astra-persistent-mode). Try the [job application example](docs/AUTONOMOUS_JOB_APPLICATIONS.md) for an interview that builds a reusable career profile.
 
 
 ## When an AI adds something you did not request

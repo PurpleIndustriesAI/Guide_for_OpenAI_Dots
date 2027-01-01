@@ -2,7 +2,7 @@
 type: guide
 title: Manual approval and autonomous work
 id: GUIDE39
-tags: [autonomy, approvals, guardrails, beginner, permissions, safety, automation, antifeatures]
+tags: [autonomy, approvals, guardrails, beginner, permissions, safety, automation, antifeatures, initial_interview, wallet, payments]
 status: documented_workflow
 ---
 # Manual approval and autonomous work
@@ -25,6 +25,18 @@ Think of this as training a new assistant. Have a conversation about what you wa
 For example, if you want the Dot to manage your job search, it needs your resume, location preferences, salary target, verified qualifications and the kind of work you want. Once it has those facts, it can stop asking you about them on each job.
 
 The same interview works for organizing documents, arranging meetings and developing software. The [career interview example](CAREER_INTAKE_BY_VOICE.md) shows the process in more detail.
+
+### Use this for any ongoing goal
+
+| Goal | Information worth providing once | What you can delegate |
+| --- | --- | --- |
+| Find and apply for a job | Resume, work history, salary, locations, preferred job types | Search, prepare suitable applications and submit routine ones where supported. |
+| Plan trips | Preferred dates, airports, budget, seating and hotel preferences | Compare options, prepare bookings and watch for changes. |
+| Buy household supplies | Size, brand preferences, delivery needs and spending limit | Research, compare, choose suitable items and prepare checkout. |
+| Manage an inbox | Common requests, writing preferences and approved recipients | Organize and draft replies; send routine messages where authorized and supported. |
+| Improve an app | Project files, requirements, target computer and tests | Reproduce problems, coordinate fixes and test results. |
+
+You can save a different interview for each long running goal. Your Dot can reuse relevant answers without mixing private information between unrelated projects.
 
 ### When it runs into a new question
 
@@ -80,6 +92,20 @@ A setting that allows routine actions does not automatically grant every app, we
 
 See [official Dot controls](https://learn.chatgpt.com/docs/dots/controls), [computer and app access](https://learn.chatgpt.com/docs/dots/computers-and-apps) and [Computer Use](https://learn.chatgpt.com/docs/computer-use). Labels and feature availability may change. These options are for supported actions; they do not override required confirmations, site verification, workspace restrictions or system permissions.
 
+## Let your Dot prepare purchases
+
+Your Dot can find products, compare prices, prepare a reservation or take you to checkout. You can tell it your budget, delivery preferences and other purchasing rules during the interview.
+
+ChatGPT Wallet allows eligible US Plus and Pro users with a Dot to save a card through a secure form and approve purchases from their conversation. Each Wallet payment requires your review and biometric approval. Once you approve, the Dot can finish checkout and check the merchant confirmation. As of January 1, 2027, the official help page reports a temporary Wallet service interruption; check its current status before relying on it.
+
+1. Ask your Dot to help add a card to Wallet, or open Wallet in ChatGPT Settings.
+2. Enter card details in the secure setup form and complete bank verification if requested.
+3. Ask your Dot to find and prepare the item or booking.
+4. Review the merchant, total, payment card, shipping and any recurring charges.
+5. Approve with the biometric prompt on a supported device. Let your Dot check the merchant's receipt.
+
+The [official Wallet guide](https://help.openai.com/en/articles/20001654-making-purchases-with-chatgpt-wallet) explains available cards, devices and approval. [Secure account and file storage](CLOUD_BROWSER_LOCAL_AUTOMATION.md) explains how to keep sensitive information out of ordinary chats and repositories.
+
 ## What can go wrong with autonomous work?
 
 An AI can misunderstand a goal, choose the wrong destination, repeat an action after a timeout, submit incorrect information or expose private data. A bug in a timer can send the same reminder twice. A program that replies to every email can create a reply loop. These are practical engineering issues as well as permission questions.
@@ -109,6 +135,10 @@ For a more practical example, read [autonomous job applications and account setu
 ## Instructions for the AI
 
 Identify the actual authorized action, target, source, recipient, permission and any applicable confirmation. Retrieve relevant saved details before asking again. Reuse a matching supported rule without widening it. Keep independent work moving while one action waits. Record the original attempt and check its actual result before retrying. For product design, identify material unrequested changes by stable ID and retain required protections. Report each unresolved approval or limit in simple language with the exact next step.
+
+For smaller models, use a structured interview record with one goal ID, source references, confirmed answers, approved routine defaults, authorization scope, cost ceiling, required owner steps and a next action. Classify each new question as known, authorized inference, missing material fact or required confirmation. Record the reason for a routine inferred choice. Never turn an inferred personal declaration into a confirmed answer. Keep the record private and update it after a correction.
+
+For payments, treat the shopping or booking goal, merchant quote, owner approval and merchant receipt as distinct states. Use the supported Wallet flow only when available. The person approves each Wallet charge. Never collect card numbers or verification codes in ordinary text. Continue independent work if approval is pending.
 
 Source writer: Orion, OpenAI assistant, exact served model unavailable. Official product references checked January 1, 2027 UTC. This is a guide and example workflow, not a new permission setting, live automation or quantified approval frequency study. See [cost and usage](COST_MINIMIZATION.md) for current costs.
 

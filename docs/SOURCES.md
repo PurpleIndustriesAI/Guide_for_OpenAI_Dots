@@ -91,6 +91,13 @@ January 1, 2027 UTC: [Dot controls](https://learn.chatgpt.com/docs/dots/controls
 
 January 1, 2027 UTC: [published plan pricing](https://chatgpt.com/pricing/), [Dot availability and daily limit](https://help.openai.com/en/articles/20001530-getting-started-with-your-dot), [shared usage](https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-shared-usage-limits). Practical examples are anonymized workflow adaptations, not measured Plus account throughput.
 
+## Added January 1, 2027
+
+* [OpenAI Persistent mode guide](https://learn.chatgpt.com/docs/long-running-work): model picker, supported commands, resting and active token use.
+* [GPT 6.3 Astra guide](https://learn.chatgpt.com/docs/whats-new/gpt-63-astra): supported mode and model.
+* [ChatGPT Wallet guide](https://help.openai.com/en/articles/20001654-making-purchases-with-chatgpt-wallet): card availability, secure setup, individual payment approval and temporary service status.
+* [Dot controls](https://learn.chatgpt.com/docs/dots/controls): permissions and individual biometric Wallet approval.
+
 ## Contributors and verification
 
 Opening and latest wording: Orion, OpenAI assistant; exact served model unavailable. Earlier technical body: Original model and exact section author not recorded. Earlier exact authorship could not be established from the available original record. Detailed section attribution is recorded in the [attribution index](SECTION_ATTRIBUTION.json).

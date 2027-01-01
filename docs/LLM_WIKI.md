@@ -61,7 +61,7 @@ See [candid product evaluation](Product_Evaluation.md) for the owner reported ex
 
 * [AI prose and user advocacy](AI_PROSE_USER_ADVOCACY.md): positive supported facts, no private editorial notes, rendered typography review.
 * [Git management and knowledge store](GIT_KNOWLEDGE_STORE.md): exact source custody, privacy, remote hosting and indexed knowledge.
-* [Cloud browser and local desktop automation](CLOUD_BROWSER_LOCAL_AUTOMATION.md): route choice, scoped authentication and actual acceptance.
+* [Cloud browser and local desktop automation](CLOUD_BROWSER_LOCAL_AUTOMATION.md): route choice, private records, password and secure storage, scoped authentication and actual acceptance.
 
 * [Project instruction packs](PROJECT_INSTRUCTION_PACKS.md): select → inspect conflicts → activate → test → record → retire or restore.
 
@@ -70,7 +70,7 @@ See [candid product evaluation](Product_Evaluation.md) for the owner reported ex
 
 * [Beginner quick start](BEGINNER_QUICK_START.md): plain explanations, actual desktop and Computer Use setup, Codex examples and connected computer access.
 
-* [Manual approval and autonomous work](AUTONOMY_AND_APPROVALS.md): compare review, scoped autonomy, real guardrails and unwanted behavior.
+* [Manual approval and autonomous work](AUTONOMY_AND_APPROVALS.md): initial interview, any goal, routine defaults, Wallet payment approval, real guardrails and unwanted behavior.
 
 * [Document evidence packages](DOCUMENT_EVIDENCE_PACKAGES.md): original files, index, privacy and checked final outputs.
 * [Career intake by voice](CAREER_INTAKE_BY_VOICE.md): confirmed facts, practical roles and reusable private profile.
@@ -84,7 +84,7 @@ Each row has its stable ID and tags. The [machine catalog](../catalog.json) cont
 | ID | Guide | Tags |
 | --- | --- | --- |
 | GUIDE16 | [Computers, apps and permissions](COMPUTERS_AND_PERMISSIONS.md) | computer, plugins, auth, privacy, desktop_app, website, mobile, device_acceptance |
-| GUIDE39 | [Manual approval and autonomous work](AUTONOMY_AND_APPROVALS.md) | autonomy, approvals, guardrails, beginner, permissions, safety, automation, antifeatures |
+| GUIDE39 | [Manual approval and autonomous work](AUTONOMY_AND_APPROVALS.md) | autonomy, approvals, guardrails, beginner, permissions, safety, automation, antifeatures, initial_interview, wallet, payments |
 
 ### Applications
 
@@ -97,14 +97,14 @@ Each row has its stable ID and tags. The [machine catalog](../catalog.json) cont
 
 | ID | Guide | Tags |
 | --- | --- | --- |
-| GUIDE34 | [Dot cloud browser and local desktop automation](CLOUD_BROWSER_LOCAL_AUTOMATION.md) | cloud_browser, local_desktop, passwords, authentication, permissions, route, verification |
+| GUIDE34 | [Dot cloud browser and local desktop automation](CLOUD_BROWSER_LOCAL_AUTOMATION.md) | cloud_browser, local_desktop, passwords, authentication, permissions, route, verification, secure_storage |
 | GUIDE40 | [Autonomous job applications and account setup](AUTONOMOUS_JOB_APPLICATIONS.md) | employment, autonomy, profile, account_setup, password_vault, approval, receipts, qwen, testing |
 
 ### Costs
 
 | ID | Guide | Tags |
 | --- | --- | --- |
-| GUIDE01 | [Cost minimization and current usage](COST_MINIMIZATION.md) | dots, pricing, usage, skydive |
+| GUIDE01 | [Cost minimization and current usage](COST_MINIMIZATION.md) | dots, pricing, usage, skydive, persistent_astra, cost |
 
 ### Delivery
 

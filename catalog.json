@@ -1,5 +1,5 @@
 {
-  "edition": "1.3.0",
+  "edition": "1.4.0",
   "checked": "2027-01-01",
   "topics": [
     {
@@ -9,7 +9,9 @@
         "dots",
         "pricing",
         "usage",
-        "skydive"
+        "skydive",
+        "persistent_astra",
+        "cost"
       ],
       "document": "docs/COST_MINIMIZATION.md"
     },
@@ -436,7 +438,8 @@
         "authentication",
         "permissions",
         "route",
-        "verification"
+        "verification",
+        "secure_storage"
       ],
       "document": "docs/CLOUD_BROWSER_LOCAL_AUTOMATION.md"
     },
@@ -506,7 +509,10 @@
         "permissions",
         "safety",
         "automation",
-        "antifeatures"
+        "antifeatures",
+        "initial_interview",
+        "wallet",
+        "payments"
       ],
       "document": "docs/AUTONOMY_AND_APPROVALS.md"
     },

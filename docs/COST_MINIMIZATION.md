@@ -3,7 +3,7 @@ type: guide
 title: Costs and usage
 id: GUIDE01
 category: Costs
-tags: [dots, pricing, usage, skydive]
+tags: [dots, pricing, usage, skydive, persistent_astra, cost]
 status: documentation
 ---
 # Cost minimization and current usage
@@ -39,6 +39,26 @@ A zero shared allowance deduction is not zero total cost. The subscription, sepa
 | Business Premium | $125 per seat | $100 per seat | Weekly |
 
 Prices exclude any applicable tax. Annual Business rates require annual billing. Pro tiers differ in included weekly allowance and speed availability; no fixed number of completed jobs is promised. Plus may be sufficient for a coordinator focused workflow if available and adequate. Select a higher tier only for actual measured constraints, required features or workspace needs. Never purchase or renew credits without the appropriate spending authorization. A prompt or saved instruction is not a technical spending cap: OpenAI says a saved instruction cannot add a confirmation before Codex consumes existing credits. Review credit settings and automatic reload separately. Disabling automatic reload does not prevent use of credits already available.
+
+## GPT 6.3 Astra Persistent mode
+
+Persistent mode is useful when you want the model to keep working on a goal without a new prompt after every step. Imagine asking Astra to improve a program until its tests pass, or to refine a visual design as you give feedback. You can put a clear goal, budget and definition of done in the same conversation.
+
+In the ChatGPT desktop app:
+
+1. Open Settings, then General, and turn on Persistent mode if available.
+2. Open a Codex chat and select GPT 6.3 Astra in the model picker.
+3. Select the infinity symbol beside the reasoning slider.
+4. Give it the goal, relevant files or project, constraints and acceptance tests. The supported commands are `/persistent` and `/goal`.
+5. Give feedback in the same chat as it works. Pause it when you need to, and check the actual result.
+
+### Costs and which option to choose
+
+Persistent Astra in Codex uses the applicable shared allowance. It may use more tokens than a single normal turn because it performs repeated checks and revisions. While Resting, it uses no model tokens; checking or acting again consumes usage. This is different from a Dot using its own direct tools or native workers within the separate Dot allowance. A separate Work or Codex Astra task uses its normal allowance.
+
+For a routine independent task, I recommend starting with your Dot or a single eligible worker. Use Persistent mode for a difficult goal with enough work to justify the extra usage. In one example from OpenAI's documentation, a visual task took about 25 minutes in Persistent mode and 7 minutes in Ultra mode. That is a published example of elapsed time, not our own benchmark or a dollar cost. There is no measured Persistent mode charge in our current comparison. Check your usage before and after matched tasks.
+
+Official details checked January 1, 2027: [Persistent mode setup](https://learn.chatgpt.com/docs/long-running-work), [GPT 6.3 Astra](https://learn.chatgpt.com/docs/whats-new/gpt-63-astra), [Astra usage](https://help.openai.com/en/articles/20001275-agentic-tools-in-chatgpt). See our [measured usage comparison](USAGE_BENCHMARK.md).
 
 ## Skydive and speed scaling
 

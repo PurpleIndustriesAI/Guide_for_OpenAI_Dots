@@ -32,6 +32,14 @@ When offered, connect through Settings > Passwords or the relevant Credential Ma
 
 Read [cloud browser](https://help.openai.com/en/articles/20001280-using-cloud-browser-in-chatgpt), [computers and apps](https://learn.chatgpt.com/docs/dots/computers-and-apps), [privacy and security](https://help.openai.com/en/articles/20001529-dots-privacy-security-and-safety-faqs) and [workspace settings](https://help.openai.com/en/articles/20001554-managing-dots-in-chatgpt-workspaces).
 
+## Store important information securely
+
+You can make autonomy easier by saving the facts and preferences your Dot needs for a particular goal. A private profile can hold your approved answers, relevant document references, dates and decisions.
+
+Keep actual identity documents and other sensitive files in an authorized private document store or protected local folder. Use the normal secure sign in flow or a password manager for passwords, and Wallet for supported card payments. A private GitHub repository can hold versioned project instructions and appropriate private metadata; it is not a password vault.
+
+For an ongoing project, have the Dot retrieve the relevant profile first and update it when you correct a fact. Give it access to the specific files it needs rather than sharing everything. Use a separate profile for each person or project. Review the destination before sending any document to another party.
+
 ## Named workflow: website to desktop
 
 Human prompt: "Read the currently shown public status on the authorized site. Use the connected app if it supports the exact read, otherwise cloud browser. If the site blocks the browser, tell me what was observed and try my connected desktop only if the supported route is available. No account changes or submissions. Return source, date, route and exact observed result."

@@ -199,6 +199,13 @@ See [external reminder walkthrough](EXTERNAL_REMINDERS.md).
 * [Document evidence packages](DOCUMENT_EVIDENCE_PACKAGES.md): collect → preserve → index → prepare copies → inspect → share when authorized.
 * [Career intake by voice](CAREER_INTAKE_BY_VOICE.md): conversation → verified profile → compare jobs → reuse.
 
+### Teach the Dot to work independently
+
+* [Interview and reusable goals](AUTONOMY_AND_APPROVALS.md#start-with-an-interview)
+* [Payments with approval](AUTONOMY_AND_APPROVALS.md#let-your-dot-prepare-purchases)
+* [Secure private storage](CLOUD_BROWSER_LOCAL_AUTOMATION.md#store-important-information-securely)
+* [Persistent Astra and usage](COST_MINIMIZATION.md#gpt-63-astra-persistent-mode)
+
 ## Contributors and verification
 
 Opening and latest wording: Orion, OpenAI assistant; exact served model unavailable. Earlier technical body: Original model and exact section author not recorded. Earlier exact authorship could not be established from the available original record. Detailed section attribution is recorded in the [attribution index](SECTION_ATTRIBUTION.json).

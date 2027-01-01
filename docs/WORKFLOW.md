@@ -154,12 +154,15 @@ Use the least expensive qualified execution route for each specific stage:
 | Parallel source research and code correction | Astra workers where offered and appropriate | Actual model and route, scoped source changes and test receipts |
 | Independent source review | Separate eligible worker with original evidence | Exact candidate, independent tests, findings and verdict |
 | Large code change or native build beyond qualified direct tools | Codex or equivalent supported coding task | Candidate revision, tests, actual usage classification |
+| Longer complex goal with repeated iterations | GPT 6.3 Astra Persistent mode if available | Clear goal, actual tests, stop condition, observed shared allowance |
 | Routine install or test on a controlled host | Qualified local model or deterministic installer | Package identity, installed state and observed target effect |
 | Native acceptance and diagnosis | Dot directly where supported; otherwise authorized target task | Actual application result and independent oracle |
 
 Astra names describe an available model choice, not a guarantee that a particular account can start a swarm or that every worker route has the same meter. Use the product's supported model and task selector when offered, and allow the coordinator to name the actual worker if a requested variant is unavailable. Never invent a model label, tool, remaining allowance or telemetry value.
 
 A local model uses resources on its host. Measure setup cost, energy, hardware contention, time, errors and repair effort. Reserve expensive usage for work that demonstrably needs it. A simple deterministic program is often better than a model for a checksum, an exact comparison, a schema test or a receipt.
+
+For a challenging goal involving several iterations, see [Persistent Astra setup and costs](COST_MINIMIZATION.md#gpt-63-astra-persistent-mode). Keep the same session for the same goal and use a separate worktree for genuinely independent edits.
 
 ### Measure an actual saving
 

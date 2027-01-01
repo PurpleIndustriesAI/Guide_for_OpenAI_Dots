@@ -43,5 +43,12 @@ class Attribution(unittest.TestCase):
         self.assertIn("private profile with the confirmed facts",j)
         self.assertIn("personal declaration",j)
         self.assertIn("initial interview and autonomy guide",r)
+    def test_persistent_cost_and_payment_approval(self):
+        cost=(ROOT/"docs/COST_MINIMIZATION.md").read_text()
+        autonomy=(ROOT/"docs/AUTONOMY_AND_APPROVALS.md").read_text()
+        for value in ("Persistent Astra in Codex", "While Resting", "25 minutes", "7 minutes", "`/persistent`"):
+            self.assertIn(value,cost)
+        for value in ("Use this for any ongoing goal","Each Wallet payment requires your review and biometric approval","temporary Wallet service interruption"):
+            self.assertIn(value,autonomy)
 if __name__=="__main__":
     unittest.main()

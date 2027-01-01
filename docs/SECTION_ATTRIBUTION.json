@@ -441,6 +441,14 @@
         {
           "section": "When it runs into a new question",
           "writer": "Orion, OpenAI assistant; exact served model unavailable"
+        },
+        {
+          "section": "Use this for any ongoing goal",
+          "writer": "Orion, OpenAI assistant; exact served model unavailable"
+        },
+        {
+          "section": "Let your Dot prepare purchases",
+          "writer": "Orion, OpenAI assistant; exact served model unavailable"
         }
       ],
       "verification": "Documentation and local fixture checks; no live action implied."
@@ -557,6 +565,10 @@
         {
           "section": "Evidence and limits",
           "writer": "Astra source worker; exact served model unavailable"
+        },
+        {
+          "section": "Store important information securely",
+          "writer": "Orion, OpenAI assistant; exact served model unavailable"
         }
       ],
       "verification": "Documentation and local fixture checks; no live action implied."
@@ -641,6 +653,14 @@
         {
           "section": "Official references",
           "writer": "Original model and exact section author not recorded"
+        },
+        {
+          "section": "GPT 6.3 Astra Persistent mode",
+          "writer": "Orion, OpenAI assistant; exact served model unavailable"
+        },
+        {
+          "section": "Costs and which option to choose",
+          "writer": "Orion, OpenAI assistant; exact served model unavailable"
         }
       ],
       "verification": "Documentation and local fixture checks; no live action implied."
@@ -1197,6 +1217,10 @@
         {
           "section": "Reminder routes",
           "writer": "Original model and exact section author not recorded"
+        },
+        {
+          "section": "Teach the Dot to work independently",
+          "writer": "Orion, OpenAI assistant; exact served model unavailable"
         }
       ],
       "verification": "Documentation and local fixture checks; no live action implied."
@@ -1479,6 +1503,10 @@
         },
         {
           "section": "Plus plan and practical workflow references",
+          "writer": "Orion, OpenAI assistant; exact served model unavailable"
+        },
+        {
+          "section": "Added January 1, 2027",
           "writer": "Orion, OpenAI assistant; exact served model unavailable"
         }
       ],
