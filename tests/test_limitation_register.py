@@ -130,6 +130,15 @@ class RegisterTests(unittest.TestCase):
         self.assertIn("scope_review", (ROOT/"catalog.json").read_text())
         for phrase in ("unrequested addition","owner approved","development impact","bold red","screen reader"):
             self.assertIn(phrase,(doc+(ROOT/"README.md").read_text()).lower())
+    def test_prose_cues_are_scope_review_not_permission(self):
+        doc=(ROOT/"docs/LIMITATIONS.md").read_text().lower()
+        workflow=(ROOT/"docs/WORKFLOW.md").read_text().lower()
+        for phrase in ("keep separate", "distinguish", "only", "rather than", "requires approval"):
+            self.assertIn(phrase,doc)
+            self.assertIn(phrase,workflow)
+        for phrase in ("review triggers", "not proof of a defect", "cue001", "cue002",
+                       "must never automatically change code or permissions", "no product behavior changed"):
+            self.assertIn(phrase,doc)
     def test_numeric_claims_observed_not_cost(self):
         doc=(ROOT/"docs/USAGE_BENCHMARK.md").read_text()
         self.assertAlmostEqual((7-2)/7*100,71.43,places=2)

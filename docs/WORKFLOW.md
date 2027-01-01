@@ -542,3 +542,8 @@ Read [Managing usage with GPT 6 Astra](https://help.openai.com/en/articles/20001
 Author: Orion, OpenAI assistant, exact served model variant unavailable. This document describes an owner reported development method with synthetic public examples. Product setup and usage wording were checked against primary OpenAI and GitHub documentation on January 1, 2027 UTC. It is not a claim that any particular account has every described capability.
 
 Read next: [developer playbook](DEVELOPER_PLAYBOOK.md), [copyable prompts](PROMPTS.md), [reliability](RELIABILITY.md), [cost and usage](COST_MINIMIZATION.md), [measurement](MEASUREMENT.md), and [source register](SOURCES.md).
+
+
+### Detect scope drift in model prose
+
+Before accepting a plan, inspect phrases such as keep separate, distinguish, only, rather than and requires approval. These may reveal a model introduced behavior that was not requested. Compare each proposed behavior against the agreed scope and actual implementation. For confirmed material additions or constraints, use the prominent label, exact source locator, owner approval state and acceptance test described in [Prose cues for scope drift](LIMITATIONS.md#prose-cues-for-scope-drift). Do not treat ordinary evidence distinctions as code changes or remove mandatory protections based on wording alone.

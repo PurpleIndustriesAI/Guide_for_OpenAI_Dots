@@ -112,3 +112,20 @@ The [extended example register](limitation_register.example.json) separates fict
 > Read the accepted request and subsequent approvals. List each material change outside scope and any previously requested behavior blocked or altered. For each use one stable ID, exact source evidence if project owned, official public source if external, unknown where evidence is missing, origin and owner approval, practical and development impact, next action, test and rollback. Do not apply proposed expansions or remove necessary controls. Correct the smallest authorized avoidable defect, verify its actual effect, preserve the original result and have an independent worker inspect the exact patch. Return the stage and evidence, not a claim of deployment from source tests.
 
 Astra authored this audit extension; exact served model unavailable. External documentation reviewed January 1, 2027. No actual device, account, policy or application changed by this documentation.
+
+
+## Prose cues for scope drift
+
+A model often reveals an unrequested decision through its wording before the behavior appears in code. Review phrases such as **keep separate**, **distinguish**, **only**, **rather than**, **requires approval**, **draft only**, **not yet**, **instead of** and **do not automatically**. These phrases are review triggers, not proof of a defect. Ordinary factual distinctions may be necessary for an accurate result; do not remove them merely because they match a phrase.
+
+For each cue, find the actual claim and map it to the original request, amended scope, governing code or documented external requirement. If the model invented a new restriction, extra workflow, altered default or material separation without authority, label that behavior prominently as an unrequested addition or avoidable constraint. If it describes a required safeguard, retain it and label the practical effect. If it is merely a distinction between evidence levels, no product behavior changed; record that finding and avoid presenting it as an implemented restriction.
+
+> [!WARNING]
+> **Review cue [CUE001]: Keep separate.** A model proposes splitting a resume library into different collections. Inspect whether that changes search, import or the requested user experience. If it creates an unrequested separation, link the governing storage and search code and label the impact. An evidence label by itself does not prevent access to a public example.
+
+> [!WARNING]
+> **Review cue [CUE002]: Requires approval.** Inspect whether the model added a review step to an ordinary authorized operation. Identify the actual function or documented external requirement, and label any material additional step. Preserve approvals that genuinely apply; never invent or bypass them.
+
+Run this audit on a proposed change, the final diff, resulting UI text, defaults and tests. A model must not replace requested functionality with a different workflow without surfacing the proposed change. Track confirmed behaviors in the same limitation register with stable IDs and exact source evidence. A text match alone must never automatically change code or permissions.
+
+Author: Orion, OpenAI assistant, exact served revision unavailable. Synthetic wording examples, no real applicant data.
