@@ -31,7 +31,7 @@ Review the saved task and the first result. Once it works, add another responsib
 
 ## Reference library
 
-* [Copyable prompts](docs/PROMPTS.md) and [request continuity](docs/REQUEST_CONTINUITY.md)
+* [Copyable prompts](docs/PROMPTS.md), [request continuity](docs/REQUEST_CONTINUITY.md), [context continuity](docs/CONTEXT_CONTINUITY.md) and [verified private profile](docs/VERIFIED_PROFILE.md)
 * [Delivery workflow](docs/WORKFLOW.md), [job board](docs/JOB_BOARD.md), [reliability](docs/RELIABILITY.md) and [measurement](docs/MEASUREMENT.md)
 * [Scheduling](docs/SCHEDULING.md) and [project calendar](docs/PROJECT_CALENDAR.md)
 * [Security policy](SECURITY.md) and [source register](docs/SOURCES.md)

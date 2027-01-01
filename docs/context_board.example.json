@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "scope": "fictional_example",
+  "board_at_utc": "2000-01-01T12:00:00Z",
+  "transition": {
+    "state": "unknown",
+    "observed_at_utc": null,
+    "source": null
+  },
+  "telemetry": {
+    "state": "unknown",
+    "remaining_percent": null,
+    "observed_at_utc": null,
+    "source": null,
+    "sample_scope": null,
+    "remaining_tokens": null
+  },
+  "message_estimate": {
+    "state": "unknown",
+    "messages": null,
+    "observed_at_utc": null,
+    "source": null,
+    "method": null,
+    "sample_count": null,
+    "limits": null,
+    "sample_tokens_per_message": null
+  },
+  "carry_forward": [
+    "DEMO01",
+    "DEMO02"
+  ],
+  "reminders": [
+    {
+      "id": "REMINDER01",
+      "state": "unknown",
+      "next_at_utc": null,
+      "receipt": null
+    }
+  ],
+  "jobs": [
+    {
+      "id": "DEMO01",
+      "state": "reviewed",
+      "evidence_kind": "source_test",
+      "evidence": "FIXTURE01",
+      "owner": "demo_worker",
+      "next_action": "Verify candidate on intended target",
+      "blocker": null
+    },
+    {
+      "id": "DEMO02",
+      "state": "unknown",
+      "evidence_kind": "attempt_receipt",
+      "evidence": "FIXTURE02",
+      "owner": "demo_coordinator",
+      "next_action": "Read original destination effect before any repeat",
+      "blocker": "Destination readback unavailable"
+    }
+  ],
+  "new_verified_outcomes": []
+}

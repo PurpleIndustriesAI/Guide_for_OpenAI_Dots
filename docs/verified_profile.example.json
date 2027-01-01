@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "scope": "fictional_example",
+  "checked_at_utc": "2000-01-01T12:00:00Z",
+  "fields": [
+    {
+      "id": "FACT01",
+      "category": "format_preference",
+      "state": "verified",
+      "value": "compact",
+      "updated_at_utc": "2000-01-01T11:00:00Z",
+      "evidence": [
+        {
+          "id": "EXAMPLE01",
+          "source_class": "owner_statement",
+          "observed_at_utc": "2000-01-01T10:00:00Z",
+          "value": "compact"
+        }
+      ],
+      "next_action": "Use for this fictional format preference",
+      "superseded_by": null
+    },
+    {
+      "id": "FACT02",
+      "category": "format_preference",
+      "state": "pending",
+      "value": null,
+      "updated_at_utc": "2000-01-01T11:01:00Z",
+      "evidence": [],
+      "next_action": "Read relevant fictional format source",
+      "superseded_by": null
+    },
+    {
+      "id": "FACT03",
+      "category": "document_format",
+      "state": "conflicted",
+      "value": null,
+      "updated_at_utc": "2000-01-01T11:02:00Z",
+      "evidence": [
+        {
+          "id": "EXAMPLE02",
+          "source_class": "owner_statement",
+          "observed_at_utc": "2000-01-01T10:00:00Z",
+          "value": "compact"
+        },
+        {
+          "id": "EXAMPLE03",
+          "source_class": "document_observation",
+          "observed_at_utc": "2000-01-01T10:05:00Z",
+          "value": "expanded"
+        }
+      ],
+      "next_action": "Reconcile fictional format evidence before use",
+      "superseded_by": null
+    }
+  ]
+}

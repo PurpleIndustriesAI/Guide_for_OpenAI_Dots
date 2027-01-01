@@ -67,3 +67,35 @@ flowchart TD
 ```
 
 Read [Dots Access compatibility](DOTS_ACCESS.md). The map describes a release checklist, not an updater.
+
+## Context continuity
+
+```mermaid
+flowchart TD
+ A[Current goal and blocker] --> B[Retrieve exact relevant record]
+ B --> C{Observed transition or telemetry}
+ C -->|Yes| D[Record source and time]
+ C -->|No| E[Record unknown]
+ D --> F[Carry open jobs and saved reminders]
+ E --> F
+ F --> G{Destination effect verified}
+ G -->|Yes| H[Record actual stage]
+ G -->|No| I[Hold uncertain effect or advance independent ready job]
+```
+
+See [context continuity](CONTEXT_CONTINUITY.md). The diagram describes a record pattern, not live monitoring.
+
+## Private profile continuity
+
+```mermaid
+flowchart TD
+ A[Task and permitted audience] --> B[Relevant private field lookup]
+ B --> C{Exact current evidence}
+ C -->|Verified| D[Use only needed value]
+ C -->|Conflict or unknown| E[Preserve source references and hold claim]
+ D --> F[Minimal private receipt]
+ E --> F
+ F --> G[Public output contains generic information only]
+```
+
+See [verified private profile](VERIFIED_PROFILE.md). This is a documentation pattern, not a profile service.

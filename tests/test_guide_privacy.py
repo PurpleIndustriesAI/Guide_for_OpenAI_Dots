@@ -1,6 +1,7 @@
 """Static public candidate guide checks. No external calls or live product tests."""
 from pathlib import Path
 import json
+import ipaddress
 import re
 import unittest
 from urllib.parse import urlsplit
@@ -14,18 +15,61 @@ PATTERNS = {
     "absolute_windows": r"(?i)(?:\b[a-z]:[\\/][^\s]+|\\\\[^\\\s]+\\[^\\\s]+)",
     "absolute_local": r"(?i)(?:^|[\s(\"'])(?:/(?:home|users|workspace|mnt|tmp|private|var/lib)/[^\s]+)",
     "phone": r"(?<!\w)(?:\+1[ .-]?)?(?:\([0-9]{3}\)[ .-]?|[0-9]{3}[ .-])[0-9]{3}[ .-][0-9]{4}(?!\w)",
-    "private_ip": r"(?<![\d.])(?:127|10)\.\d{1,3}\.\d{1,3}\.\d{1,3}(?![\d.])|(?<![\d.])192\.168\.\d{1,3}\.\d{1,3}(?![\d.])",
+    # Astra A3: public examples also reject generic credential assignments and SSN shapes.
+    "credential_assignment": r"(?i)\b(?:password|passwd|passphrase|api[_ -]?key|client[_ -]?secret|access[_ -]?token|secret[_ -]?key)\b[\"']?\s*[:=]\s*(?:\"[^\"\r\n]{4,}\"|'[^'\r\n]{4,}'|[A-Za-z0-9_./~+\-]{4,})",
+    "ssn_shape": r"(?<![\d-])\d{3}-\d{2}-\d{4}(?![\d-])",
+    "private_artifact_reference": r"(?i)\b(?:libfile_[a-z0-9_-]{16,}|file_[0-9a-f]{20,})\b",
+    "private_key_marker": r"-----BEGIN (?:[A-Z ]+ )?PRIVATE KEY-----",
+    "jwt_shape": r"\beyJ[a-zA-Z0-9_-]+\.eyJ[a-zA-Z0-9_-]+\.[a-zA-Z0-9_-]{12,}\b",
 }
 LINK = re.compile(r"\[[^\]\n]*\]\(([^)\s]+)\)")
 URL = re.compile(r'https?://[^\s<>)\]]+')
+# Astra A4: parse finite private address shapes, not every dotted number.
+IPV4_CANDIDATE = re.compile(r"(?<![\w.])(?:[0-9]{1,3}\.){3}[0-9]{1,3}(?![\w]|\.[0-9])")
+# Astra A5: tokenize and parse standard local IPv6 forms. Do not use
+# is_private alone: documentation ranges are intentionally not local here.
+IPV6_CANDIDATE = re.compile(r"(?i)(?<![\w:.])[0-9a-f:.]*:[0-9a-f:.]+(?![\w:]|\.[0-9])")
+
+def local_ipv4(address):
+    a,b,*_=address.packed
+    return a in (10,127) or (a==192 and b==168) or (a==172 and 16<=b<=31) or (a==169 and b==254)
+
+def private_address(text):
+    for match in IPV4_CANDIDATE.finditer(text):
+        try:address=ipaddress.IPv4Address(match.group())
+        except ValueError:continue
+        if local_ipv4(address):return True
+    for match in IPV6_CANDIDATE.finditer(text):
+        try:address=ipaddress.IPv6Address(match.group().rstrip('.'))
+        except ValueError:continue
+        mapped=address.ipv4_mapped
+        if mapped is not None:
+            if local_ipv4(mapped):return True
+        elif address.is_loopback or address.is_link_local or (address.packed[0] & 0xfe == 0xfc):
+            return True
+    return False
+
 def findings(text):
     out={name for name,pattern in PATTERNS.items() if re.search(pattern,text)}
+    if private_address(text):out.add("private_ip")
     for match in URL.finditer(text):
         parsed=urlsplit(match.group().rstrip(".,;"))
         official_entry = parsed.netloc=="chatgpt.com" and parsed.path=="/dots" and not parsed.fragment
         if parsed.scheme!="https" or (parsed.netloc not in ALLOWED_HOSTS and not official_entry) or parsed.query:
             out.add("unreviewed_url")
     return out
+def nested_findings(value):
+    """Inspect raw public fixture strings and keys without escaping away markers."""
+    out=set()
+    if type(value) is str:
+        return findings(value)
+    if type(value) is dict:
+        for key, item in value.items():
+            out.update(nested_findings(key));out.update(nested_findings(item))
+    elif type(value) is list:
+        for item in value:out.update(nested_findings(item))
+    return out
+
 def public_docs():
     return [ROOT/"README.md",ROOT/"SECURITY.md",ROOT/"LICENSE",ROOT/"catalog.json",*sorted((ROOT/"docs").glob("*.md")),*sorted((ROOT/"docs").glob("*.csv")),*sorted((ROOT/"docs").glob("*.json"))]
 class GuideChecks(unittest.TestCase):
@@ -38,9 +82,28 @@ class GuideChecks(unittest.TestCase):
         raw=["sample"+chr(64)+"example.invalid","https"+"://example.invalid/p",
              "C"+":\\fiction\\sample","/"+"home"+"/fiction/file",
              "ghp_"+"x"*20,"00000000-"+"0000-0000-0000-000000000000",
-             "555"+"-555-0100","192"+".168.2.1"]
+             "555"+"-555-0100","192"+".168.2.1",
+             "password"+"="+"fictional-value", "api_key"+": "+chr(34)+"fictional-value"+chr(34),
+             "000"+"-00-0000", "libfile_"+"x"*24, "-----BEGIN "+"PRIVATE KEY-----"]
         for value in raw:
             with self.subTest(value=value):self.assertTrue(findings(value))
+    def test_finite_private_address_ranges(self):
+        for token in ('10'+'.0.0.1','127'+'.255.255.255','192'+'.168.0.1','172'+'.16.0.1','172'+'.31.255.255', '169'+'.254.0.1', 'fc00'+ '::', 'FDFF'+ '::1', '['+'fd00'+ '::1'+']:443', 'sentinel '+'fd00'+ ':0:0:0:0:0:0:1'+'.'):
+            with self.subTest(category='fictional private address'):
+                self.assertIn('private_ip',findings(token))
+        for token in ('2026.12.31','version v1.2.3.4','version 1.2.3.4','172'+'.15.0.1','172'+'.32.0.1','169'+'.253.0.1','172'+'.16.999.1','2001'+':db8::1','fc00'+':invalid','2026-12-31'):
+            with self.subTest(category='not a private address'):
+                self.assertNotIn('private_ip',findings(token))
+
+    def test_standard_local_ipv6_ranges(self):
+        local=('::'+'1','0:0:0:0:0:0:0:'+'1','fe80'+'::1','FEBF'+'::1','['+'fe80'+'::1%fixture'+']:443','::ffff'+':c0a8:101','::ffff'+':7f00:1','::ffff'+':ac10:1','::ffff'+':a00:1','::ffff'+':a9fe:1','::ffff:'+ '192'+'.168.1.1')
+        for token in local:
+            with self.subTest(category='fictional local address'):
+                self.assertIn('private_ip',findings(token))
+        for token in ('2001'+':db8::1','2001'+':4860::1','::ffff'+':808:808','fe7f'+'::1','fec0'+'::1','12:34:56','2026-12-31T12:00:00Z','version 1.2.3.4','not an address '+ '::ffff:invalid'):
+            with self.subTest(category='not a standard local address'):
+                self.assertNotIn('private_ip',findings(token))
+
     def test_local_links_resolve(self):
         for path in public_docs():
             if path.suffix!=".md":continue
@@ -94,7 +157,7 @@ class GuideChecks(unittest.TestCase):
         paths={row["document"] for row in topics}
         for path in (ROOT/"docs").glob("*.md"):
             self.assertIn(str(path.relative_to(ROOT)),paths)
-        self.assertEqual(len(paths),22)
+        self.assertEqual(len(paths),24)
     def test_primary_source_register_has_no_unreviewed_urls(self):
         source=(ROOT/"docs/SOURCES.md").read_text(encoding="utf-8")
         self.assertFalse(findings(source))

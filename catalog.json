@@ -238,6 +238,34 @@
         "Qwen4"
       ],
       "document": "docs/LIMITATIONS.md"
+    },
+    {
+      "id": "GUIDE23",
+      "category": "Operations",
+      "tags": [
+        "context",
+        "compaction",
+        "job_board",
+        "receipts",
+        "blockers",
+        "memory",
+        "Qwen4"
+      ],
+      "document": "docs/CONTEXT_CONTINUITY.md"
+    },
+    {
+      "id": "GUIDE24",
+      "category": "Security",
+      "tags": [
+        "profile",
+        "private_records",
+        "provenance",
+        "verification",
+        "conflict",
+        "privacy",
+        "Qwen4"
+      ],
+      "document": "docs/VERIFIED_PROFILE.md"
     }
   ],
   "scheduling_checked": "2026-12-31",

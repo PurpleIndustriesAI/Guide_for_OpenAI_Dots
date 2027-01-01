@@ -38,3 +38,7 @@ Model attribution: retain verified actual model/revision per reported job, mark 
 [Offline setup companion](SETUP_RELEASE.md): human and agent paths, strict local configuration, capability manifest, optional local schedule draft. Official setup and activation remain user controlled.
 
 * [Dots Access compatibility](DOTS_ACCESS.md): independent companion public release status, trusted distribution, exact version evidence, verification and rollback.
+
+* [Context continuity](CONTEXT_CONTINUITY.md): observed transitions and telemetry, unknown estimates, blocker first retrieval, carry forward, stable reminders and actual outcome receipts.
+
+* [Verified private profile](VERIFIED_PROFILE.md): local owner controlled source of truth, field evidence and dates, conflict custody, narrow authorized lookup, data separation and public source audit.
