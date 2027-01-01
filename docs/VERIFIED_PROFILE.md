@@ -50,3 +50,7 @@ Use typed records, one stable fact ID, explicit evidence class and observation/u
 See [computers and permissions](COMPUTERS_AND_PERMISSIONS.md), [context continuity](CONTEXT_CONTINUITY.md), [reliable handoffs](RELIABILITY.md), and [security policy](../SECURITY.md).
 
 For a practical job search application, see [autonomous job applications and account setup](AUTONOMOUS_JOB_APPLICATIONS.md).
+
+## Contributors and verification
+
+Opening and latest wording: Orion, OpenAI assistant; exact served model unavailable. Earlier technical body: Astra source worker; exact served model unavailable. Detailed section attribution is recorded in the [attribution index](SECTION_ATTRIBUTION.json).

@@ -35,3 +35,7 @@ Before declaring a routine access or retrieval gap, exhaust distinct reasonable 
 For a routine error, provide a concise receipt: task, expected result, actual result, time, source or version, and exact next step. Exclude secrets and personal data from reports you share outside your account. If a provider incident may be relevant, check [OpenAI status](https://status.openai.com/) before changing account or device settings.
 
 Sources: [official setup and troubleshooting](https://help.openai.com/en/articles/20001530-getting-started-with-your-dot), [privacy FAQ](https://help.openai.com/en/articles/20001529-dots-privacy-security-and-safety-faqs), [shared usage](https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-shared-usage-limits).
+
+## Contributors and verification
+
+Opening and latest wording: Orion, OpenAI assistant; exact served model unavailable. Earlier technical body: Original model and exact section author not recorded. Earlier exact authorship could not be established from the available original record. Detailed section attribution is recorded in the [attribution index](SECTION_ATTRIBUTION.json).

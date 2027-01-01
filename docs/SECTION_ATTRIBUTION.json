@@ -1,0 +1,1785 @@
+{
+  "schema": 1,
+  "checked_utc": "2027-01-01T06:38:00Z",
+  "scope": "Public guide pages and released companion references; model labels are observed when available, otherwise explicitly unknown. Original section authors not identified are not inferred. A writing model and deterministic test executor are separate.",
+  "pages": [
+    {
+      "path": "README.md",
+      "opening_writer": "Orion, OpenAI assistant; exact served model unavailable",
+      "body_writer": "Orion, OpenAI assistant; exact served model unavailable",
+      "sections": [
+        {
+          "section": "What can you do with a $20 Plus subscription?",
+          "writer": "Orion, OpenAI assistant; exact served model unavailable"
+        },
+        {
+          "section": "Table of contents",
+          "writer": "Orion, OpenAI assistant; exact served model unavailable"
+        },
+        {
+          "section": "Website or desktop app?",
+          "writer": "Orion, OpenAI assistant; exact served model unavailable"
+        },
+        {
+          "section": "Make your AI and software better through repeated tests (Recursive Harness Improvement)",
+          "writer": "Orion, OpenAI assistant; exact served model unavailable"
+        },
+        {
+          "section": "Voice guided and autonomous development use cases",
+          "writer": "Orion, OpenAI assistant; exact served model unavailable"
+        },
+        {
+          "section": "Save usage and improve your software recursively",
+          "writer": "Orion, OpenAI assistant; exact served model unavailable"
+        },
+        {
+          "section": "Manual approvals or autonomous work?",
+          "writer": "Orion, OpenAI assistant; exact served model unavailable"
+        },
+        {
+          "section": "When an AI adds something you did not request",
+          "writer": "Orion, OpenAI assistant; exact served model unavailable"
+        },
+        {
+          "section": "Other useful workflows",
+          "writer": "Orion, OpenAI assistant; exact served model unavailable"
+        },
+        {
+          "section": "An honest view of Dots",
+          "writer": "Orion, OpenAI assistant; exact served model unavailable"
+        },
+        {
+          "section": "Find your starting point",
+          "writer": "Orion, OpenAI assistant; exact served model unavailable"
+        },
+        {
+          "section": "A useful working rhythm",
+          "writer": "Orion, OpenAI assistant; exact served model unavailable"
+        },
+        {
+          "section": "Daybreak for authorized security work",
+          "writer": "Orion, OpenAI assistant; exact served model unavailable"
+        },
+        {
+          "section": "AI prose and user advocacy",
+          "writer": "Orion, OpenAI assistant; exact served model unavailable"
+        },
+        {
+          "section": "Reference library",
+          "writer": "Orion, OpenAI assistant; exact served model unavailable"
+        },
+        {
+          "section": "Usage in plain language",
+          "writer": "Orion, OpenAI assistant; exact served model unavailable"
+        },
+        {
+          "section": "Standalone example software",
+          "writer": "Orion, OpenAI assistant; exact served model unavailable"
+        }
+      ],
+      "verification": "Documentation and local fixture checks; no live action implied."
+    },
+    {
+      "path": "SECURITY.md",
+      "opening_writer": "Orion, OpenAI assistant; exact served model unavailable",
+      "body_writer": "Original model and exact section author not recorded",
+      "sections": [
+        {
+          "section": "Standalone examples",
+          "writer": "Original model and exact section author not recorded"
+        }
+      ],
+      "verification": "Documentation and local fixture checks; no live action implied."
+    },
+    {
+      "path": "apps/autonomy_examples/README.md",
+      "opening_writer": "Orion, OpenAI assistant; exact served model unavailable",
+      "body_writer": "Orion, OpenAI assistant; exact served model unavailable",
+      "sections": [],
+      "verification": "Original packaged source or local example. Visible original attribution and release receipts preserved; no changes to immutable package."
+    },
+    {
+      "path": "apps/dots_setup_guide/CHANGELOG.md",
+      "opening_writer": "Astra source worker; exact served model unavailable",
+      "body_writer": "Astra source worker; exact served model unavailable",
+      "sections": [
+        {
+          "section": "1.0.0 \u00b7 December 31, 2026",
+          "writer": "Astra source worker; exact served model unavailable"
+        }
+      ],
+      "verification": "Original packaged source or local example. Visible original attribution and release receipts preserved; no changes to immutable package."
+    },
+    {
+      "path": "apps/dots_setup_guide/QWEN.md",
+      "opening_writer": "Astra source worker; exact served model unavailable",
+      "body_writer": "Astra source worker; exact served model unavailable",
+      "sections": [],
+      "verification": "Original packaged source or local example. Visible original attribution and release receipts preserved; no changes to immutable package."
+    },
+    {
+      "path": "apps/dots_setup_guide/README.md",
+      "opening_writer": "Astra source worker; exact served model unavailable",
+      "body_writer": "Astra source worker; exact served model unavailable",
+      "sections": [
+        {
+          "section": "Start in one minute",
+          "writer": "Astra source worker; exact served model unavailable"
+        },
+        {
+          "section": "Local commands",
+          "writer": "Astra source worker; exact served model unavailable"
+        },
+        {
+          "section": "Optional recurring draft",
+          "writer": "Astra source worker; exact served model unavailable"
+        },
+        {
+          "section": "Status and troubleshooting",
+          "writer": "Astra source worker; exact served model unavailable"
+        },
+        {
+          "section": "Integrity and scope",
+          "writer": "Astra source worker; exact served model unavailable"
+        }
+      ],
+      "verification": "Original packaged source or local example. Visible original attribution and release receipts preserved; no changes to immutable package."
+    },
+    {
+      "path": "apps/local_schedule_manager/README.md",
+      "opening_writer": "Orion, OpenAI assistant; exact served model unavailable",
+      "body_writer": "Astra source worker; exact served model unavailable",
+      "sections": [
+        {
+          "section": "What this app does",
+          "writer": "Astra source worker; exact served model unavailable"
+        },
+        {
+          "section": "Quick start",
+          "writer": "Astra source worker; exact served model unavailable"
+        },
+        {
+          "section": "Time and state",
+          "writer": "Astra source worker; exact served model unavailable"
+        },
+        {
+          "section": "Official scheduling and limitations",
+          "writer": "Astra source worker; exact served model unavailable"
+        },
+        {
+          "section": "Verify",
+          "writer": "Astra source worker; exact served model unavailable"
+        },
+        {
+          "section": "Simulate a reminder locally",
+          "writer": "Astra source worker; exact served model unavailable"
+        }
+      ],
+      "verification": "Original packaged source or local example. Visible original attribution and release receipts preserved; no changes to immutable package."
+    },
+    {
+      "path": "apps/local_schedule_manager/WINDOWS_ACCEPTANCE.md",
+      "opening_writer": "Astra source worker; exact served model unavailable",
+      "body_writer": "Astra source worker; exact served model unavailable",
+      "sections": [],
+      "verification": "Original packaged source or local example. Visible original attribution and release receipts preserved; no changes to immutable package."
+    },
+    {
+      "path": "apps/local_schedule_manager/docs/INDEX.md",
+      "opening_writer": "Astra source worker; exact served model unavailable",
+      "body_writer": "Astra source worker; exact served model unavailable",
+      "sections": [],
+      "verification": "Original packaged source or local example. Visible original attribution and release receipts preserved; no changes to immutable package."
+    },
+    {
+      "path": "apps/local_schedule_manager/docs/MIND_MAP.md",
+      "opening_writer": "Astra source worker; exact served model unavailable",
+      "body_writer": "Astra source worker; exact served model unavailable",
+      "sections": [],
+      "verification": "Original packaged source or local example. Visible original attribution and release receipts preserved; no changes to immutable package."
+    },
+    {
+      "path": "apps/local_schedule_manager/docs/Provider_Adapter.md",
+      "opening_writer": "Astra source worker; exact served model unavailable",
+      "body_writer": "Astra source worker; exact served model unavailable",
+      "sections": [
+        {
+          "section": "Proposed reminder plugin command template",
+          "writer": "Astra source worker; exact served model unavailable"
+        }
+      ],
+      "verification": "Original packaged source or local example. Visible original attribution and release receipts preserved; no changes to immutable package."
+    },
+    {
+      "path": "apps/local_schedule_manager/docs/QWEN.md",
+      "opening_writer": "Astra source worker; exact served model unavailable",
+      "body_writer": "Astra source worker; exact served model unavailable",
+      "sections": [
+        {
+          "section": "Reminder simulator",
+          "writer": "Astra source worker; exact served model unavailable"
+        }
+      ],
+      "verification": "Original packaged source or local example. Visible original attribution and release receipts preserved; no changes to immutable package."
+    },
+    {
+      "path": "apps/local_schedule_manager/docs/WIKI.md",
+      "opening_writer": "Astra source worker; exact served model unavailable",
+      "body_writer": "Astra source worker; exact served model unavailable",
+      "sections": [],
+      "verification": "Original packaged source or local example. Visible original attribution and release receipts preserved; no changes to immutable package."
+    },
+    {
+      "path": "docs/AI_PROSE_USER_ADVOCACY.md",
+      "opening_writer": "Orion, OpenAI assistant; exact served model unavailable",
+      "body_writer": "Orion, OpenAI assistant; exact served model unavailable",
+      "sections": [
+        {
+          "section": "Make technical writing easy to read",
+          "writer": "Orion, OpenAI assistant; exact served model unavailable"
+        },
+        {
+          "section": "Immediate user prompt",
+          "writer": "Orion, OpenAI assistant; exact served model unavailable"
+        },
+        {
+          "section": "Typical failures and better wording",
+          "writer": "Orion, OpenAI assistant; exact served model unavailable"
+        },
+        {
+          "section": "AI instructions and verification",
+          "writer": "Orion, OpenAI assistant; exact served model unavailable"
+        },
+        {
+          "section": "Products, models, cost and evidence",
+          "writer": "Orion, OpenAI assistant; exact served model unavailable"
+        },
+        {
+          "section": "When an AI writes instructions to itself instead of the reader",
+          "writer": "Orion, OpenAI assistant; exact served model unavailable"
+        }
+      ],
+      "verification": "Documentation and local fixture checks; no live action implied."
+    },
+    {
+      "path": "docs/AUTOMATION_BOT_CASE_STUDY.md",
+      "opening_writer": "Orion, OpenAI assistant; exact served model unavailable",
+      "body_writer": "Astra source worker; exact served model unavailable",
+      "sections": [
+        {
+          "section": "What Recursive Harness Improvement means",
+          "writer": "Astra source worker; exact served model unavailable"
+        },
+        {
+          "section": "What actually happened",
+          "writer": "Astra source worker; exact served model unavailable"
+        },
+        {
+          "section": "Fresh eight case reasoning acceptance",
+          "writer": "Astra source worker; exact served model unavailable"
+        },
+        {
+          "section": "What the coordinator did",
+          "writer": "Astra source worker; exact served model unavailable"
+        },
+        {
+          "section": "Reproduce the qualification loop on your own system",
+          "writer": "Astra source worker; exact served model unavailable"
+        },
+        {
+          "section": "Local Qwen instructions",
+          "writer": "Astra source worker; exact served model unavailable"
+        },
+        {
+          "section": "Instruction scaling example",
+          "writer": "Astra source worker; exact served model unavailable"
+        },
+        {
+          "section": "Measurement and promotion gates",
+          "writer": "Astra source worker; exact served model unavailable"
+        }
+      ],
+      "verification": "Documentation and local fixture checks; no live action implied.",
+      "actual_workers": [
+        {
+          "scope": "Native reasoning trials",
+          "model": "Qwen 4 35B A3B Abliterated, visible UI selection; provider artifact not independently attested",
+          "worker": "Local model with Orion direct acceptance"
+        },
+        {
+          "scope": "Offline harness and source correction",
+          "model": "Exact served Astra variant unavailable; deterministic test execution is not model inference",
+          "worker": "Astra workers and Orion verification"
+        }
+      ]
+    },
+    {
+      "path": "docs/AUTONOMOUS_APP_REFINEMENT.md",
+      "opening_writer": "Orion, OpenAI assistant; exact served model unavailable",
+      "body_writer": "OpenAI assistant; exact served model and worker label unavailable",
+      "sections": [
+        {
+          "section": "Immediate user prompt",
+          "writer": "OpenAI assistant; exact served model and worker label unavailable"
+        },
+        {
+          "section": "Human setup and first task",
+          "writer": "OpenAI assistant; exact served model and worker label unavailable"
+        },
+        {
+          "section": "Real observation and how to interpret it",
+          "writer": "OpenAI assistant; exact served model and worker label unavailable"
+        },
+        {
+          "section": "A positive browser fixture result from a separate observed correction",
+          "writer": "OpenAI assistant; exact served model and worker label unavailable"
+        },
+        {
+          "section": "Products, models and cost",
+          "writer": "OpenAI assistant; exact served model and worker label unavailable"
+        },
+        {
+          "section": "Qwen and repeated acceptance",
+          "writer": "OpenAI assistant; exact served model and worker label unavailable"
+        }
+      ],
+      "verification": "Documentation and local fixture checks; no live action implied."
+    },
+    {
+      "path": "docs/AUTONOMOUS_JOB_APPLICATIONS.md",
+      "opening_writer": "Orion, OpenAI assistant; exact served model unavailable",
+      "body_writer": "Orion, OpenAI assistant; exact served model unavailable",
+      "sections": [
+        {
+          "section": "1. Set the goal and the limits",
+          "writer": "Orion, OpenAI assistant; exact served model unavailable"
+        },
+        {
+          "section": "2. Prepare information once",
+          "writer": "Orion, OpenAI assistant; exact served model unavailable"
+        },
+        {
+          "section": "3. Connect the tools",
+          "writer": "Orion, OpenAI assistant; exact served model unavailable"
+        },
+        {
+          "section": "4. Let the Dot create a needed account",
+          "writer": "Orion, OpenAI assistant; exact served model unavailable"
+        },
+        {
+          "section": "5. Run the application loop",
+          "writer": "Orion, OpenAI assistant; exact served model unavailable"
+        },
+        {
+          "section": "6. Handle repeated approval questions",
+          "writer": "Orion, OpenAI assistant; exact served model unavailable"
+        },
+        {
+          "section": "7. Copyable autonomy instruction",
+          "writer": "Orion, OpenAI assistant; exact served model unavailable"
+        },
+        {
+          "section": "8. A small technical example",
+          "writer": "Orion, OpenAI assistant; exact served model unavailable"
+        },
+        {
+          "section": "9. For Qwen 4 35B and other agents",
+          "writer": "Orion, OpenAI assistant; exact served model unavailable"
+        }
+      ],
+      "verification": "Documentation and local fixture checks; no live action implied.",
+      "actual_workers": [
+        {
+          "scope": "Private procedures reviewed and sanitized concepts",
+          "model": "Exact served model unavailable",
+          "worker": "Astra research worker"
+        },
+        {
+          "scope": "Public prose, gate example and local tests",
+          "model": "Exact served model unavailable; Python checks",
+          "worker": "Orion"
+        }
+      ]
+    },
+    {
+      "path": "docs/AUTONOMY_AND_APPROVALS.md",
+      "opening_writer": "Orion, OpenAI assistant; exact served model unavailable",
+      "body_writer": "Orion, OpenAI assistant; exact served model unavailable",
+      "sections": [
+        {
+          "section": "Choose how much you want to review",
+          "writer": "Orion, OpenAI assistant; exact served model unavailable"
+        },
+        {
+          "section": "Why does Dots keep asking me to approve things?",
+          "writer": "Orion, OpenAI assistant; exact served model unavailable"
+        },
+        {
+          "section": "Where to review the controls",
+          "writer": "Orion, OpenAI assistant; exact served model unavailable"
+        },
+        {
+          "section": "What can go wrong with autonomous work?",
+          "writer": "Orion, OpenAI assistant; exact served model unavailable"
+        },
+        {
+          "section": "Unrequested restrictions and real guardrails",
+          "writer": "Orion, OpenAI assistant; exact served model unavailable"
+        },
+        {
+          "section": "Give the Dot a clear autonomy instruction",
+          "writer": "Orion, OpenAI assistant; exact served model unavailable"
+        },
+        {
+          "section": "Instructions for the AI",
+          "writer": "Orion, OpenAI assistant; exact served model unavailable"
+        }
+      ],
+      "verification": "Documentation and local fixture checks; no live action implied."
+    },
+    {
+      "path": "docs/BEGINNER_QUICK_START.md",
+      "opening_writer": "Orion, OpenAI assistant; exact served model unavailable",
+      "body_writer": "Orion, OpenAI assistant; exact served model unavailable",
+      "sections": [
+        {
+          "section": "Which tool do I use?",
+          "writer": "Orion, OpenAI assistant; exact served model unavailable"
+        },
+        {
+          "section": "Connect your computer to your Dot",
+          "writer": "Orion, OpenAI assistant; exact served model unavailable"
+        },
+        {
+          "section": "Enable Computer Use on the desktop",
+          "writer": "Orion, OpenAI assistant; exact served model unavailable"
+        },
+        {
+          "section": "Adjust how your Dot works",
+          "writer": "Orion, OpenAI assistant; exact served model unavailable"
+        },
+        {
+          "section": "Try these useful Codex projects",
+          "writer": "Orion, OpenAI assistant; exact served model unavailable"
+        },
+        {
+          "section": "Edit your documents",
+          "writer": "Orion, OpenAI assistant; exact served model unavailable"
+        },
+        {
+          "section": "Create a simple program",
+          "writer": "Orion, OpenAI assistant; exact served model unavailable"
+        },
+        {
+          "section": "Make an automatic email reply program",
+          "writer": "Orion, OpenAI assistant; exact served model unavailable"
+        },
+        {
+          "section": "Relay selected Discord messages to email",
+          "writer": "Orion, OpenAI assistant; exact served model unavailable"
+        },
+        {
+          "section": "Ask the Dot to manage the improvement loop",
+          "writer": "Orion, OpenAI assistant; exact served model unavailable"
+        },
+        {
+          "section": "Words you may see later in the guide",
+          "writer": "Orion, OpenAI assistant; exact served model unavailable"
+        },
+        {
+          "section": "For the AI helping a beginner",
+          "writer": "Orion, OpenAI assistant; exact served model unavailable"
+        }
+      ],
+      "verification": "Documentation and local fixture checks; no live action implied."
+    },
+    {
+      "path": "docs/CAREER_INTAKE_BY_VOICE.md",
+      "opening_writer": "Orion, OpenAI assistant; exact served model unavailable",
+      "body_writer": "Orion, OpenAI assistant; exact served model unavailable",
+      "sections": [
+        {
+          "section": "Start the conversation",
+          "writer": "Orion, OpenAI assistant; exact served model unavailable"
+        },
+        {
+          "section": "Turn the conversation into something useful",
+          "writer": "Orion, OpenAI assistant; exact served model unavailable"
+        },
+        {
+          "section": "Why this method is worth trying",
+          "writer": "Orion, OpenAI assistant; exact served model unavailable"
+        },
+        {
+          "section": "Instructions for the AI",
+          "writer": "Orion, OpenAI assistant; exact served model unavailable"
+        }
+      ],
+      "verification": "Documentation and local fixture checks; no live action implied.",
+      "actual_workers": [
+        {
+          "scope": "Earlier live voice interview and private profile preparation",
+          "model": "Exact voice/session model unavailable",
+          "worker": "Dot conversation and authorized candidate"
+        },
+        {
+          "scope": "Public generic guidance",
+          "model": "Exact served model unavailable",
+          "worker": "Orion"
+        }
+      ]
+    },
+    {
+      "path": "docs/CLOUD_BROWSER_LOCAL_AUTOMATION.md",
+      "opening_writer": "Orion, OpenAI assistant; exact served model unavailable",
+      "body_writer": "Astra source worker; exact served model unavailable",
+      "sections": [
+        {
+          "section": "Which route should I use?",
+          "writer": "Astra source worker; exact served model unavailable"
+        },
+        {
+          "section": "Website sign in without exposing credentials",
+          "writer": "Astra source worker; exact served model unavailable"
+        },
+        {
+          "section": "Named workflow: website to desktop",
+          "writer": "Astra source worker; exact served model unavailable"
+        },
+        {
+          "section": "Evidence and limits",
+          "writer": "Astra source worker; exact served model unavailable"
+        }
+      ],
+      "verification": "Documentation and local fixture checks; no live action implied."
+    },
+    {
+      "path": "docs/COMPUTERS_AND_PERMISSIONS.md",
+      "opening_writer": "Orion, OpenAI assistant; exact served model unavailable",
+      "body_writer": "Original model and exact section author not recorded",
+      "sections": [
+        {
+          "section": "Choose the right surface",
+          "writer": "Astra source worker; exact served model unavailable; later Orion, OpenAI assistant; exact served model unavailable wording"
+        },
+        {
+          "section": "First check that the AI can read your computer",
+          "writer": "Original model and exact section author not recorded"
+        },
+        {
+          "section": "Connect GitHub and verify the chosen repository",
+          "writer": "Original model and exact section author not recorded"
+        },
+        {
+          "section": "Sign in to a website",
+          "writer": "Original model and exact section author not recorded"
+        },
+        {
+          "section": "Scope before approval",
+          "writer": "Original model and exact section author not recorded"
+        }
+      ],
+      "verification": "Documentation and local fixture checks; no live action implied."
+    },
+    {
+      "path": "docs/CONTEXT_CONTINUITY.md",
+      "opening_writer": "Orion, OpenAI assistant; exact served model unavailable",
+      "body_writer": "Astra source worker; exact served model unavailable",
+      "sections": [
+        {
+          "section": "Make context changes observable without inventing them",
+          "writer": "Astra source worker; exact served model unavailable"
+        },
+        {
+          "section": "Blocker first retrieval",
+          "writer": "Astra source worker; exact served model unavailable"
+        },
+        {
+          "section": "Copyable board template",
+          "writer": "Astra source worker; exact served model unavailable"
+        },
+        {
+          "section": "Qwen 4 35B implementation guidance",
+          "writer": "Astra source worker; exact served model unavailable"
+        },
+        {
+          "section": "What compaction feels like",
+          "writer": "Orion, OpenAI assistant; exact served model unavailable"
+        },
+        {
+          "section": "Instructions for AI agents",
+          "writer": "Orion, OpenAI assistant; exact served model unavailable"
+        }
+      ],
+      "verification": "Documentation and local fixture checks; no live action implied."
+    },
+    {
+      "path": "docs/COST_MINIMIZATION.md",
+      "opening_writer": "Orion, OpenAI assistant; exact served model unavailable",
+      "body_writer": "Original model and exact section author not recorded",
+      "sections": [
+        {
+          "section": "Direct Dot work and the shared allowance",
+          "writer": "Original model and exact section author not recorded"
+        },
+        {
+          "section": "Current plan prices (USD)",
+          "writer": "Original model and exact section author not recorded"
+        },
+        {
+          "section": "Skydive and speed scaling",
+          "writer": "Original model and exact section author not recorded"
+        },
+        {
+          "section": "Official references",
+          "writer": "Original model and exact section author not recorded"
+        }
+      ],
+      "verification": "Documentation and local fixture checks; no live action implied."
+    },
+    {
+      "path": "docs/DAYBREAK_TRUSTED_ACCESS.md",
+      "opening_writer": "Orion, OpenAI assistant; exact served model unavailable",
+      "body_writer": "Astra source worker; exact served model unavailable",
+      "sections": [
+        {
+          "section": "Which route fits your work?",
+          "writer": "Astra source worker; exact served model unavailable"
+        },
+        {
+          "section": "Blue for individuals: human setup",
+          "writer": "Astra source worker; exact served model unavailable"
+        },
+        {
+          "section": "Blue and Red for organizations",
+          "writer": "Astra source worker; exact served model unavailable"
+        },
+        {
+          "section": "Which model is actually supported?",
+          "writer": "Astra source worker; exact served model unavailable"
+        },
+        {
+          "section": "Important dates to revisit",
+          "writer": "Astra source worker; exact served model unavailable"
+        },
+        {
+          "section": "Costs and budget",
+          "writer": "Astra source worker; exact served model unavailable"
+        },
+        {
+          "section": "Bounded defensive workflow: fictional repository review",
+          "writer": "Astra source worker; exact served model unavailable"
+        },
+        {
+          "section": "AI and Qwen instructions",
+          "writer": "Astra source worker; exact served model unavailable"
+        }
+      ],
+      "verification": "Documentation and local fixture checks; no live action implied."
+    },
+    {
+      "path": "docs/DEVELOPER_PLAYBOOK.md",
+      "opening_writer": "Orion, OpenAI assistant; exact served model unavailable",
+      "body_writer": "Original model and exact section author not recorded",
+      "sections": [
+        {
+          "section": "One change, one accountable owner",
+          "writer": "Original model and exact section author not recorded"
+        },
+        {
+          "section": "Compact job record",
+          "writer": "Original model and exact section author not recorded"
+        },
+        {
+          "section": "Requested behavior and material limitations",
+          "writer": "Original model and exact section author not recorded"
+        },
+        {
+          "section": "Repository access and first change",
+          "writer": "Original model and exact section author not recorded"
+        },
+        {
+          "section": "Safe release",
+          "writer": "Original model and exact section author not recorded"
+        },
+        {
+          "section": "Qwen 4 35B and other routine workers",
+          "writer": "Original model and exact section author not recorded"
+        }
+      ],
+      "verification": "Documentation and local fixture checks; no live action implied."
+    },
+    {
+      "path": "docs/DOCUMENT_EVIDENCE_PACKAGES.md",
+      "opening_writer": "Orion, OpenAI assistant; exact served model unavailable",
+      "body_writer": "Orion, OpenAI assistant; exact served model unavailable",
+      "sections": [
+        {
+          "section": "Start with the original files",
+          "writer": "Orion, OpenAI assistant; exact served model unavailable"
+        },
+        {
+          "section": "What you might ask",
+          "writer": "Orion, OpenAI assistant; exact served model unavailable"
+        },
+        {
+          "section": "Redaction and accessibility",
+          "writer": "Orion, OpenAI assistant; exact served model unavailable"
+        },
+        {
+          "section": "A useful quality check",
+          "writer": "Orion, OpenAI assistant; exact served model unavailable"
+        },
+        {
+          "section": "Instructions for the AI",
+          "writer": "Orion, OpenAI assistant; exact served model unavailable"
+        }
+      ],
+      "verification": "Documentation and local fixture checks; no live action implied.",
+      "actual_workers": [
+        {
+          "scope": "Earlier archive preparation",
+          "model": "Exact original served model unavailable; recorded historical completion, not retested",
+          "worker": "Prior ChatGPT work"
+        },
+        {
+          "scope": "Public generic guide",
+          "model": "Exact served model unavailable",
+          "worker": "Orion"
+        }
+      ]
+    },
+    {
+      "path": "docs/DOTS_ACCESS.md",
+      "opening_writer": "Original model and exact section author not recorded",
+      "body_writer": "Original model and exact section author not recorded",
+      "sections": [
+        {
+          "section": "Start with supported OpenAI Dots access",
+          "writer": "Original model and exact section author not recorded"
+        },
+        {
+          "section": "Before publishing any companion release",
+          "writer": "Original model and exact section author not recorded"
+        },
+        {
+          "section": "Update and verify",
+          "writer": "Original model and exact section author not recorded"
+        },
+        {
+          "section": "What is public today",
+          "writer": "Original model and exact section author not recorded"
+        },
+        {
+          "section": "Qwen 4 35B maintenance guide",
+          "writer": "Original model and exact section author not recorded"
+        }
+      ],
+      "verification": "Documentation and local fixture checks; no live action implied."
+    },
+    {
+      "path": "docs/EMAIL_COMPOSITION_FIELD_REPAIR.md",
+      "opening_writer": "Orion, OpenAI assistant; exact served model unavailable",
+      "body_writer": "OpenAI assistant; exact served model and worker label unavailable",
+      "sections": [
+        {
+          "section": "Immediate user prompt",
+          "writer": "OpenAI assistant; exact served model and worker label unavailable"
+        },
+        {
+          "section": "AI execution SOP",
+          "writer": "OpenAI assistant; exact served model and worker label unavailable"
+        },
+        {
+          "section": "Positive and negative controls",
+          "writer": "OpenAI assistant; exact served model and worker label unavailable"
+        },
+        {
+          "section": "Products, models and costs",
+          "writer": "OpenAI assistant; exact served model and worker label unavailable"
+        }
+      ],
+      "verification": "Documentation and local fixture checks; no live action implied."
+    },
+    {
+      "path": "docs/EVERYDAY_WORKFLOWS.md",
+      "opening_writer": "Original model and exact section author not recorded",
+      "body_writer": "Original model and exact section author not recorded",
+      "sections": [
+        {
+          "section": "Calendar and reminders",
+          "writer": "Original model and exact section author not recorded"
+        },
+        {
+          "section": "Inbox and follow up",
+          "writer": "Original model and exact section author not recorded"
+        },
+        {
+          "section": "Meeting prep and documents",
+          "writer": "Original model and exact section author not recorded"
+        },
+        {
+          "section": "Research and comparisons",
+          "writer": "Original model and exact section author not recorded"
+        },
+        {
+          "section": "Useful progress updates",
+          "writer": "Original model and exact section author not recorded"
+        },
+        {
+          "section": "Live development feedback",
+          "writer": "Original model and exact section author not recorded"
+        }
+      ],
+      "verification": "Documentation and local fixture checks; no live action implied."
+    },
+    {
+      "path": "docs/EXTERNAL_REMINDERS.md",
+      "opening_writer": "Orion, OpenAI assistant; exact served model unavailable",
+      "body_writer": "Astra source worker; exact served model unavailable",
+      "sections": [
+        {
+          "section": "1. Use the built in Dot schedule",
+          "writer": "Astra source worker; exact served model unavailable"
+        },
+        {
+          "section": "A useful development reminder pattern",
+          "writer": "Orion, OpenAI assistant; exact served model unavailable"
+        },
+        {
+          "section": "2. Ask another assistant to remind you",
+          "writer": "Astra source worker; exact served model unavailable"
+        },
+        {
+          "section": "3. Use a deterministic local reminder",
+          "writer": "Astra source worker; exact served model unavailable"
+        },
+        {
+          "section": "4. Connect a real provider only where supported",
+          "writer": "Astra source worker; exact served model unavailable"
+        },
+        {
+          "section": "Costs and limits",
+          "writer": "Astra source worker; exact served model unavailable"
+        },
+        {
+          "section": "For Qwen 4 35B and developers",
+          "writer": "Astra source worker; exact served model unavailable"
+        }
+      ],
+      "verification": "Documentation and local fixture checks; no live action implied.",
+      "actual_workers": [
+        {
+          "scope": "Local simulator source and nine CLI checks",
+          "model": "Exact served model unavailable",
+          "worker": "Astra source worker"
+        },
+        {
+          "scope": "Independent two task fixture and source readback",
+          "model": "Exact served model unavailable; Python deterministic fixture",
+          "worker": "Orion"
+        }
+      ]
+    },
+    {
+      "path": "docs/GETTING_STARTED.md",
+      "opening_writer": "Original model and exact section author not recorded",
+      "body_writer": "Original model and exact section author not recorded",
+      "sections": [
+        {
+          "section": "Check access",
+          "writer": "Original model and exact section author not recorded"
+        },
+        {
+          "section": "Choose your device",
+          "writer": "Astra source worker; exact served model unavailable; later Orion, OpenAI assistant; exact served model unavailable wording"
+        },
+        {
+          "section": "Connect only what the first job needs",
+          "writer": "Original model and exact section author not recorded"
+        },
+        {
+          "section": "Five minute first task",
+          "writer": "Original model and exact section author not recorded"
+        },
+        {
+          "section": "From a task to a responsibility",
+          "writer": "Original model and exact section author not recorded"
+        }
+      ],
+      "verification": "Documentation and local fixture checks; no live action implied."
+    },
+    {
+      "path": "docs/GIT_KNOWLEDGE_STORE.md",
+      "opening_writer": "Orion, OpenAI assistant; exact served model unavailable",
+      "body_writer": "Astra source worker; exact served model unavailable",
+      "sections": [
+        {
+          "section": "Choose the authoritative repository",
+          "writer": "Astra source worker; exact served model unavailable"
+        },
+        {
+          "section": "Organize knowledge for people and agents",
+          "writer": "Astra source worker; exact served model unavailable"
+        },
+        {
+          "section": "Repo Clean Protocol before publication",
+          "writer": "Astra source worker; exact served model unavailable"
+        },
+        {
+          "section": "Check a group of repositories before sharing them",
+          "writer": "Orion, OpenAI assistant; exact served model unavailable"
+        },
+        {
+          "section": "Named workflow: exact Git delivery",
+          "writer": "Astra source worker; exact served model unavailable"
+        },
+        {
+          "section": "Continuous integration and money",
+          "writer": "Astra source worker; exact served model unavailable"
+        },
+        {
+          "section": "Provenance and depth before parallel work",
+          "writer": "Astra source worker; exact served model unavailable"
+        }
+      ],
+      "verification": "Documentation and local fixture checks; no live action implied."
+    },
+    {
+      "path": "docs/JOB_BOARD.md",
+      "opening_writer": "Orion, OpenAI assistant; exact served model unavailable",
+      "body_writer": "Original model and exact section author not recorded",
+      "sections": [
+        {
+          "section": "Sample job board",
+          "writer": "Original model and exact section author not recorded"
+        }
+      ],
+      "verification": "Documentation and local fixture checks; no live action implied."
+    },
+    {
+      "path": "docs/LIMITATIONS.md",
+      "opening_writer": "Orion, OpenAI assistant; exact served model unavailable",
+      "body_writer": "OpenAI assistant; exact served model and worker label unavailable",
+      "sections": [
+        {
+          "section": "What happens and why you should care",
+          "writer": "Orion, OpenAI assistant; exact served model unavailable"
+        },
+        {
+          "section": "Instructions for the agent",
+          "writer": "OpenAI assistant; exact served model and worker label unavailable"
+        },
+        {
+          "section": "Resolve the behavior, not just the warning",
+          "writer": "OpenAI assistant; exact served model and worker label unavailable"
+        },
+        {
+          "section": "Prominent and accessible disclosure",
+          "writer": "OpenAI assistant; exact served model and worker label unavailable"
+        },
+        {
+          "section": "Machine readable register",
+          "writer": "OpenAI assistant; exact served model and worker label unavailable"
+        },
+        {
+          "section": "Persistence without bypass",
+          "writer": "OpenAI assistant; exact served model and worker label unavailable"
+        },
+        {
+          "section": "Acceptance requirements",
+          "writer": "OpenAI assistant; exact served model and worker label unavailable"
+        },
+        {
+          "section": "Qwen 4 35B and routine worker guidance",
+          "writer": "OpenAI assistant; exact served model and worker label unavailable"
+        },
+        {
+          "section": "Scope and provenance audit",
+          "writer": "Astra source worker; exact served model unavailable"
+        },
+        {
+          "section": "Mark the governing source",
+          "writer": "Astra source worker; exact served model unavailable"
+        },
+        {
+          "section": "Copyable review prompt for a human or Qwen 4 35B",
+          "writer": "Astra source worker; exact served model unavailable"
+        },
+        {
+          "section": "Prose cues for scope drift",
+          "writer": "Orion, OpenAI assistant; exact served model unavailable"
+        }
+      ],
+      "verification": "Documentation and local fixture checks; no live action implied."
+    },
+    {
+      "path": "docs/LLM_WIKI.md",
+      "opening_writer": "Orion, OpenAI assistant; exact served model unavailable",
+      "body_writer": "Original model and exact section author not recorded",
+      "sections": [
+        {
+          "section": "Start and verify",
+          "writer": "Original model and exact section author not recorded"
+        },
+        {
+          "section": "Offline setup companion",
+          "writer": "Original model and exact section author not recorded"
+        },
+        {
+          "section": "App refinement use cases",
+          "writer": "Original model and exact section author not recorded"
+        },
+        {
+          "section": "Complete categorized guide index",
+          "writer": "Orion, OpenAI assistant; exact served model unavailable"
+        },
+        {
+          "section": "Access",
+          "writer": "Original model and exact section author not recorded"
+        },
+        {
+          "section": "Applications",
+          "writer": "Original model and exact section author not recorded"
+        },
+        {
+          "section": "Automation",
+          "writer": "Original model and exact section author not recorded"
+        },
+        {
+          "section": "Costs",
+          "writer": "Original model and exact section author not recorded"
+        },
+        {
+          "section": "Delivery",
+          "writer": "Original model and exact section author not recorded"
+        },
+        {
+          "section": "Development",
+          "writer": "Original model and exact section author not recorded"
+        },
+        {
+          "section": "Everyday",
+          "writer": "Original model and exact section author not recorded"
+        },
+        {
+          "section": "Everyday work",
+          "writer": "Original model and exact section author not recorded"
+        },
+        {
+          "section": "Getting started",
+          "writer": "Original model and exact section author not recorded"
+        },
+        {
+          "section": "Knowledge",
+          "writer": "Original model and exact section author not recorded"
+        },
+        {
+          "section": "Measurement",
+          "writer": "Original model and exact section author not recorded"
+        },
+        {
+          "section": "Operations",
+          "writer": "Original model and exact section author not recorded"
+        },
+        {
+          "section": "Prompts",
+          "writer": "Original model and exact section author not recorded"
+        },
+        {
+          "section": "Reliability",
+          "writer": "Original model and exact section author not recorded"
+        },
+        {
+          "section": "Security",
+          "writer": "Original model and exact section author not recorded"
+        },
+        {
+          "section": "Support",
+          "writer": "Original model and exact section author not recorded"
+        },
+        {
+          "section": "Writing and advocacy",
+          "writer": "Original model and exact section author not recorded"
+        }
+      ],
+      "verification": "Documentation and local fixture checks; no live action implied."
+    },
+    {
+      "path": "docs/MEASUREMENT.md",
+      "opening_writer": "Orion, OpenAI assistant; exact served model unavailable",
+      "body_writer": "Original model and exact section author not recorded",
+      "sections": [
+        {
+          "section": "Equal scope example",
+          "writer": "Original model and exact section author not recorded"
+        },
+        {
+          "section": "Classify a computer task by actual route",
+          "writer": "Original model and exact section author not recorded"
+        },
+        {
+          "section": "How to measure fairly",
+          "writer": "Original model and exact section author not recorded"
+        },
+        {
+          "section": "Dated app refinement use cases",
+          "writer": "Original model and exact section author not recorded"
+        }
+      ],
+      "verification": "Documentation and local fixture checks; no live action implied."
+    },
+    {
+      "path": "docs/MIND_MAP.md",
+      "opening_writer": "Orion, OpenAI assistant; exact served model unavailable",
+      "body_writer": "Original model and exact section author not recorded",
+      "sections": [
+        {
+          "section": "Choose a route",
+          "writer": "Original model and exact section author not recorded"
+        },
+        {
+          "section": "Website or desktop app",
+          "writer": "Original model and exact section author not recorded"
+        },
+        {
+          "section": "Authorized cybersecurity workflow",
+          "writer": "Original model and exact section author not recorded"
+        },
+        {
+          "section": "Material behavior and limitations",
+          "writer": "Original model and exact section author not recorded"
+        },
+        {
+          "section": "Offline setup companion",
+          "writer": "Original model and exact section author not recorded"
+        },
+        {
+          "section": "Companion release evidence",
+          "writer": "Original model and exact section author not recorded"
+        },
+        {
+          "section": "Context continuity",
+          "writer": "Original model and exact section author not recorded"
+        },
+        {
+          "section": "Private profile continuity",
+          "writer": "Original model and exact section author not recorded"
+        },
+        {
+          "section": "Recursive Harness Improvement",
+          "writer": "Original model and exact section author not recorded"
+        },
+        {
+          "section": "New account to verified software delivery",
+          "writer": "Original model and exact section author not recorded"
+        },
+        {
+          "section": "Live feedback and autonomous development",
+          "writer": "Original model and exact section author not recorded"
+        },
+        {
+          "section": "User advocacy and writing",
+          "writer": "Original model and exact section author not recorded"
+        },
+        {
+          "section": "Git and browser routes",
+          "writer": "Original model and exact section author not recorded"
+        },
+        {
+          "section": "Reminder routes",
+          "writer": "Original model and exact section author not recorded"
+        }
+      ],
+      "verification": "Documentation and local fixture checks; no live action implied."
+    },
+    {
+      "path": "docs/PROJECT_CALENDAR.md",
+      "opening_writer": "Orion, OpenAI assistant; exact served model unavailable",
+      "body_writer": "Astra source worker; exact served model unavailable",
+      "sections": [
+        {
+          "section": "What worked in practice",
+          "writer": "Orion, OpenAI assistant; exact served model unavailable"
+        }
+      ],
+      "verification": "Documentation and local fixture checks; no live action implied.",
+      "actual_workers": [
+        {
+          "scope": "Historical Windows refresh and independent destination readback",
+          "worker": "Earlier recorded workers; specific identities unavailable",
+          "model": "Unknown; historical receipt not rerun"
+        }
+      ]
+    },
+    {
+      "path": "docs/PROJECT_INSTRUCTION_PACKS.md",
+      "opening_writer": "Orion, OpenAI assistant; exact served model unavailable",
+      "body_writer": "Orion, OpenAI assistant; exact served model unavailable",
+      "sections": [
+        {
+          "section": "Why this matters",
+          "writer": "Orion, OpenAI assistant; exact served model unavailable"
+        },
+        {
+          "section": "A concrete example from Lauren Tan",
+          "writer": "Orion, OpenAI assistant; exact served model unavailable"
+        },
+        {
+          "section": "Select the right layer",
+          "writer": "Orion, OpenAI assistant; exact served model unavailable"
+        },
+        {
+          "section": "Create a reusable pack",
+          "writer": "Orion, OpenAI assistant; exact served model unavailable"
+        },
+        {
+          "section": "Named workflow: Swap Project Instructions",
+          "writer": "Orion, OpenAI assistant; exact served model unavailable"
+        },
+        {
+          "section": "Cost and evidence",
+          "writer": "Orion, OpenAI assistant; exact served model unavailable"
+        }
+      ],
+      "verification": "Documentation and local fixture checks; no live action implied."
+    },
+    {
+      "path": "docs/PROMPTS.md",
+      "opening_writer": "Orion, OpenAI assistant; exact served model unavailable",
+      "body_writer": "Original model and exact section author not recorded",
+      "sections": [
+        {
+          "section": "Single request",
+          "writer": "Original model and exact section author not recorded"
+        },
+        {
+          "section": "Save operating instructions",
+          "writer": "Original model and exact section author not recorded"
+        },
+        {
+          "section": "First repository review",
+          "writer": "Original model and exact section author not recorded"
+        },
+        {
+          "section": "Job board",
+          "writer": "Original model and exact section author not recorded"
+        },
+        {
+          "section": "Scheduled follow through",
+          "writer": "Original model and exact section author not recorded"
+        },
+        {
+          "section": "A prompt is not a permission",
+          "writer": "Original model and exact section author not recorded"
+        }
+      ],
+      "verification": "Documentation and local fixture checks; no live action implied."
+    },
+    {
+      "path": "docs/Product_Evaluation.md",
+      "opening_writer": "Orion, OpenAI assistant; exact served model unavailable",
+      "body_writer": "Astra source worker; exact served model unavailable",
+      "sections": [
+        {
+          "section": "Where Dots works well, and where it needs work",
+          "writer": "Astra source worker; exact served model unavailable"
+        },
+        {
+          "section": "Context and usage",
+          "writer": "Orion, OpenAI assistant; exact served model unavailable"
+        },
+        {
+          "section": "A repeatable improvement loop",
+          "writer": "Astra source worker; exact served model unavailable"
+        }
+      ],
+      "verification": "Documentation and local fixture checks; no live action implied.",
+      "actual_workers": [
+        {
+          "scope": "Original owner observations and product evaluation",
+          "model": "Astra exact served variant unavailable",
+          "worker": "Astra source writer"
+        },
+        {
+          "scope": "SVG revisions and visual check",
+          "model": "Exact served model unavailable",
+          "worker": "Orion"
+        }
+      ]
+    },
+    {
+      "path": "docs/RELIABILITY.md",
+      "opening_writer": "Orion, OpenAI assistant; exact served model unavailable",
+      "body_writer": "Original model and exact section author not recorded",
+      "sections": [
+        {
+          "section": "Acceptance ladder",
+          "writer": "Original model and exact section author not recorded"
+        },
+        {
+          "section": "Verification checklist",
+          "writer": "Original model and exact section author not recorded"
+        },
+        {
+          "section": "Synthetic regression cases",
+          "writer": "Original model and exact section author not recorded"
+        },
+        {
+          "section": "Publication, installation and verification",
+          "writer": "Original model and exact section author not recorded"
+        }
+      ],
+      "verification": "Documentation and local fixture checks; no live action implied."
+    },
+    {
+      "path": "docs/REQUEST_CONTINUITY.md",
+      "opening_writer": "Orion, OpenAI assistant; exact served model unavailable",
+      "body_writer": "Astra source worker; exact served model unavailable",
+      "sections": [
+        {
+          "section": "Intake and continuity",
+          "writer": "Astra source worker; exact served model unavailable"
+        },
+        {
+          "section": "Reconcile during active work",
+          "writer": "Astra source worker; exact served model unavailable"
+        },
+        {
+          "section": "Agent first index",
+          "writer": "Astra source worker; exact served model unavailable"
+        },
+        {
+          "section": "Qwen 4 35B implementation guidance",
+          "writer": "Astra source worker; exact served model unavailable"
+        }
+      ],
+      "verification": "Documentation and local fixture checks; no live action implied."
+    },
+    {
+      "path": "docs/SCHEDULING.md",
+      "opening_writer": "Orion, OpenAI assistant; exact served model unavailable",
+      "body_writer": "Astra source worker; exact served model unavailable",
+      "sections": [
+        {
+          "section": "What the product supports",
+          "writer": "Astra source worker; exact served model unavailable"
+        },
+        {
+          "section": "Distinct ChatGPT scheduled task limits",
+          "writer": "Astra source worker; exact served model unavailable"
+        },
+        {
+          "section": "Configure and verify one schedule",
+          "writer": "Astra source worker; exact served model unavailable"
+        },
+        {
+          "section": "Keep the ledger distinct from notifications",
+          "writer": "Astra source worker; exact served model unavailable"
+        },
+        {
+          "section": "Bounded recursive improvement",
+          "writer": "Astra source worker; exact served model unavailable"
+        },
+        {
+          "section": "Optional standalone scheduling interface",
+          "writer": "Astra source worker; exact served model unavailable"
+        },
+        {
+          "section": "Qwen 4 35B instructions",
+          "writer": "Astra source worker; exact served model unavailable"
+        }
+      ],
+      "verification": "Documentation and local fixture checks; no live action implied."
+    },
+    {
+      "path": "docs/SETUP_RELEASE.md",
+      "opening_writer": "Original model and exact section author not recorded",
+      "body_writer": "Original model and exact section author not recorded",
+      "sections": [
+        {
+          "section": "One minute human path",
+          "writer": "Original model and exact section author not recorded"
+        },
+        {
+          "section": "Agent path",
+          "writer": "Original model and exact section author not recorded"
+        },
+        {
+          "section": "Platform and account scope",
+          "writer": "Original model and exact section author not recorded"
+        },
+        {
+          "section": "Material limitations",
+          "writer": "Original model and exact section author not recorded"
+        },
+        {
+          "section": "Published offline release",
+          "writer": "Original model and exact section author not recorded"
+        },
+        {
+          "section": "Test evidence",
+          "writer": "Original model and exact section author not recorded"
+        }
+      ],
+      "verification": "Documentation and local fixture checks; no live action implied."
+    },
+    {
+      "path": "docs/SOURCES.md",
+      "opening_writer": "Orion, OpenAI assistant; exact served model unavailable",
+      "body_writer": "Original model and exact section author not recorded",
+      "sections": [
+        {
+          "section": "App refinement source check",
+          "writer": "Orion, OpenAI assistant; exact served model unavailable"
+        },
+        {
+          "section": "How to maintain this guide",
+          "writer": "Original model and exact section author not recorded"
+        },
+        {
+          "section": "Setup companion references",
+          "writer": "Astra source worker; exact served model unavailable"
+        },
+        {
+          "section": "Git and browser route references",
+          "writer": "Astra source worker; exact served model unavailable"
+        },
+        {
+          "section": "Instruction scaffolding",
+          "writer": "Original model and exact section author not recorded"
+        },
+        {
+          "section": "External reminders",
+          "writer": "Original model and exact section author not recorded"
+        },
+        {
+          "section": "Beginner and plain language references",
+          "writer": "Orion, OpenAI assistant; exact served model unavailable"
+        },
+        {
+          "section": "Approval and autonomy references",
+          "writer": "Orion, OpenAI assistant; exact served model unavailable"
+        },
+        {
+          "section": "Autonomous application workflow",
+          "writer": "Orion, OpenAI assistant; exact served model unavailable"
+        },
+        {
+          "section": "Plus plan and practical workflow references",
+          "writer": "Orion, OpenAI assistant; exact served model unavailable"
+        }
+      ],
+      "verification": "Documentation and local fixture checks; no live action implied."
+    },
+    {
+      "path": "docs/TROUBLESHOOTING.md",
+      "opening_writer": "Orion, OpenAI assistant; exact served model unavailable",
+      "body_writer": "Original model and exact section author not recorded",
+      "sections": [],
+      "verification": "Documentation and local fixture checks; no live action implied."
+    },
+    {
+      "path": "docs/USAGE_BENCHMARK.md",
+      "opening_writer": "Orion, OpenAI assistant; exact served model unavailable",
+      "body_writer": "Orion, OpenAI assistant; exact served model unavailable",
+      "sections": [
+        {
+          "section": "Actual results",
+          "writer": "Orion, OpenAI assistant; exact served model unavailable"
+        },
+        {
+          "section": "Numeric comparison without synthetic savings",
+          "writer": "Orion, OpenAI assistant; exact served model unavailable"
+        },
+        {
+          "section": "Reproduce the benchmark",
+          "writer": "Orion, OpenAI assistant; exact served model unavailable"
+        },
+        {
+          "section": "B01: exact structured result",
+          "writer": "Orion, OpenAI assistant; exact served model unavailable"
+        },
+        {
+          "section": "B02: bounded source implementation",
+          "writer": "Orion, OpenAI assistant; exact served model unavailable"
+        },
+        {
+          "section": "B03: recursive source correction",
+          "writer": "Orion, OpenAI assistant; exact served model unavailable"
+        },
+        {
+          "section": "Plan prices and cost categories",
+          "writer": "Orion, OpenAI assistant; exact served model unavailable"
+        },
+        {
+          "section": "Detailed desktop measurement route",
+          "writer": "Orion, OpenAI assistant; exact served model unavailable"
+        },
+        {
+          "section": "Next measurement: complete comparable delivery cycles",
+          "writer": "Orion, OpenAI assistant; exact served model unavailable"
+        },
+        {
+          "section": "App refinement use case budgets",
+          "writer": "Orion, OpenAI assistant; exact served model unavailable"
+        }
+      ],
+      "verification": "Documentation and local fixture checks; no live action implied.",
+      "actual_workers": [
+        {
+          "scope": "B01/B02 direct computation",
+          "model": "Exact Dot model unavailable; deterministic tool execution",
+          "worker": "Orion"
+        },
+        {
+          "scope": "B01/B02 Codex",
+          "model": "GPT 6.2 Sol low",
+          "worker": "Codex"
+        },
+        {
+          "scope": "B01 Classic",
+          "model": "GPT 6.3 Astra High, native selection",
+          "worker": "ChatGPT Classic"
+        },
+        {
+          "scope": "B03 source author and review",
+          "model": "GPT 6.2 Astra low, as recorded in case",
+          "worker": "Separate source author and independent reviewer"
+        }
+      ]
+    },
+    {
+      "path": "docs/VERIFIED_PROFILE.md",
+      "opening_writer": "Orion, OpenAI assistant; exact served model unavailable",
+      "body_writer": "Astra source worker; exact served model unavailable",
+      "sections": [
+        {
+          "section": "Keep one private source of truth",
+          "writer": "Astra source worker; exact served model unavailable"
+        },
+        {
+          "section": "Field level evidence and timestamps",
+          "writer": "Astra source worker; exact served model unavailable"
+        },
+        {
+          "section": "Use the profile narrowly before work",
+          "writer": "Astra source worker; exact served model unavailable"
+        },
+        {
+          "section": "Fictional example and audit practice",
+          "writer": "Astra source worker; exact served model unavailable"
+        },
+        {
+          "section": "Qwen 4 35B implementation guidance",
+          "writer": "Astra source worker; exact served model unavailable"
+        }
+      ],
+      "verification": "Documentation and local fixture checks; no live action implied."
+    },
+    {
+      "path": "docs/VOICE_GUIDED_APP_REFINEMENT.md",
+      "opening_writer": "Orion, OpenAI assistant; exact served model unavailable",
+      "body_writer": "OpenAI assistant; exact served model and worker label unavailable",
+      "sections": [
+        {
+          "section": "Human setup",
+          "writer": "OpenAI assistant; exact served model and worker label unavailable"
+        },
+        {
+          "section": "A complete example",
+          "writer": "OpenAI assistant; exact served model and worker label unavailable"
+        },
+        {
+          "section": "Copyable coordinator and local worker instructions",
+          "writer": "OpenAI assistant; exact served model and worker label unavailable"
+        },
+        {
+          "section": "Products, models and cost",
+          "writer": "OpenAI assistant; exact served model and worker label unavailable"
+        },
+        {
+          "section": "Feedback record and privacy",
+          "writer": "OpenAI assistant; exact served model and worker label unavailable"
+        }
+      ],
+      "verification": "Documentation and local fixture checks; no live action implied."
+    },
+    {
+      "path": "docs/WORKFLOW.md",
+      "opening_writer": "Orion, OpenAI assistant; exact served model unavailable",
+      "body_writer": "Orion, OpenAI assistant; exact served model unavailable",
+      "sections": [
+        {
+          "section": "The improvement loop in plain language",
+          "writer": "Orion, OpenAI assistant; exact served model unavailable"
+        },
+        {
+          "section": "Recursive Harness Improvement in practice",
+          "writer": "Orion, OpenAI assistant; exact served model unavailable"
+        },
+        {
+          "section": "1. Start with a new account",
+          "writer": "Orion, OpenAI assistant; exact served model unavailable"
+        },
+        {
+          "section": "Choose a surface first",
+          "writer": "Astra source worker; exact served model unavailable; later Orion, OpenAI assistant; exact served model unavailable wording"
+        },
+        {
+          "section": "Set up the human side",
+          "writer": "Astra source worker; exact served model unavailable; later Orion, OpenAI assistant; exact served model unavailable wording"
+        },
+        {
+          "section": "Install and configure GitHub",
+          "writer": "Orion, OpenAI assistant; exact served model unavailable"
+        },
+        {
+          "section": "Configure coding environments and optional companion tools",
+          "writer": "Orion, OpenAI assistant; exact served model unavailable"
+        },
+        {
+          "section": "Qwen 4 35B setup and acceptance prompt",
+          "writer": "Orion, OpenAI assistant; exact served model unavailable"
+        },
+        {
+          "section": "2. Test computer use before depending on it",
+          "writer": "Orion, OpenAI assistant; exact served model unavailable"
+        },
+        {
+          "section": "3. The savings and routing strategy",
+          "writer": "Orion, OpenAI assistant; exact served model unavailable"
+        },
+        {
+          "section": "Measure an actual saving",
+          "writer": "Orion, OpenAI assistant; exact served model unavailable"
+        },
+        {
+          "section": "4. Build the first real software job",
+          "writer": "Orion, OpenAI assistant; exact served model unavailable"
+        },
+        {
+          "section": "Phase A: Intake and scope",
+          "writer": "Orion, OpenAI assistant; exact served model unavailable"
+        },
+        {
+          "section": "Phase B: Route to independent source workers",
+          "writer": "Orion, OpenAI assistant; exact served model unavailable"
+        },
+        {
+          "section": "Phase C: Independent review and source verification",
+          "writer": "Orion, OpenAI assistant; exact served model unavailable"
+        },
+        {
+          "section": "Phase D: Prepare a verified release",
+          "writer": "Orion, OpenAI assistant; exact served model unavailable"
+        },
+        {
+          "section": "Phase E: Have Codex or the qualified local model install and test",
+          "writer": "Orion, OpenAI assistant; exact served model unavailable"
+        },
+        {
+          "section": "Phase F: The Dot does acceptance",
+          "writer": "Orion, OpenAI assistant; exact served model unavailable"
+        },
+        {
+          "section": "Scope and antifeature review before integration",
+          "writer": "Orion, OpenAI assistant; exact served model unavailable"
+        },
+        {
+          "section": "5. The recursive improvement loop",
+          "writer": "Orion, OpenAI assistant; exact served model unavailable"
+        },
+        {
+          "section": "6. Instructions for the Dot and smaller models",
+          "writer": "Orion, OpenAI assistant; exact served model unavailable"
+        },
+        {
+          "section": "Machine readable example record",
+          "writer": "Orion, OpenAI assistant; exact served model unavailable"
+        },
+        {
+          "section": "7. Keep the system organized and working over time",
+          "writer": "Orion, OpenAI assistant; exact served model unavailable"
+        },
+        {
+          "section": "8. First day checklist",
+          "writer": "Orion, OpenAI assistant; exact served model unavailable"
+        },
+        {
+          "section": "9. Detailed operator playbook",
+          "writer": "Orion, OpenAI assistant; exact served model unavailable"
+        },
+        {
+          "section": "A. Build the project control record before work begins",
+          "writer": "Orion, OpenAI assistant; exact served model unavailable"
+        },
+        {
+          "section": "B. Practice actual computer input with a known result",
+          "writer": "Orion, OpenAI assistant; exact served model unavailable"
+        },
+        {
+          "section": "C. Walk through a small source correction from beginning to end",
+          "writer": "Orion, OpenAI assistant; exact served model unavailable"
+        },
+        {
+          "section": "D. Handoff contract and terminal receipt",
+          "writer": "Orion, OpenAI assistant; exact served model unavailable"
+        },
+        {
+          "section": "E. What to do when the process stalls",
+          "writer": "Orion, OpenAI assistant; exact served model unavailable"
+        },
+        {
+          "section": "F. Review rhythm for a long-running program",
+          "writer": "Orion, OpenAI assistant; exact served model unavailable"
+        },
+        {
+          "section": "10. Record actual desktop usage analytics",
+          "writer": "Orion, OpenAI assistant; exact served model unavailable"
+        },
+        {
+          "section": "Detect scope drift in model prose",
+          "writer": "Orion, OpenAI assistant; exact served model unavailable"
+        },
+        {
+          "section": "App refinement paths",
+          "writer": "Orion, OpenAI assistant; exact served model unavailable"
+        }
+      ],
+      "verification": "Documentation and local fixture checks; no live action implied."
+    },
+    {
+      "path": "docs/YOUTUBE_ACCEPTANCE_BATTERY.md",
+      "opening_writer": "Orion, OpenAI assistant; exact served model unavailable",
+      "body_writer": "OpenAI assistant; exact served model and worker label unavailable",
+      "sections": [
+        {
+          "section": "Immediate user prompt",
+          "writer": "OpenAI assistant; exact served model and worker label unavailable"
+        },
+        {
+          "section": "Setup and route",
+          "writer": "OpenAI assistant; exact served model and worker label unavailable"
+        },
+        {
+          "section": "Artist video identity and human validation",
+          "writer": "Orion, OpenAI assistant; exact served model unavailable"
+        },
+        {
+          "section": "Exact test sequence",
+          "writer": "OpenAI assistant; exact served model and worker label unavailable"
+        },
+        {
+          "section": "Qwen instructions",
+          "writer": "OpenAI assistant; exact served model and worker label unavailable"
+        },
+        {
+          "section": "Products, models and cost",
+          "writer": "OpenAI assistant; exact served model and worker label unavailable"
+        }
+      ],
+      "verification": "Documentation and local fixture checks; no live action implied."
+    }
+  ]
+}

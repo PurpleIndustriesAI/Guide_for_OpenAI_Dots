@@ -525,6 +525,36 @@
         "testing"
       ],
       "document": "docs/AUTONOMOUS_JOB_APPLICATIONS.md"
+    },
+    {
+      "id": "GUIDE41",
+      "category": "Everyday work",
+      "tags": [
+        "documents",
+        "pdf",
+        "evidence",
+        "privacy",
+        "redaction",
+        "zip",
+        "review",
+        "organization"
+      ],
+      "document": "docs/DOCUMENT_EVIDENCE_PACKAGES.md"
+    },
+    {
+      "id": "GUIDE42",
+      "category": "Getting started",
+      "tags": [
+        "voice",
+        "employment",
+        "career",
+        "private_profile",
+        "resume",
+        "beginner",
+        "consent",
+        "portable"
+      ],
+      "document": "docs/CAREER_INTAKE_BY_VOICE.md"
     }
   ],
   "scheduling_checked": "2026-12-31",

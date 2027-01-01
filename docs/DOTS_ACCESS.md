@@ -40,3 +40,7 @@ Maintainers should review the compatibility record whenever a public release is 
 ## Qwen 4 35B maintenance guide
 
 Read the public compatibility record and the exact approved public release evidence. Keep unknown release, version, platform and signature values empty until verified. Never derive public artifacts from private source or a device receipt without explicit publication approval and a separate privacy review. Run the guide tests, review all external links against current official documentation, and distinguish actual native acceptance from a source test. Do not create an installer, registration, automatic update or access grant from this document. Source author: Astra, exact served model revision unavailable.
+
+## Contributors and verification
+
+Opening and latest wording: Original model and exact section author not recorded. Earlier technical body: Original model and exact section author not recorded. Earlier exact authorship could not be established from the available original record. Detailed section attribution is recorded in the [attribution index](SECTION_ATTRIBUTION.json).

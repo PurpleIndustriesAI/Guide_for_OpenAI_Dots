@@ -68,3 +68,7 @@ Published US monthly prices: Plus $20; Pro 100 $100, Pro 200 $200, Pro 500 $500.
 Check the [credit rate card](https://help.openai.com/en/articles/12642688-chatgpt-rate-card-for-plus-pro-and-business), [Voice](https://help.openai.com/en/articles/20001274-chatgpt-voice), and [connected app permissions](https://learn.chatgpt.com/docs/dots/computers-and-apps). The actual task duration and cost are unknown. This recipe authorizes no new paid work.
 
 Source writer: OpenAI assistant, exact served variant unavailable. See [Voice guided refinement](VOICE_GUIDED_APP_REFINEMENT.md), [autonomous equivalent](AUTONOMOUS_APP_REFINEMENT.md) and [case register](APP_REFINEMENT_CASES.json).
+
+## Contributors and verification
+
+Opening and latest wording: Orion, OpenAI assistant; exact served model unavailable. Earlier technical body: OpenAI assistant; exact served model and worker label unavailable. Detailed section attribution is recorded in the [attribution index](SECTION_ATTRIBUTION.json).

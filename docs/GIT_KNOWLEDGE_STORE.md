@@ -38,6 +38,12 @@ dist/
 
 Review actual tracked files; ignore rules do not untrack already committed files. Removing a file from a new commit does not remove its prior versions. If a secret may have escaped, stop exposure and revoke or rotate it through the approved provider first. Handle history cleanup as a separate owner approved incident plan, including affected clones, forks, cached views, release assets and other retained copies. Never print or test a suspected credential. [GitHub sensitive data guidance](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/removing-sensitive-data-from-a-repository) explains the separate history operation and its limits.
 
+## Check a group of repositories before sharing them
+
+If you maintain several projects, start with a list of the repositories changed during your chosen period. Check which are public, then examine the exact changed files, generated outputs and release assets for personal information or credentials. Check the repository security settings and open alerts where you have access. Record what you actually observed.
+
+A prior portfolio review demonstrated that checking each public repository's secret scanning setting and reading the corrected setting back is feasible. A zero open alert count is not a guarantee that all sensitive information has been found. Keep private audit details in the private record. Do not publish secret values, rewrite history or resolve alerts without checking the issue and authorized remedy.
+
 ## Named workflow: exact Git delivery
 
 Human operator: choose the repo, approved branch and precise changed paths. First inspect these commands from a clean disposable worktree of the intended repo; do not print a remote URL if it embeds credentials. Replace the fictional paths and branch only after checking the real ones.
@@ -87,3 +93,9 @@ Lauren Tan's [pstack README](https://github.com/cursor/plugins/blob/6806285baa69
 See [developer playbook](DEVELOPER_PLAYBOOK.md), [workflow](WORKFLOW.md), [recursive harness improvement](AUTOMATION_BOT_CASE_STUDY.md), [source register](SOURCES.md) and [machine catalog](../catalog.json).
 
 For reusable Git hosted project instructions, see [Project instruction packs](PROJECT_INSTRUCTION_PACKS.md). Keep active pointers, revisions, retirement conditions and task scope indexed.
+
+## Contributors and verification
+
+Opening and latest wording: Orion, OpenAI assistant; exact served model unavailable. Earlier technical body: Astra source worker; exact served model unavailable. Detailed section attribution is recorded in the [attribution index](SECTION_ATTRIBUTION.json).
+
+Section specific contributions: Check a group of repositories before sharing them (Orion, OpenAI assistant; exact served model unavailable).

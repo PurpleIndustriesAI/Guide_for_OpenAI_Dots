@@ -41,3 +41,7 @@ This prompt requests an authorized task; pasted text itself does not prove it wa
 ## A prompt is not a permission
 
 A saved direction guides supported actions; it cannot grant a missing plugin, device or service permission, change the current account entitlement, force a new credit approval or override required human steps. State your intended boundaries, then review the actual controls. See [computers and permissions](COMPUTERS_AND_PERMISSIONS.md).
+
+## Contributors and verification
+
+Opening and latest wording: Orion, OpenAI assistant; exact served model unavailable. Earlier technical body: Original model and exact section author not recorded. Earlier exact authorship could not be established from the available original record. Detailed section attribution is recorded in the [attribution index](SECTION_ATTRIBUTION.json).

@@ -72,6 +72,9 @@ See [candid product evaluation](Product_Evaluation.md) for the owner reported ex
 
 * [Manual approval and autonomous work](AUTONOMY_AND_APPROVALS.md): compare review, scoped autonomy, real guardrails and unwanted behavior.
 
+* [Document evidence packages](DOCUMENT_EVIDENCE_PACKAGES.md): original files, index, privacy and checked final outputs.
+* [Career intake by voice](CAREER_INTAKE_BY_VOICE.md): confirmed facts, practical roles and reusable private profile.
+
 ## Complete categorized guide index
 
 Each row has its stable ID and tags. The [machine catalog](../catalog.json) contains the same records.
@@ -127,6 +130,12 @@ Each row has its stable ID and tags. The [machine catalog](../catalog.json) cont
 | --- | --- | --- |
 | GUIDE15 | [Everyday workflows](EVERYDAY_WORKFLOWS.md) | calendar, email, documents, reminders |
 
+### Everyday work
+
+| ID | Guide | Tags |
+| --- | --- | --- |
+| GUIDE41 | [Organize documents and evidence into a useful package](DOCUMENT_EVIDENCE_PACKAGES.md) | documents, pdf, evidence, privacy, redaction, zip, review, organization |
+
 ### Getting started
 
 | ID | Guide | Tags |
@@ -134,6 +143,7 @@ Each row has its stable ID and tags. The [machine catalog](../catalog.json) cont
 | GUIDE14 | [Getting started](GETTING_STARTED.md) | setup, availability, activity, desktop_app, website, mobile, device_acceptance |
 | GUIDE21 | [Offline setup companion](SETUP_RELEASE.md) | offline, setup, cross_platform, human, agent, release |
 | GUIDE38 | [Start with ChatGPT, Dots and Codex](BEGINNER_QUICK_START.md) | beginner, desktop, computer_use, codex, automation, email, discord, simple_english |
+| GUIDE42 | [Talk through your career and build a reusable profile](CAREER_INTAKE_BY_VOICE.md) | voice, employment, career, private_profile, resume, beginner, consent, portable |
 
 ### Knowledge
 
@@ -195,3 +205,9 @@ Each row has its stable ID and tags. The [machine catalog](../catalog.json) cont
 | ID | Guide | Tags |
 | --- | --- | --- |
 | GUIDE35 | [AI prose and user advocacy](AI_PROSE_USER_ADVOCACY.md) | ai_prose, user_advocacy, privacy, punctuation, cost, acceptance |
+
+## Contributors and verification
+
+Opening and latest wording: Orion, OpenAI assistant; exact served model unavailable. Earlier technical body: Original model and exact section author not recorded. Earlier exact authorship could not be established from the available original record. Detailed section attribution is recorded in the [attribution index](SECTION_ATTRIBUTION.json).
+
+Section specific contributions: Complete categorized guide index (Orion, OpenAI assistant; exact served model unavailable).

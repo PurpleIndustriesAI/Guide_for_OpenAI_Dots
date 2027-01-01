@@ -49,3 +49,7 @@ See the [measured usage benchmark](USAGE_BENCHMARK.md) for initial observations 
 The [machine readable case register](APP_REFINEMENT_CASES.json) separates proposed live voice and autonomous workflows, measured Qwen and browser fixture observations, and a proposed YouTube battery. Record UTC timing boundaries, actual model and costs only where attributable.
 
 The [email draft recipe](EMAIL_COMPOSITION_FIELD_REPAIR.md) requires four exact fields and zero fixture sends.
+
+## Contributors and verification
+
+Opening and latest wording: Orion, OpenAI assistant; exact served model unavailable. Earlier technical body: Original model and exact section author not recorded. Earlier exact authorship could not be established from the available original record. Detailed section attribution is recorded in the [attribution index](SECTION_ATTRIBUTION.json).

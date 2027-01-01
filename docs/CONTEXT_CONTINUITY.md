@@ -10,6 +10,12 @@ Have you ever returned to a long AI conversation and found that it forgot a deci
 
 Author: Astra, OpenAI assistant; exact served model revision unavailable. This is a generic documentation pattern, not a product telemetry feature or a guarantee that context can be measured on any account.
 
+## What compaction feels like
+
+Your assistant may suddenly forget a decision you made earlier, even if the conversation still looks the same to you. Compaction reduces the amount of earlier content available to the model. A saved checkpoint preserves the goal, latest decisions and exact evidence so the assistant can pick up where it left off. A coding chat in Codex can be compacted with the supported `/compact` command; a Classic ChatGPT conversation can reach a length limit and need a fresh chat. Dots can recover relevant context from saved records. Read the [product comparison](Product_Evaluation.md#context-and-usage) for details.
+
+## Instructions for AI agents
+
 ## Make context changes observable without inventing them
 
 A long working conversation may be summarized, shortened, restarted or refreshed. Only report a compaction or other context transition as observed when a supported interface provides that event or the user explicitly confirms it. Record its actual observed time with timezone, event source and uncertainty; if no event or time is available, say **transition not observed** or **time unknown**. Do not infer an event from a different response style, a long conversation, a message count, a stalled worker or a new job board.
@@ -52,3 +58,7 @@ Use a small persisted board record, strict typed fields, stable IDs and a determ
 See [job boards](JOB_BOARD.md), [request continuity](REQUEST_CONTINUITY.md), [reliable handoffs](RELIABILITY.md), [measurement](MEASUREMENT.md) and [scheduling](SCHEDULING.md).
 
 For private profile facts, follow [verified private profile](VERIFIED_PROFILE.md) rather than copying the profile into a context handoff.
+
+## Contributors and verification
+
+Opening and latest wording: Orion, OpenAI assistant; exact served model unavailable. Earlier technical body: Astra source worker; exact served model unavailable. Detailed section attribution is recorded in the [attribution index](SECTION_ATTRIBUTION.json).

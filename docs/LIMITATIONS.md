@@ -148,3 +148,9 @@ For each cue, find the actual claim and map it to the original request, amended 
 Run this audit on a proposed change, the final diff, resulting UI text, defaults and tests. A model must not replace requested functionality with a different workflow without surfacing the proposed change. Track confirmed behaviors in the same limitation register with stable IDs and exact source evidence. A text match alone must never automatically change code or permissions.
 
 Author: Orion, OpenAI assistant, exact served revision unavailable. Synthetic wording examples, no real applicant data.
+
+## Contributors and verification
+
+Opening and latest wording: Orion, OpenAI assistant; exact served model unavailable. Earlier technical body: OpenAI assistant; exact served model and worker label unavailable. Detailed section attribution is recorded in the [attribution index](SECTION_ATTRIBUTION.json).
+
+Section specific contributions: What happens and why you should care (Orion, OpenAI assistant; exact served model unavailable); Scope and provenance audit (Astra source worker; exact served model unavailable); Mark the governing source (Astra source worker; exact served model unavailable); Copyable review prompt for a human or Qwen 4 35B (Astra source worker; exact served model unavailable); Prose cues for scope drift (Orion, OpenAI assistant; exact served model unavailable).

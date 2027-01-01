@@ -72,3 +72,7 @@ Provide the exact input, one target, a short step sequence, output schema, indep
 Preserve one immutable receipt per attempt: UTC start and finish, model and tool, source revision, fixture hash, expected and observed result, elapsed boundary, actual effect, reviewer, next action and usage evidence. A source improvement is not model weight training. If native acceptance fails, record the exact missing behavior and run the bounded correction loop. If a prerequisite is unavailable, preserve the last verified state and continue independent authorized work.
 
 Source writer: OpenAI assistant, exact served variant unavailable. See [Voice guided alternative](VOICE_GUIDED_APP_REFINEMENT.md) and [YouTube acceptance battery](YOUTUBE_ACCEPTANCE_BATTERY.md).
+
+## Contributors and verification
+
+Opening and latest wording: Orion, OpenAI assistant; exact served model unavailable. Earlier technical body: OpenAI assistant; exact served model and worker label unavailable. Detailed section attribution is recorded in the [attribution index](SECTION_ATTRIBUTION.json).

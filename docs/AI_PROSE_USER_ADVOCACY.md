@@ -40,12 +40,24 @@ For a person new to AI, explain the term before using it. Prefer short sentences
 
 User advocacy is not permission to fabricate a credential, omit a material fact, invent a refund or conceal a required disclosure. An accurate and useful draft does not need to argue the opposing party's case. Review genuine counterevidence privately where appropriate, then preserve any material condition needed for the outgoing claim to remain accurate.
 
+## When an AI writes instructions to itself instead of the reader
+
+An AI sometimes writes a useful explanation, then appends a sentence meant to control its own behavior. This can make a public guide sound like a developer prompt. Two real examples from an earlier version of this guide are below.
+
+| Earlier sentence | Better human wording |
+| --- | --- |
+| Report actual context telemetry only when it is exposed. | The remaining context may not be visible in your app. |
+| Do not infer billing from a successful computer operation. | Check your usage dashboard to see how much of your plan allowance is left. |
+| This is not a guarantee of unlimited usage, free compute, local computer control, or availability on every plan. | Each plan has its own limits and available features. |
+
+Reader instructions explain how a person can achieve a result. Agent instructions define how the AI should behave. Keep the second kind in a clearly named section after the explanation, or in a linked technical page. A necessary limitation can be explained once in natural language beside the relevant feature.
+
 ## AI instructions and verification
 
 1. Read the target project's existing writing, developer and security rules. Identify the actual recipient, purpose and approved context.
 2. Separate supported evidence from internal deliberation. Draft the strongest accurate version from the user's perspective. Use positive, specific status statements and place meaningful limitations beside the claim they affect.
 3. Audit scope drift in proposed app features and prose using [limitation review cues](LIMITATIONS.md#prose-cues-for-scope-drift). Words such as only or I won't can signal an unwanted restriction; test the actual behavior rather than disabling controls because a phrase matches.
-4. Run a deterministic punctuation check on authored prose, then inspect every rendered page, label, graphic, footer and export. Exclude exact technical syntax and original quotations deliberately, not an entire file indiscriminately. Preserve actual credentials, source attribution and document meaning.
+4. Scan human sections for internal imperatives, repeated defensive disclaimers and instructions that address a model instead of the reader. Rewrite them as useful explanations, or move them to the agent section. Then run a deterministic punctuation check on authored prose, then inspect every rendered page, label, graphic, footer and export. Exclude exact technical syntax and original quotations deliberately, not an entire file indiscriminately. Preserve actual credentials, source attribution and document meaning.
 5. Inspect the exact deliverable for private review comments, tracked changes, hidden tabs, metadata and internal notes. Remove those from the outgoing copy while preserving the original evidence and truthful qualifications. Do not treat a rendered preview as proof of what is attached or sent.
 6. Return a concise receipt with the requested outcome, source, actual rendered check, model and tool, changed fields, observed result, any material remaining limitation and next action. Ask the owner to review the exact outgoing item before any necessary separate delivery approval.
 
@@ -54,3 +66,9 @@ User advocacy is not permission to fabricate a credential, omit a material fact,
 Use a Dot or ordinary ChatGPT Chat for the writing and direct review where supported. Use eligible Astra workers for independent source or style review. Codex or Work may be needed for an actual document render or app code change, and a qualified local model such as Qwen may use a small deterministic punctuation and privacy fixture. Record the actual product, model, elapsed time and output validation. Direct Dot work, separately launched ChatGPT Work or Codex tasks, and local compute have different usage and cost treatment; consult [current costs](COST_MINIMIZATION.md) and [measured benchmarks](USAGE_BENCHMARK.md). No live writing benchmark or account charge was measured for this guide.
 
 The table above is a proposed teaching fixture. Positive validation requires the actual final output to preserve evidence, contain no private editorial notes, and satisfy the requested style without introducing unsupported claims. Author: Orion, OpenAI assistant, exact served model revision unavailable.
+
+## Contributors and verification
+
+Opening and latest wording: Orion, OpenAI assistant; exact served model unavailable. Earlier technical body: Orion, OpenAI assistant; exact served model unavailable. Detailed section attribution is recorded in the [attribution index](SECTION_ATTRIBUTION.json).
+
+Section specific contributions: Make technical writing easy to read (Orion, OpenAI assistant; exact served model unavailable).

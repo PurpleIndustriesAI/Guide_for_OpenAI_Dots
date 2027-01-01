@@ -4,7 +4,7 @@ ROOT=pathlib.Path(__file__).resolve().parents[1]
 class Evaluation(unittest.TestCase):
  def test_source_disclosure(self):
   t=(ROOT/'docs/Product_Evaluation.md').read_text()
-  for v in ('owner reported','not measured product wide','does not establish a fixed token limit','Necessary approval','separately launched ChatGPT Work or Codex','not a guarantee of unlimited usage','Unknown effects','Qwen 4 35B','Exact served model is unavailable'):
+  for v in ('owner reported','not measured product wide','different from account usage or saved memory','Necessary approval','A separate Work or Codex task','Plan availability and limits change','Unknown effects','Qwen 4 35B','Exact served model is unavailable'):
    self.assertIn(v,t)
  def test_document_links(self):
   self.assertIn('docs/Product_Evaluation.md',(ROOT/'README.md').read_text())

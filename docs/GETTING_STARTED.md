@@ -55,3 +55,9 @@ Connect an app when you want the Dot to use that source. Review its permissions 
 You can change direction or ask the Dot to stop. Inspect separate delegated tasks and schedules as well. A pause is not deletion and does not automatically reverse completed actions.
 
 Next: [everyday workflows](EVERYDAY_WORKFLOWS.md) or [troubleshooting](TROUBLESHOOTING.md).
+
+## Contributors and verification
+
+Opening and latest wording: Original model and exact section author not recorded. Earlier technical body: Original model and exact section author not recorded. Earlier exact authorship could not be established from the available original record. Detailed section attribution is recorded in the [attribution index](SECTION_ATTRIBUTION.json).
+
+Section specific contributions: Choose your device (Astra source worker; exact served model unavailable; later Orion, OpenAI assistant; exact served model unavailable wording).

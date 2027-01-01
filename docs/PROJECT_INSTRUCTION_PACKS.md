@@ -80,4 +80,8 @@ For the recursive improvement loop, Orion or the chosen Dot coordinates; an elig
 
 Git is free software; hosting, agent allowance, paid tools, compute and local energy are separate. Published US Plus is $20 monthly; Pro 100, 200 and 500 are $100, $200 and $500 monthly as checked January 1, 2027. See [pricing](https://chatgpt.com/pricing/), [rate card](https://help.openai.com/en/articles/12642688-chatgpt-rate-card-for-plus-pro-and-business) and the [usage benchmark](USAGE_BENCHMARK.md). Do not infer zero incremental usage from a flat displayed meter. This pack design has not yet been executed against a real product; actual activation, timing and usage remain unmeasured. Use ordinary authorized work to gather measurements without unnecessary paid trials.
 
-Source writer: OpenAI assistant, exact served variant unavailable. Primary public pstack sources are linked above. 
+Source writer: OpenAI assistant, exact served variant unavailable. Primary public pstack sources are linked above.
+
+## Contributors and verification
+
+Opening and latest wording: Orion, OpenAI assistant; exact served model unavailable. Earlier technical body: Orion, OpenAI assistant; exact served model unavailable. Detailed section attribution is recorded in the [attribution index](SECTION_ATTRIBUTION.json).

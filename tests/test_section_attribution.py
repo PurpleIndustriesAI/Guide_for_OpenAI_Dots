@@ -1,0 +1,37 @@
+"""Orion: public page attribution coverage, no inferred model identity."""
+import json
+from pathlib import Path
+import unittest
+ROOT=Path(__file__).resolve().parents[1]
+class Attribution(unittest.TestCase):
+    def test_complete_page_attributions(self):
+        data=json.loads((ROOT/"docs/SECTION_ATTRIBUTION.json").read_text())
+        entries={x["path"]:x for x in data["pages"]}
+        expected={str(p.relative_to(ROOT)) for p in (ROOT/"docs").glob("*.md")}
+        expected|={str(p.relative_to(ROOT)) for p in (ROOT/"apps").rglob("*.md")}
+        expected|={"README.md","SECURITY.md"}
+        self.assertEqual(set(entries),expected)
+        self.assertEqual(len(entries),len(data["pages"]))
+        for item in entries.values():
+            self.assertTrue(item["body_writer"] and item["opening_writer"])
+            self.assertTrue(all(s["section"] and s["writer"] for s in item["sections"]))
+            if not item["path"].startswith("apps/"):
+                self.assertIn("SECTION_ATTRIBUTION.json",(ROOT/item["path"]).read_text())
+    def test_actual_models_are_not_page_authors_by_assumption(self):
+        data=json.loads((ROOT/"docs/SECTION_ATTRIBUTION.json").read_text())
+        case=next(x for x in data["pages"] if x["path"]=="docs/AUTOMATION_BOT_CASE_STUDY.md")
+        self.assertIn("exact served",case["body_writer"])
+        self.assertTrue(any("Qwen" in x["model"] for x in case["actual_workers"]))
+        benchmark=next(x for x in data["pages"] if x["path"]=="docs/USAGE_BENCHMARK.md")
+        self.assertTrue(any("GPT 6.2 Sol" in x["model"] for x in benchmark["actual_workers"]))
+        self.assertTrue(any("GPT 6.3 Astra" in x["model"] for x in benchmark["actual_workers"]))
+    def test_reader_context_prose(self):
+        human=(ROOT/"docs/Product_Evaluation.md").read_text().split("## Context and usage",1)[1].split("## A repeatable improvement loop",1)[0]
+        prose=(ROOT/"docs/AI_PROSE_USER_ADVOCACY.md").read_text()
+        for leaked in ("Report actual context telemetry only when it is exposed.","Do not infer billing from a successful computer operation."):
+            self.assertNotIn(leaked,human)
+            self.assertIn(leaked,prose)
+        for product in ("Dots","Codex","ChatGPT Classic"):
+            self.assertIn(product,human)
+if __name__=="__main__":
+    unittest.main()

@@ -195,3 +195,10 @@ See [external reminder walkthrough](EXTERNAL_REMINDERS.md).
 * [Manual and autonomous work](AUTONOMY_AND_APPROVALS.md): review examples → authorize routine scope → verify actual result → ask on exceptions or necessary controls.
 
 * [Autonomous job applications](AUTONOMOUS_JOB_APPLICATIONS.md): goal → scope → confirmed profile → prepare documents and account → supported submission → receipt → next job.
+
+* [Document evidence packages](DOCUMENT_EVIDENCE_PACKAGES.md): collect → preserve → index → prepare copies → inspect → share when authorized.
+* [Career intake by voice](CAREER_INTAKE_BY_VOICE.md): conversation → verified profile → compare jobs → reuse.
+
+## Contributors and verification
+
+Opening and latest wording: Orion, OpenAI assistant; exact served model unavailable. Earlier technical body: Original model and exact section author not recorded. Earlier exact authorship could not be established from the available original record. Detailed section attribution is recorded in the [attribution index](SECTION_ATTRIBUTION.json).

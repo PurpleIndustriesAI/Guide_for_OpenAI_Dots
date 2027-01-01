@@ -17,3 +17,11 @@ Assign one stable local event identity per intended item. Reuse the same identit
 Keep the private catalog and calendar file in protected owner storage. Require the existing owner session and same origin read boundary. Read only the intended catalog, with bounded input, no external calls or writes by default. Do not publish real calendar records, event titles, device identities, private paths, source links, credentials or case information. A public guide should use invented sample values only. Confirm actual permission and scope again before any future external calendar operation. Use the existing supported scheduling controls for actual reminders rather than creating duplicate recurring tasks.
 
 Qwen 4 35B: validate known schema and exact event identity. Reject malformed dates and contradictory duplicates. Preserve owner and worker responsibilities, stage receipts and privacy scope. Report missing data or unsupported integration precisely. Verify the read only UI at narrow and wide viewports, including an unavailable or unauthorized catalog; check that stale confidential content is cleared. Do not post, dispatch, or activate a calendar task.
+
+## What worked in practice
+
+A historical Windows refresh exercise recorded 283 unique project jobs, with 18 pending. The same three views were refreshed on two computers and each destination was read back independently. This demonstrates that a single private task record can support matching views across devices. Bot acknowledgment was not established and the historical exercise was not rerun for this guide. No personal records or device identities are included.
+
+## Contributors and verification
+
+Opening and latest wording: Orion, OpenAI assistant; exact served model unavailable. Earlier technical body: Astra source worker; exact served model unavailable. Detailed section attribution is recorded in the [attribution index](SECTION_ATTRIBUTION.json).

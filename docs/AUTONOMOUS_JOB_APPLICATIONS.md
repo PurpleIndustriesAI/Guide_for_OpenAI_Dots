@@ -33,7 +33,7 @@ Add your actual resume, work history, relevant certificates, preferred locations
 
 Ask it to extract the confirmed facts, merge duplicate questions, and make one list of what is still missing. For example, an employer may ask about work authorization, availability or a particular license. Keep the response and its source in the private record so the Dot can retrieve it rather than asking again. Update a fact when it changes. Do not guess. If two documents disagree, resolve the specific field before including it in an application.
 
-See the [verified private profile](VERIFIED_PROFILE.md) for details. Decline optional questions only when the form permits it and that is your selected preference. The public examples in this guide contain no actual candidate information.
+See the [verified private profile](VERIFIED_PROFILE.md) and [career conversation](CAREER_INTAKE_BY_VOICE.md) for details. Decline optional questions only when the form permits it and that is your selected preference. The public examples in this guide contain no actual candidate information.
 
 ## 3. Connect the tools
 
@@ -122,3 +122,9 @@ The reusable engineering pattern is to separate the decision to prepare an appli
 See [project instruction packs](PROJECT_INSTRUCTION_PACKS.md), [verified profile](VERIFIED_PROFILE.md), [job list](JOB_BOARD.md), [reminders](EXTERNAL_REMINDERS.md) and [cost and usage](COST_MINIMIZATION.md).
 
 Source writer: Orion, OpenAI assistant, exact served model unavailable. Product sources checked January 1, 2027 UTC. All names, roles, actions and thresholds in the public examples are fictional. Actual provider setup, account creation and external application delivery were not performed for this guide.
+
+## Contributors and verification
+
+Opening and latest wording: Orion, OpenAI assistant; exact served model unavailable. Earlier technical body: Orion, OpenAI assistant; exact served model unavailable. Detailed section attribution is recorded in the [attribution index](SECTION_ATTRIBUTION.json).
+
+Actual work attribution: Private procedures reviewed and sanitized concepts by Astra research worker; Exact served model unavailable; Public prose, gate example and local tests by Orion; Exact served model unavailable; Python checks.

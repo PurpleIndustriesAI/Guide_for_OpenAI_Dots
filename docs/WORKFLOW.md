@@ -594,3 +594,9 @@ See the [voice guided live feedback workflow](VOICE_GUIDED_APP_REFINEMENT.md), [
 See [email composition field placement repair](EMAIL_COMPOSITION_FIELD_REPAIR.md) for the exact draft workflow and field acceptance.
 
 For project specific agent behavior, use [Swap Project Instructions](PROJECT_INSTRUCTION_PACKS.md). Load the reviewed scope, test it and record the active revision. Keep real technical invariants in code and tests, and retire temporary operating context when its purpose ends.
+
+## Contributors and verification
+
+Opening and latest wording: Orion, OpenAI assistant; exact served model unavailable. Earlier technical body: Orion, OpenAI assistant; exact served model unavailable. Detailed section attribution is recorded in the [attribution index](SECTION_ATTRIBUTION.json).
+
+Section specific contributions: The improvement loop in plain language (Orion, OpenAI assistant; exact served model unavailable); Choose a surface first (Astra source worker; exact served model unavailable; later Orion, OpenAI assistant; exact served model unavailable wording); Set up the human side (Astra source worker; exact served model unavailable; later Orion, OpenAI assistant; exact served model unavailable wording); App refinement paths (Orion, OpenAI assistant; exact served model unavailable); Detect scope drift in model prose (Orion, OpenAI assistant; exact served model unavailable).

@@ -49,3 +49,7 @@ For recurring reviews and notification deduplication, see [Scheduling](SCHEDULIN
 For long requests or multiple deliverables, use [request continuity](REQUEST_CONTINUITY.md) to distinguish new work, refinements and duplicates, preserve attempt ownership and reconcile stage receipts during active work.
 
 For an observed context transition or an ordinary review, see [context continuity](CONTEXT_CONTINUITY.md) for measured telemetry, unknown states, carry forward and blocker first retrieval. Never count a context refresh as a job outcome.
+
+## Contributors and verification
+
+Opening and latest wording: Orion, OpenAI assistant; exact served model unavailable. Earlier technical body: Original model and exact section author not recorded. Earlier exact authorship could not be established from the available original record. Detailed section attribution is recorded in the [attribution index](SECTION_ATTRIBUTION.json).

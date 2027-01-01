@@ -48,4 +48,10 @@ If a result is missing, check the original task. Do not start the same side effe
 
 Use [Voice guided app refinement](VOICE_GUIDED_APP_REFINEMENT.md) for a running app, [autonomous refinement](AUTONOMOUS_APP_REFINEMENT.md) for a bounded independent fixture and [YouTube acceptance](YOUTUBE_ACCEPTANCE_BATTERY.md) for a proposed media control exercise.
 
-See [email composition field placement repair](EMAIL_COMPOSITION_FIELD_REPAIR.md) for a dedicated verified draft recipe.
+See [email composition field placement repair](EMAIL_COMPOSITION_FIELD_REPAIR.md) for a dedicated draft walkthrough. External email delivery was not tested.
+
+For longer practical tasks, read [career intake by voice](CAREER_INTAKE_BY_VOICE.md) and [document evidence packages](DOCUMENT_EVIDENCE_PACKAGES.md).
+
+## Contributors and verification
+
+Opening and latest wording: Original model and exact section author not recorded. Earlier technical body: Original model and exact section author not recorded. Earlier exact authorship could not be established from the available original record. Detailed section attribution is recorded in the [attribution index](SECTION_ATTRIBUTION.json).

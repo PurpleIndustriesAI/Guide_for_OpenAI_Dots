@@ -105,3 +105,7 @@ Start with one task. Check the result, then give the AI useful feedback. When yo
 Use simple words and explain a new tool before asking the person to use it. Show the exact available app menu, not a guessed label. Give one step at a time, the expected result and what to do if the result is different. Use a fictional test before any real email, file move or recurring action. Keep the actual permissions, version, device, model and test result in the job record.
 
 Sources checked January 1, 2027 UTC. Features depend on plan, region, workspace and current app version. Current plan prices and measured usage are in the [cost guide](COST_MINIMIZATION.md). No real app installation, email or Discord relay was performed for this instructional example. Source writer: Orion, OpenAI assistant, exact served model unavailable.
+
+## Contributors and verification
+
+Opening and latest wording: Orion, OpenAI assistant; exact served model unavailable. Earlier technical body: Orion, OpenAI assistant; exact served model unavailable. Detailed section attribution is recorded in the [attribution index](SECTION_ATTRIBUTION.json).

@@ -120,3 +120,9 @@ A source change can improve a deterministic harness without changing the local m
 Use a bounded native test queue after the owner authorizes the target and the model has shown the required safe tool use. Qualify repeated verified real tasks before moving beyond narrow routine jobs. Avoid arbitrary concurrent work, broad permission changes and additional metered experiments that do not advance acceptance. Record lack of coverage or a failed tool probe as a precise next action.
 
 See [workflow](WORKFLOW.md), [measurement](MEASUREMENT.md), [reliability](RELIABILITY.md), [job ledger](JOB_BOARD.md) and [usage benchmark](USAGE_BENCHMARK.md). Author: Astra source writer, exact served model unavailable. The underlying anonymous observations were supplied by Orion from verified private receipts; this public source work did not repeat native inference or run new metered work.
+
+## Contributors and verification
+
+Opening and latest wording: Orion, OpenAI assistant; exact served model unavailable. Earlier technical body: Astra source worker; exact served model unavailable. Detailed section attribution is recorded in the [attribution index](SECTION_ATTRIBUTION.json).
+
+Actual work attribution: native reasoning trials by local Qwen as observed in the UI, coordinated and checked by Orion. Offline source corrections by Astra workers, exact served variant unavailable.

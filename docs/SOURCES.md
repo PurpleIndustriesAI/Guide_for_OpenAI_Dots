@@ -86,3 +86,13 @@ January 1, 2027 UTC: [Dot controls](https://learn.chatgpt.com/docs/dots/controls
 ## Autonomous application workflow
 
 January 1, 2027 UTC: [Dot controls](https://learn.chatgpt.com/docs/dots/controls), [Dot sign in and computer connections](https://learn.chatgpt.com/docs/dots/computers-and-apps), [cloud browser](https://help.openai.com/en/articles/20001280-using-cloud-browser-in-chatgpt). Fictional local examples; no provider submission API claimed.
+
+## Plus plan and practical workflow references
+
+January 1, 2027 UTC: [published plan pricing](https://chatgpt.com/pricing/), [Dot availability and daily limit](https://help.openai.com/en/articles/20001530-getting-started-with-your-dot), [shared usage](https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-shared-usage-limits). Practical examples are anonymized workflow adaptations, not measured Plus account throughput.
+
+## Contributors and verification
+
+Opening and latest wording: Orion, OpenAI assistant; exact served model unavailable. Earlier technical body: Original model and exact section author not recorded. Earlier exact authorship could not be established from the available original record. Detailed section attribution is recorded in the [attribution index](SECTION_ATTRIBUTION.json).
+
+Section specific contributions: Setup companion references (Astra source worker; exact served model unavailable); Git and browser route references (Astra source worker; exact served model unavailable); App refinement source check (Orion, OpenAI assistant; exact served model unavailable); Beginner and plain language references (Orion, OpenAI assistant; exact served model unavailable); Approval and autonomy references (Orion, OpenAI assistant; exact served model unavailable); Autonomous application workflow (Orion, OpenAI assistant; exact served model unavailable); Plus plan and practical workflow references (Orion, OpenAI assistant; exact served model unavailable).

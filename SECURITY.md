@@ -18,3 +18,7 @@ This is a documentation toolkit. It contains no live credentials, installer, hos
 ## Standalone examples
 
 The local schedule manager is example software that handles local records and draft handoffs. Its source tests do not establish a hosted Dot provider or live scheduled delivery. Never put real task histories, login data, private account identifiers or actual clipboard contents in this public repository.
+
+## Contributors and verification
+
+Opening and latest wording: Orion, OpenAI assistant; exact served model unavailable. Earlier technical body: Original model and exact section author not recorded. Earlier exact authorship could not be established from the available original record. Detailed section attribution is recorded in the [attribution index](docs/SECTION_ATTRIBUTION.json).

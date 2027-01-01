@@ -83,3 +83,7 @@ For a more practical example, read [autonomous job applications and account setu
 Identify the actual authorized action, target, source, recipient, permission and any applicable confirmation. Retrieve relevant saved details before asking again. Reuse a matching supported rule without widening it. Keep independent work moving while one action waits. Record the original attempt and check its actual result before retrying. For product design, identify material unrequested changes by stable ID and retain required protections. Report each unresolved approval or limit in simple language with the exact next step.
 
 Source writer: Orion, OpenAI assistant, exact served model unavailable. Official product references checked January 1, 2027 UTC. This is a guide and example workflow, not a new permission setting, live automation or quantified approval frequency study. See [cost and usage](COST_MINIMIZATION.md) for current costs.
+
+## Contributors and verification
+
+Opening and latest wording: Orion, OpenAI assistant; exact served model unavailable. Earlier technical body: Orion, OpenAI assistant; exact served model unavailable. Detailed section attribution is recorded in the [attribution index](SECTION_ATTRIBUTION.json).

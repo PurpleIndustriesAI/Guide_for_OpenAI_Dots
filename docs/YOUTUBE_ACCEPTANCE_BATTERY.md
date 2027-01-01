@@ -71,3 +71,9 @@ Published US monthly plans checked January 1, 2027: Plus $20 and Pro 100, Pro 20
 See [rate card](https://help.openai.com/en/articles/12642688-chatgpt-rate-card-for-plus-pro-and-business), [Voice limits](https://help.openai.com/en/articles/20001274-chatgpt-voice), and [Computer Use](https://learn.chatgpt.com/docs/computer-use). Check current account limits and spending controls. All YT01 test counts, elapsed values and actual costs remain unmeasured. No additional paid work is authorized by this procedure.
 
 Source writer: OpenAI assistant, exact served variant unavailable. This is an instructional test design only.
+
+## Contributors and verification
+
+Opening and latest wording: Orion, OpenAI assistant; exact served model unavailable. Earlier technical body: OpenAI assistant; exact served model and worker label unavailable. Detailed section attribution is recorded in the [attribution index](SECTION_ATTRIBUTION.json).
+
+Section specific contributions: Artist video identity and human validation (Orion, OpenAI assistant; exact served model unavailable).

@@ -65,3 +65,7 @@ Use a human readable board and a machine readable catalog with stable IDs, searc
 ## Qwen 4 35B implementation guidance
 
 Validate fields before using them. Resolve stable job and attempt identity, require exact original receipts, and hold contradictory states. Report only allowed evidence and current stage. Detect dependency loops and conflicting write scopes before dispatch. If a task is ready, advance one bounded authorized next step. If blocked, record the specific prerequisite. Never reuse a previous permission for a materially different operation. Do not publish private prompts, local paths, tokens, personal records or real account and device identities. Do not invent model, version, schedule, usage or delivery facts. This guide does not install a job board, configure a scheduler or guarantee continuous operation.
+
+## Contributors and verification
+
+Opening and latest wording: Orion, OpenAI assistant; exact served model unavailable. Earlier technical body: Astra source worker; exact served model unavailable. Detailed section attribution is recorded in the [attribution index](SECTION_ATTRIBUTION.json).

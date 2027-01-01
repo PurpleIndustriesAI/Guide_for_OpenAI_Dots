@@ -57,3 +57,7 @@ If an external or local worker is available, qualify it on synthetic work before
 Do not assume a specific model is installed, accessible through a Dot or covered by a subscription. For a private local model, the model, license, host and supported tool route need separate verification.
 
 See [delivery workflow](WORKFLOW.md), [request continuity](REQUEST_CONTINUITY.md), [job board](JOB_BOARD.md), [reliability](RELIABILITY.md) and [measurement](MEASUREMENT.md).
+
+## Contributors and verification
+
+Opening and latest wording: Orion, OpenAI assistant; exact served model unavailable. Earlier technical body: Original model and exact section author not recorded. Earlier exact authorship could not be established from the available original record. Detailed section attribution is recorded in the [attribution index](SECTION_ATTRIBUTION.json).

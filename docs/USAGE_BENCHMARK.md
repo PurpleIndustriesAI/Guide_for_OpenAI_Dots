@@ -137,3 +137,9 @@ Author: Orion, OpenAI assistant; exact served revision unavailable. Codex model 
 See [Voice guided app refinement](VOICE_GUIDED_APP_REFINEMENT.md), [autonomous app refinement](AUTONOMOUS_APP_REFINEMENT.md) and [YouTube acceptance](YOUTUBE_ACCEPTANCE_BATTERY.md) for dated published plan and model rates, scope and explicitly unknown actual task costs.
 
 The [email field placement recipe](EMAIL_COMPOSITION_FIELD_REPAIR.md) has explicit model and cost boundaries and unknown actual task costs.
+
+## Contributors and verification
+
+Opening and latest wording: Orion, OpenAI assistant; exact served model unavailable. Earlier technical body: Orion, OpenAI assistant; exact served model unavailable. Detailed section attribution is recorded in the [attribution index](SECTION_ATTRIBUTION.json).
+
+Actual work attribution: B01/B02 direct computation by Orion; Exact Dot model unavailable; deterministic tool execution; B01/B02 Codex by Codex; GPT 6.2 Sol low; B01 Classic by ChatGPT Classic; GPT 6.3 Astra High, native selection; B03 source author and review by Separate source author and independent reviewer; GPT 6.2 Astra low, as recorded in case.

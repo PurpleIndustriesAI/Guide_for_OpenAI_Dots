@@ -12,6 +12,9 @@ Imagine talking to your AI while looking at your app: you point out a confusing 
 
 Product sources checked January 1, 2027 at 05:41 UTC. Before each session, check the current account, client version, available models, selected computer, permissions, usage and reset time. The session date and elapsed time belong in the receipt, not an assumed benchmark.
 
+
+This is an instructional walkthrough for live app refinement. The specific example below is not a measured deployment.
+
 ## Human setup
 
 1. Open the current ChatGPT mobile app, desktop app or desktop browser with access to Dots. Open your Dot and select the phone button if available. Type links or an image in the conversation while speaking if that is clearer. The [official Dot call guide](https://learn.chatgpt.com/docs/dots/channels) documents calls and text together; assigned work can continue after the conversation ends.
@@ -77,3 +80,7 @@ With explicit owner consent, retain only the necessary structured feedback in th
 The session is complete when the reviewed change is verified through the intended app and the remaining owner feedback has been recorded. End the call whenever appropriate; use the actual task controls to stop assigned work if necessary.
 
 Source writer: OpenAI assistant, exact served variant unavailable. Proposed workflow only. See [autonomous equivalent](AUTONOMOUS_APP_REFINEMENT.md), [YouTube acceptance battery](YOUTUBE_ACCEPTANCE_BATTERY.md), and [machine readable use case register](APP_REFINEMENT_CASES.json).
+
+## Contributors and verification
+
+Opening and latest wording: Orion, OpenAI assistant; exact served model unavailable. Earlier technical body: OpenAI assistant; exact served model and worker label unavailable. Detailed section attribution is recorded in the [attribution index](SECTION_ATTRIBUTION.json).

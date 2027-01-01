@@ -64,3 +64,9 @@ Next: [security](../SECURITY.md), [troubleshooting](TROUBLESHOOTING.md).
 For the separate independent companion, read [Dots Access compatibility](DOTS_ACCESS.md). The normal OpenAI Dots computer connection does not require it.
 
 See [manual approval and autonomous work](AUTONOMY_AND_APPROVALS.md) for the difference between asking for task permission, app access, required confirmation and an unwanted restriction.
+
+## Contributors and verification
+
+Opening and latest wording: Orion, OpenAI assistant; exact served model unavailable. Earlier technical body: Original model and exact section author not recorded. Earlier exact authorship could not be established from the available original record. Detailed section attribution is recorded in the [attribution index](SECTION_ATTRIBUTION.json).
+
+Section specific contributions: Choose the right surface (Astra source worker; exact served model unavailable; later Orion, OpenAI assistant; exact served model unavailable wording).

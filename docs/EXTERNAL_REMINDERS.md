@@ -82,3 +82,11 @@ An hourly schedule has 24 occurrences per day or 720 in 30 days. These are arith
 5. Return version, test input, actual result, model, timing basis, exact receipt, uncertainty and next action. Never invent registration, cost or authority.
 
 Source: Astra source worker, exact served model unavailable. Local simulation source only; no actual provider connection, plugin registration, scheduled external delivery or native GUI test.
+
+## Contributors and verification
+
+Opening and latest wording: Orion, OpenAI assistant; exact served model unavailable. Earlier technical body: Astra source worker; exact served model unavailable. Detailed section attribution is recorded in the [attribution index](SECTION_ATTRIBUTION.json).
+
+Section specific contributions: A useful development reminder pattern (Orion, OpenAI assistant; exact served model unavailable).
+
+Actual work attribution: Local simulator source and nine CLI checks by Astra source worker; Exact served model unavailable; Independent two task fixture and source readback by Orion; Exact served model unavailable; Python deterministic fixture.

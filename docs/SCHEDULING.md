@@ -80,3 +80,7 @@ See [copyable prompts](PROMPTS.md), [job board](JOB_BOARD.md), [reliability](REL
 Use a [private project calendar view](PROJECT_CALENDAR.md) to display planned dates and separately verified work stages. This is a projection, not a new scheduler.
 
 Use [request continuity](REQUEST_CONTINUITY.md) for incoming request reconciliation and illustrative first and second checkpoint reviews. A requested reporting cadence does not establish an available schedule.
+
+## Contributors and verification
+
+Opening and latest wording: Orion, OpenAI assistant; exact served model unavailable. Earlier technical body: Astra source worker; exact served model unavailable. Detailed section attribution is recorded in the [attribution index](SECTION_ATTRIBUTION.json).

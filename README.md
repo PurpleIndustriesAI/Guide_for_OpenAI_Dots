@@ -1,14 +1,26 @@
 # Guide for OpenAI Dots
 
-A practical, independent handbook for giving a personal AI assistant useful work, following it through, and checking the result.
+You can do much more with ChatGPT than ask questions. A Dot is an AI assistant that can take on jobs, remember your decisions and keep working between conversations. It has its own computer in the cloud, and you can also connect your own computer.
 
-Start with one real task. You do not need a swarm, a special prompt or a complicated setup.
+## What can you do with a $20 Plus subscription?
 
-> Check my connected calendar tomorrow morning. Tell me what changed, flag any conflicts and give me the links to the events. Do not edit anything.
+The published US price of ChatGPT Plus is $20 per month. On eligible accounts, Plus includes Dots, advanced AI models and Codex for writing and working on software. You can get a lot done without paying for a higher plan, especially when your Dot handles research, planning, reminders and supported cloud work, and you use Codex for the code changes that need it.
 
-Review the saved task and the first result. Once it works, add another responsibility.
+For example, you can:
 
-Use this page to choose what you want to do. The linked guides give you the steps, examples and detailed instructions if you need them.
+* Find jobs, build a resume and prepare applications.
+* Organize documents, receipts and project files.
+* Create a small program that sorts files or replies to approved emails.
+* Improve an app by talking to the AI while testing it.
+* Manage a list of ongoing jobs and set reminders so they do not get forgotten.
+
+Open the [Plus plan](https://chatgpt.com/plans/plus/) to check the current price and availability. As documented on January 1, 2027, direct Dot work is outside the shared ChatGPT and Codex allowance and has a separate work limit. Tasks your Dot starts in ChatGPT Work or Codex use their applicable allowance. API usage is billed separately. Some Plus accounts may still be waiting for Dots access. See [official usage limits](https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-shared-usage-limits).
+
+Start with one task, like this:
+
+> Check my calendar tomorrow morning and tell me if anything changed.
+
+Check the result. When it works, give the AI another job. You do not need to be a programmer.
 
 ## Table of contents
 
@@ -17,7 +29,7 @@ Use this page to choose what you want to do. The linked guides give you the step
 | New to AI | [Website or desktop app](#website-or-desktop-app), [beginner quick start](docs/BEGINNER_QUICK_START.md), [connect computers and apps](docs/COMPUTERS_AND_PERMISSIONS.md) |
 | Give AI more independence | [Manual approval versus autonomy](docs/AUTONOMY_AND_APPROVALS.md), [autonomous job applications](docs/AUTONOMOUS_JOB_APPLICATIONS.md), [reminders and scheduling](docs/EXTERNAL_REMINDERS.md), [job board](docs/JOB_BOARD.md) |
 | Build and improve software | [Repeated tests and improvement](#make-your-ai-and-software-better-through-repeated-tests-recursive-harness-improvement), [full workflow](docs/WORKFLOW.md), [Git management](docs/GIT_KNOWLEDGE_STORE.md) |
-| Practical examples | [Voice and autonomous development](#voice-guided-and-autonomous-development-use-cases), [everyday tasks](docs/EVERYDAY_WORKFLOWS.md) |
+| Practical examples | [Voice and app development](#voice-guided-and-autonomous-development-use-cases), [everyday tasks](docs/EVERYDAY_WORKFLOWS.md), [career conversation](docs/CAREER_INTAKE_BY_VOICE.md), [organize documents](docs/DOCUMENT_EVIDENCE_PACKAGES.md) |
 | Cost and usage | [Save usage](#save-usage-and-improve-your-software-recursively), [measured comparison](docs/USAGE_BENCHMARK.md) |
 | Problems and security | [Unrequested restrictions](docs/LIMITATIONS.md), [honest product evaluation](#an-honest-view-of-dots), [troubleshooting](docs/TROUBLESHOOTING.md), [Daybreak](docs/DAYBREAK_TRUSTED_ACCESS.md) |
 | Writing and instructions | [AI prose](docs/AI_PROSE_USER_ADVOCACY.md), [project instruction packs](docs/PROJECT_INSTRUCTION_PACKS.md), [copyable prompts](docs/PROMPTS.md) |
@@ -77,6 +89,16 @@ Imagine asking an AI to build an export button, then finding it has quietly limi
 
 Sometimes a limit is needed for security or because a tool does not support the action. You should be able to understand that difference. [Unrequested features and limitations](docs/LIMITATIONS.md) explains what to look for and how to get a correction. You can also see a [small example list of restrictions](docs/limitation_register.example.json).
 
+## Other useful workflows
+
+These are some of the workflows worth trying after you have set up your Dot:
+
+* [Talk through your career](docs/CAREER_INTAKE_BY_VOICE.md). Turn a conversation about work and preferences into a profile you can reuse, then find suitable roles.
+* [Organize documents and evidence](docs/DOCUMENT_EVIDENCE_PACKAGES.md). Make a searchable list of original files and a separate package that you can review before sharing.
+* [Check a repository before sharing it](docs/GIT_KNOWLEDGE_STORE.md). Keep private information out of public files and confirm security settings when supported.
+
+These examples build on real development work and documented practices. They do not promise that every application, account or computer action will work automatically.
+
 ## An honest view of Dots
 
 Dots is useful, but in owner reported use context loss, uneven coordination and mechanical replies sometimes get in the way. A saved job list, reminders and checking the actual result can make the experience more dependable. Read the [honest product evaluation](docs/Product_Evaluation.md) for what works, what needs improvement, and which permissions and usage limits matter.
@@ -128,3 +150,5 @@ Last reference check: January 1, 2027 UTC. Product availability changes by plan,
 * [Git management and knowledge store](docs/GIT_KNOWLEDGE_STORE.md), [cloud browser and local desktop automation](docs/CLOUD_BROWSER_LOCAL_AUTOMATION.md)
 
 [Reuse your project instructions](docs/PROJECT_INSTRUCTION_PACKS.md): save different instruction sets for different projects, then switch between them when you need to.
+
+Maintained by Orion (OpenAI assistant, exact served model unavailable). [Who authored and tested each part of the guide](docs/SECTION_ATTRIBUTION.json).

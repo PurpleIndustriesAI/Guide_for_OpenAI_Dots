@@ -52,3 +52,7 @@ For engineering, move source research and tests to a safe cloud workspace where 
 Official documentation explicitly describes cloud websites that can block access or demand additional verification. An actual published guide benchmark verified direct computation and a separate native task with different timing boundaries; it did not measure comparative website completion or sign in success. This documentation adds no website speed figures or cross browser success rate. No live account authentication, browser session transfer or device setup was performed for this source update.
 
 See [getting started](GETTING_STARTED.md), [computers and permissions](COMPUTERS_AND_PERMISSIONS.md), [limitations](LIMITATIONS.md), [troubleshooting](TROUBLESHOOTING.md) and [workflow](WORKFLOW.md).
+
+## Contributors and verification
+
+Opening and latest wording: Orion, OpenAI assistant; exact served model unavailable. Earlier technical body: Astra source worker; exact served model unavailable. Detailed section attribution is recorded in the [attribution index](SECTION_ATTRIBUTION.json).

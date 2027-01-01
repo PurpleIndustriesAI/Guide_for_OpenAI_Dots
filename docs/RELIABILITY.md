@@ -54,3 +54,7 @@ A scheduled run, unchanged poll or completed task indicator is only a status obs
 ## Publication, installation and verification
 
 A published artifact exists at an exact destination revision. An installed artifact is present on the intended system. A verified outcome requires a fresh acceptance check through that system’s actual entry point, matching the agreed source and expected result. Track these separately. If installation is blocked, preserve the reviewed artifact and record the real prerequisite; do not report a deployment or silently expand permission.
+
+## Contributors and verification
+
+Opening and latest wording: Orion, OpenAI assistant; exact served model unavailable. Earlier technical body: Original model and exact section author not recorded. Earlier exact authorship could not be established from the available original record. Detailed section attribution is recorded in the [attribution index](SECTION_ATTRIBUTION.json).

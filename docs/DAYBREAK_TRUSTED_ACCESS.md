@@ -98,3 +98,7 @@ operation and continue only independent authorized source work.
 The Dot coordinates and verifies actual receipts. A qualified source worker or local model follows the same bounded contract. A direct security review is not a permission grant, individual enrollment proof or service for downstream users. For organizations, restrict program use to the approved internal security purpose. Do not resell or expose it to third party customers, external accounts or customer traffic.
 
 See [computers and permissions](COMPUTERS_AND_PERMISSIONS.md), [developer workflow](WORKFLOW.md), [reliability](RELIABILITY.md) and [source register](SOURCES.md). Author: Astra source research, exact served model unavailable. No program enrollment, security key operation, external cybersecurity testing, model execution or account change was performed for this guide.
+
+## Contributors and verification
+
+Opening and latest wording: Orion, OpenAI assistant; exact served model unavailable. Earlier technical body: Astra source worker; exact served model unavailable. Detailed section attribution is recorded in the [attribution index](SECTION_ATTRIBUTION.json).

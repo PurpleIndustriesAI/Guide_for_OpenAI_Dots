@@ -70,3 +70,7 @@ A larger swarm does not provide a guaranteed usage multiplier or unlimited capac
 * [Skydive holiday offer](https://help.openai.com/en/articles/20001753-skydive-holiday-promo)
 
 See the [measured usage benchmark](USAGE_BENCHMARK.md) for the separately documented initial observations and their limits. Check your Usage settings before and after comparable trials. If the meter is unavailable, report unknown, not zero. See [measurement](MEASUREMENT.md).
+
+## Contributors and verification
+
+Opening and latest wording: Orion, OpenAI assistant; exact served model unavailable. Earlier technical body: Original model and exact section author not recorded. Earlier exact authorship could not be established from the available original record. Detailed section attribution is recorded in the [attribution index](SECTION_ATTRIBUTION.json).
