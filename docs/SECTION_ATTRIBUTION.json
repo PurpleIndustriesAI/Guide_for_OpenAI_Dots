@@ -1849,6 +1849,10 @@
         {
           "section": "What your AI should show immediately",
           "writer": "Orion, OpenAI assistant; exact served model unavailable"
+        },
+        {
+          "section": "Testing the immediate welcome",
+          "writer": "Orion, OpenAI assistant; exact served model unavailable"
         }
       ],
       "verification": "Independent fictional inbox exercise and documentation checks.",
@@ -1856,6 +1860,11 @@
         {
           "scope": "Independent link retrieval and fictional inbox triage",
           "worker": "Separate Astra source worker",
+          "model": "Exact served model unavailable"
+        },
+        {
+          "scope": "Independent contextual welcome, no-context menu, explicit goal exercise",
+          "worker": "Separate Astra style worker",
           "model": "Exact served model unavailable"
         }
       ]

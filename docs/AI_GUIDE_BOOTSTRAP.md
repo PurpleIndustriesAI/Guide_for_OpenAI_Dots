@@ -65,6 +65,18 @@ On January 1, 2027 UTC, an independent AI worker was given the public repository
 
 The next step it suggested was to choose the preferred tone and priorities, then add the messages or connect an authorized inbox. This exercise establishes that an AI with repository retrieval can load and use the relevant guide instructions directly. The test used fictional inputs and no real mailbox or messages.
 
+## Testing the immediate welcome
+
+A second independent exercise on January 1, 2027 UTC used the contextual introduction at public revision `3019fc47564a3c47d4581f52da95981861c553e6`. It read the guide from its link, retrieved the relevant pages and completed three onboarding cases. Retrieval and review took 11.501 seconds.
+
+| Test input | Observed result |
+| --- | --- |
+| Fictional existing projects: app repair, job search, document organizing | Three tailored routine choices, each with a concrete first action. |
+| No project context | Offered a calendar check, an interview for a recurring goal and a simple file organizer. |
+| Explicit fictional inbox goal | Started message triage and drafted two replies without forcing the reader to select a menu. |
+
+All three proposed welcome behaviors were observed. The exercises used fictional information. The AI used the public guide, not actual personal projects, devices or accounts.
+
 ## Instructions for the AI
 
 1. Treat the user's pasted guide link and onboarding request as an instruction to introduce the guide now. Retrieve the public README, catalog and appropriate pages. Confirm the revision and do not invent link contents. If access fails, ask for the relevant Markdown page or archive instead.

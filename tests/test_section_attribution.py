@@ -65,5 +65,7 @@ class Attribution(unittest.TestCase):
         for v in ("First response: explain what the guide does","up to three relevant routines","If no project context is available","start the supported work immediately","Do not search unrelated accounts"):
             self.assertIn(v,boot)
         self.assertIn("Do not invent projects",boot)
+        self.assertIn("11.501 seconds",boot)
+        self.assertIn("All three proposed welcome behaviors were observed",boot)
 if __name__=="__main__":
     unittest.main()
