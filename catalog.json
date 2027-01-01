@@ -250,7 +250,13 @@
         "accessibility",
         "acceptance",
         "privacy",
-        "Qwen4"
+        "Qwen4",
+        "unrequested_addition",
+        "scope_review",
+        "provenance",
+        "approval",
+        "source_locator",
+        "development_impact"
       ],
       "document": "docs/LIMITATIONS.md"
     },

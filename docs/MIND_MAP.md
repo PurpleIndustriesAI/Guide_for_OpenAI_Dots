@@ -48,7 +48,7 @@ Read [getting started](GETTING_STARTED.md), [computers and permissions](COMPUTER
 
 ## Material behavior and limitations
 
-Requested outcome → observed restriction → classify → correct avoidable behavior or retain necessary boundary → disclose with accessible text and stable ID → verify actual target behavior. See [limitations and antifeatures](LIMITATIONS.md).
+Accepted specification → compare actual additions and limitations → classify and locate exact evidence → record provenance, owner approval and development impact → correct authorized avoidable behavior or retain necessary boundary → disclose with accessible text and stable ID → verify actual target behavior. See [limitations and antifeatures](LIMITATIONS.md).
 
 ## Offline setup companion
 

@@ -65,7 +65,10 @@ def findings(text):
         official_entry = parsed.netloc=="chatgpt.com" and parsed.path=="/dots" and not parsed.fragment
         public_release = parsed.netloc=="github.com" and parsed.path=="/PurpleIndustriesAI/Guide_for_OpenAI_Dots/releases/tag/v1.0.0" and not parsed.fragment
         public_setup = (parsed.netloc, parsed.path) in REVIEWED_SETUP_URLS and not parsed.fragment
-        if parsed.scheme!="https" or (parsed.netloc not in ALLOWED_HOSTS and not official_entry and not public_release and not public_setup) or parsed.query:
+        # Orion: exact reviewed public source anchor. No arbitrary repository or fragment.
+        public_source = (parsed.netloc, parsed.path, parsed.fragment) == (
+            "github.com", "/PurpleIndustriesAI/Guide_for_OpenAI_Dots/blob/7258088b370fe0c42bf1d623de50c7dd79f4879d/apps/local_schedule_manager/dots_schedule/store.py", "L152-L166")
+        if parsed.scheme!="https" or (parsed.netloc not in ALLOWED_HOSTS and not official_entry and not public_release and not public_setup and not public_source) or parsed.query:
             out.add("unreviewed_url")
     return out
 def nested_findings(value):
@@ -103,6 +106,13 @@ class GuideChecks(unittest.TestCase):
                     "https://github.com/fictional/private/releases/tag/v1.0.0",
                     "https://github.com.example.invalid/PurpleIndustriesAI/Guide_for_OpenAI_Dots/releases/tag/v1.0.0"):
             self.assertIn("unreviewed_url", findings(url))
+    def test_exact_public_source_anchor_only(self):
+        url = "https://github.com/PurpleIndustriesAI/Guide_for_OpenAI_Dots/blob/7258088b370fe0c42bf1d623de50c7dd79f4879d/apps/local_schedule_manager/dots_schedule/store.py"
+        self.assertFalse(findings(url+"#L152-L166"))
+        for candidate in (url, url+"#L152-L167", url+"?token=fictional#L152-L166",
+                          url.replace("github.com", "github.com.example.invalid")+"#L152-L166",
+                          url.replace("7258088b370fe0c42bf1d623de50c7dd79f4879d", "main")+"#L152-L166"):
+            self.assertIn("unreviewed_url", findings(candidate))
     def test_synthetic_sensitive_controls(self):
         # Construct fictional indicators only; no actual private data.
         raw=["sample"+chr(64)+"example.invalid","https"+"://example.invalid/p",

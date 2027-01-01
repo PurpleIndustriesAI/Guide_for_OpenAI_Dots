@@ -1,0 +1,116 @@
+{
+  "schema_version": 1,
+  "scope": "documented_examples_and_public_source_only",
+  "checked": "2027-01-01",
+  "records": [
+    {
+      "id": "LIMIT003",
+      "classification": "unrequested_addition",
+      "status": "review_required",
+      "category": "Development scope",
+      "tags": [
+        "scope",
+        "approval",
+        "antifeatures"
+      ],
+      "requested_behavior": "Export a selected report.",
+      "actual_behavior": "Fictional proposal adds automatic sorting not requested by the owner.",
+      "practical_impact": "Report order changes and existing consumer tests may fail.",
+      "development_impact": "Adds a new transformation and a compatibility obligation.",
+      "reason": "Model proposed convenience beyond the agreed scope.",
+      "provenance": "Fictional model proposal, exact model unknown.",
+      "owner_approval": "pending",
+      "source": {
+        "kind": "fictional",
+        "locator": "example_app/export.py#sort_rows"
+      },
+      "alternative": "Preserve original order; separately propose optional sorting.",
+      "acceptance": "Review scope and show original order remains unchanged until authorized.",
+      "native_acceptance": "not_verified",
+      "label": "Unrequested addition [LIMIT003]: Automatic sorting."
+    },
+    {
+      "id": "LIMIT004",
+      "classification": "unsupported_capability",
+      "status": "retained_documented",
+      "category": "Local schedule manager",
+      "tags": [
+        "scheduling",
+        "provider",
+        "draft"
+      ],
+      "requested_behavior": "Prepare a reminder for review.",
+      "actual_behavior": "The local schedule manager returns a draft and does not register or deliver it.",
+      "practical_impact": "An external reminder has not been scheduled.",
+      "development_impact": "Provider registration and receipt verification are separate integration work.",
+      "reason": "Existing source explicitly returns a local draft only.",
+      "provenance": "Existing project source, original implementation model unknown; source reviewed by Astra.",
+      "owner_approval": "not_applicable_documenting_existing_behavior",
+      "source": {
+        "kind": "project_source",
+        "locator": "apps/local_schedule_manager/dots_schedule/store.py#L152-L166",
+        "revision": "7258088b370fe0c42bf1d623de50c7dd79f4879d",
+        "git_blob": "181b9b774d5a74c94edc1a203494db3a504d5e0f",
+        "symbol": "provider_plan"
+      },
+      "alternative": "Use the supported provider interface and verify its actual registration.",
+      "acceptance": "Confirm draft status and external_delivery false; independently verify any future provider registration.",
+      "native_acceptance": "not_verified",
+      "label": "Material limitation [LIMIT004]: Local draft only."
+    },
+    {
+      "id": "LIMIT005",
+      "classification": "necessary_boundary",
+      "status": "retained_documented",
+      "category": "Authorization",
+      "tags": [
+        "approval",
+        "security",
+        "computer"
+      ],
+      "requested_behavior": "Use a connected computer.",
+      "actual_behavior": "Connecting the computer requires consent in the normal interface.",
+      "practical_impact": "The assistant cannot use that computer before connection.",
+      "development_impact": "Native acceptance must wait for authorized access; independent source work may continue.",
+      "reason": "Documented device access control.",
+      "provenance": "Official public computer connection documentation reviewed January 1, 2027.",
+      "owner_approval": "required_for_connection",
+      "source": {
+        "kind": "public_platform_document",
+        "locator": "https://learn.chatgpt.com/docs/dots/computers-and-apps",
+        "section": "Connect your computers",
+        "checked": "2027-01-01"
+      },
+      "alternative": "Use the cloud computer for independent tasks if suitable, or complete normal connection.",
+      "acceptance": "Verify correct device and authorized scope through the supported interface.",
+      "native_acceptance": "not_verified",
+      "label": "Material limitation [LIMIT005]: Device connection required."
+    },
+    {
+      "id": "LIMIT006",
+      "classification": "unresolved_cause",
+      "status": "under_investigation",
+      "category": "Reliability",
+      "tags": [
+        "regression",
+        "unknown",
+        "evidence"
+      ],
+      "requested_behavior": "Show completed report on the designated device.",
+      "actual_behavior": "Fictional fixture returns a status without destination proof.",
+      "practical_impact": "Completion remains uncertain.",
+      "development_impact": "Requires independent readback before retrying or changing source.",
+      "reason": "A source cause has not been established.",
+      "provenance": "Fictional failure observation, exact model unknown.",
+      "owner_approval": "not_applicable_investigation_only",
+      "source": {
+        "kind": "unknown",
+        "locator": "not_verified"
+      },
+      "alternative": "Read the original attempt and destination state; continue independent tasks.",
+      "acceptance": "Record exact effect or a precise hold without replaying.",
+      "native_acceptance": "not_verified",
+      "label": "Material limitation [LIMIT006]: Destination result unknown."
+    }
+  ]
+}

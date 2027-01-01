@@ -209,6 +209,10 @@ After receiving the install receipt, the Dot should resume the work directly whe
 
 In the sample sidebar job, test the button, confirm the sidebar actually closes, confirm the table expands, verify the control remains accessible, reopen the sidebar and verify existing behavior. Record the test environment, elapsed time, version, observable result and any failure. Do not claim that another machine or version is fixed merely because the first one passes.
 
+## Scope and antifeature review before integration
+
+Compare the accepted specification with the proposed source diff before each independent review. Require a searchable record and visible disclosure for every material unrequested addition, even a useful convenience proposed by a model, and every material limitation. Identify exact project owned governing code, origin and approval, user impact, development impact, supported alternatives and test evidence. Use official public references for external restrictions, and unknown when the cause is not established. Preserve necessary protection and correct only authorized avoidable behavior. Do not integrate new material behavior until the owner has reviewed its scope. See the [complete human and model audit workflow](LIMITATIONS.md#scope-and-provenance-audit) and [example register](limitation_register.example.json).
+
 ## 5. The recursive improvement loop
 
 A completed source test is not the end of a real application job. Each newly observed failure becomes a reproducible input, a narrow source correction, an independent review, a tested release and a fresh native acceptance run. Repeat only while there is a genuine, bounded next step.

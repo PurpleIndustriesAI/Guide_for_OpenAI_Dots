@@ -25,6 +25,20 @@ The timings do not share a common measurement boundary: they include different p
 
 The direct Dot route used deterministic local computation within the supported tool surface. For the swarm, requesting GPT 6.3 Astra returned a model availability error. A request for GPT 6.2 Astra low completed source work and independent review; exact served revision was not separately exposed. The failed request and the successful alternative are recorded separately. The result cannot be generalized to every plan, tier, model or swarm.
 
+## Numeric comparison without synthetic savings
+
+| Comparable correctness result | Direct Dot | Other route |
+| --- | ---: | ---: |
+| B01 exact output | 1 of 1 | Codex 1 of 1; Classic 1 of 1 |
+| B02 independent cases | 7 of 7 (100%) | Codex 7 of 7 (100%) |
+| B03 source loop controls | 2 of 7 (28.57%) baseline, 6 of 7 (85.71%) first patch, 7 of 7 (100%) final | No parallel comparator |
+
+B03 added five passing controls and improved observed fixture correctness by 71.43 percentage points from baseline to final. It took 65.193 seconds for the recorded whole loop. This is a correctness improvement, not a 71.43% cost saving. Timing: B01 direct compute plus reads 0.724 seconds versus native Codex task 3.488 seconds; B02 direct compute plus read 0.404 seconds versus Codex continuation 8.394 seconds. The different timing boundaries preclude an elapsed time savings estimate. Classic exact time remains unknown.
+
+Each of the six rows in the actual results table showed 0 visible percentage points of shared allowance change. The displayed reading cannot resolve underlying consumption or concurrent activity. No route has an attributable dollar amount or token count here, so both the per task dollar comparison and usage savings percentage remain unknown. No buying credits to resolve this ambiguity.
+
+The subscription price differences are public list prices, not per task costs. Plus $20 versus Pro 100 $100 differs by $80 monthly; Pro 100 versus Pro 200 differs by $100; Pro 200 versus Pro 500 differs by $300. Business monthly Standard $25 and Premium $125 differ by $100 per seat. These are arithmetic comparisons only, not evidence of route equivalence, value or entitlement. Source prices and shared usage guidance were checked again January 1, 2027, using the official links below.
+
 ## Reproduce the benchmark
 
 Run on your own authorized account and a disposable fixture. Read the actual shared allowance before each run. Record the time, visible meter resolution, actual selected model and provider, budget, competing account activity if known, result and meter after completion. Do not buy credits or run additional paid jobs just to make a number move.

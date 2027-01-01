@@ -55,3 +55,60 @@ These are implementation and review requirements. Passing the guide's static exa
 Read the job scope and register before changing an application. Treat classification as evidence based, not as permission. Record the original behavior and exact acceptance test; make one bounded patch with rollback and verify readback. Preserve required safeguards. If a route fails, distinguish missing capability, temporary failure, denial and unknown write effect before selecting a supported alternative. Report which actual effect was verified, which is still held and the next concrete action. Do not invent a source identifier, model or receipt.
 
 Model attribution: OpenAI assistant; exact served model revision unavailable. Fictional examples and static documentation checks only.
+
+## Scope and provenance audit
+
+An antifeature review begins with the original request and every approved amendment. Compare the actual delivered application, configuration defaults, UI, documentation and tests against that specification. Material additions that were never requested or approved deserve the same scrutiny as restrictive behavior. A proposed convenience feature that changes results, adds a dependency, introduces new data collection, changes default controls, or creates extra development and maintenance work is an unrequested addition until reviewed. Do not assume good intentions authorize it.
+
+| Classification | Review decision |
+| --- | --- |
+| Avoidable unrequested constraint | Correct the governing behavior within scope, verify original functionality and preserve safety. |
+| Unrequested addition | Disclose the new behavior and effect on development before adoption. Hold or remove it if scope has not been approved. |
+| Necessary boundary | Retain the actual protection and explain what the user can do through supported routes. |
+| Unsupported capability | State the exact missing integration or compatibility, not an invented cause or a promised feature. |
+| Unresolved cause | Record the observation and uncertainty; obtain source or native evidence before deciding. |
+
+Approval and classification are separate. A proposal may be useful and later approved; preserve the original decision and dated approval reference in the private job record. Approval of a feature does not waive mandatory protections or create access. Do not add a restriction solely to satisfy a model preference. Do not remove a safeguard solely to satisfy a completion metric.
+
+### Mark the governing source
+
+1. Record the requested and actual behavior, user impact, development impact, accountable owner, originating model and known revision. Use unknown if provenance was not recorded.
+2. For project owned implementation, cite the actual file, symbol and line range at an exact source revision. Where safe and appropriate, put the same stable ID in a source comment adjacent to the governing check, and link the test and change record. Never make a comment look like a runtime capability or a permission grant. If moving code, update the locator and verify the referenced bytes.
+3. For external platforms, use public official documentation and the exact relevant section. Do not expose internal instructions, private paths, account information or conjectured rules. For a cause that remains unknown, state that plainly; do not invent a source line or substitute an unrelated control.
+4. Keep the visible label near the changed action before the user reaches the unexpected behavior. Use bold red text on a contrasting background or a conspicuous badge with accessible text, not color alone. For GitHub Markdown use a supported warning callout, not an unsupported color claim.
+For an app that supports HTML, an illustrative badge can use white text on dark red. It remains readable when color is disabled:
+
+```html
+<strong class="scopeNotice">Unrequested addition [LIMIT003]</strong>
+<p>Automatic sorting changes report order. Owner review pending.</p>
+```
+
+```css
+.scopeNotice { color: #ffffff; background: #a11224; font-weight: 700;
+  padding: 0.25rem 0.5rem; display: inline-block; }
+```
+
+The white text and dark red background have a calculated contrast ratio of about 7.99 to 1 using WCAG relative luminance. This is an illustrative CSS fixture, not a rendered accessibility test. Verify the actual theme, zoom, focus and assistive technology behavior before release.
+
+5. Review the original acceptance test, negative tests for retained protection and unrelated functions, update or rollback behavior, keyboard and screen reader accessibility and actual target readback. Retain open scope until the observable behavior or documented boundary passes. Update index, release notes, register and provenance together.
+
+> [!WARNING]
+> **Unrequested addition [LIMIT003]: Automatic sorting.**
+> Fictional proposal only. It changes report order and adds compatibility testing. Keep the existing order while the owner reviews it.
+
+> **Material limitation [LIMIT004]: Local draft only.**
+> The public schedule manager source emits a draft, not an external registration. [Actual governing source at the reviewed revision](https://github.com/PurpleIndustriesAI/Guide_for_OpenAI_Dots/blob/7258088b370fe0c42bf1d623de50c7dd79f4879d/apps/local_schedule_manager/dots_schedule/store.py#L152-L166) ([current source](../apps/local_schedule_manager/dots_schedule/store.py#L152-L166)). The register pins the source revision and blob; check it again after code changes.
+
+> **Material limitation [LIMIT005]: Device connection required.**
+> Use the normal device connection and authorization process described in [official computer connection guidance](https://learn.chatgpt.com/docs/dots/computers-and-apps). This is an external documented boundary, not a project owned check.
+
+> **Material limitation [LIMIT006]: Destination result unknown.**
+> Fictional example. No governing source is established. Read the original attempt and destination state before retrying.
+
+The [extended example register](limitation_register.example.json) separates fictional proposals and uncertainty, a real public source observation and an official external boundary. The original [fictional register](limitations.example.json) remains available for the simple two record exercise. The new sample is a static documentation artifact, not evidence that a product is installed or a user has granted permission. Source observation for LIMIT004 is not a runtime provider test. Official external documentation for LIMIT005 is not proof of any account connection.
+
+### Copyable review prompt for a human or Qwen 4 35B
+
+> Read the accepted request and subsequent approvals. List each material change outside scope and any previously requested behavior blocked or altered. For each use one stable ID, exact source evidence if project owned, official public source if external, unknown where evidence is missing, origin and owner approval, practical and development impact, next action, test and rollback. Do not apply proposed expansions or remove necessary controls. Correct the smallest authorized avoidable defect, verify its actual effect, preserve the original result and have an independent worker inspect the exact patch. Return the stage and evidence, not a claim of deployment from source tests.
+
+Astra authored this audit extension; exact served model unavailable. External documentation reviewed January 1, 2027. No actual device, account, policy or application changed by this documentation.

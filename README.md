@@ -25,6 +25,12 @@ This walkthrough covers a brand new account, the GitHub connection and optional 
 
 Direct Dot work does not currently reduce the shared ChatGPT and Codex allowance. Separate ChatGPT or Codex tasks initiated by the Dot do count. Local models and other services have their own resources and costs. Track the actual route and compare equivalent completed work rather than assuming every swarm is free. This is why the method can conserve shared usage and reduce rework; the amount must be measured rather than promised. [Actual paired usage and recursive improvement benchmark](docs/USAGE_BENCHMARK.md) records correct outputs, visible meter changes, elapsed times and limitations. [Official usage terms](https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-shared-usage-limits).
 
+## Audit unrequested additions and material limits
+
+**Every material addition outside the accepted specification needs a visible record, even when a model intended to improve the product.** Ask the developer to identify the actual governing source, why the behavior was introduced, what it changes for the user and development, and whether the owner approved it. Use conspicuous text and a red badge where supported. Keep mandatory security and privacy controls; use supported alternatives. Remove avoidable restrictions through a reviewed correction, test the actual result, and never hide new behavior behind generic release notes.
+
+[Human and model antifeature audit playbook](docs/LIMITATIONS.md#scope-and-provenance-audit) · [Machine readable examples and source evidence](docs/limitation_register.example.json)
+
 ## An honest view of Dots
 
 Dots is useful, but in owner reported use context loss, uneven coordination and mechanical replies sometimes get in the way. A durable job record, careful scheduling and independent acceptance can make the experience more dependable. Read the [candid product evaluation](docs/Product_Evaluation.md) for what works, what needs improvement, and the real permission and usage boundaries.
