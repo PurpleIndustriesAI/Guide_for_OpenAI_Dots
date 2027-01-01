@@ -11,7 +11,7 @@ Use this page as the guide library. Choose the subject closest to your question 
 Original guide: independent reference, not an affiliated product or installer. Read only the relevant topic before taking a task. Confirm actual product availability, authorized scope, and current pricing from primary official documentation.
 
 * [Costs and usage](COST_MINIMIZATION.md): direct vs delegated route, separate allowance and budget, current dated references.
-* [Workflow and recursive improvement](WORKFLOW.md): complete new account setup, GitHub plugin and CLI, direct computer use acceptance, Astra source work, Codex or qualified local install, actual effect, model prompts, measured savings and repeated correction.
+* [Workflow and recursive improvement](WORKFLOW.md): complete new account setup, GitHub plugin and CLI, testing the real app with Computer Use, Astra code changes, Codex or qualified local install, actual effect, model prompts, measured savings and repeated correction.
 * [Reliable receipts](RELIABILITY.md): uncertain effects held pending destination readback.
 * [Limitations and antifeatures](LIMITATIONS.md): requested behavior, necessary boundaries, accessible disclosure, distinct supported alternatives, every material unrequested addition, actual governing code or official external source, provenance, owner approval, and [extended machine readable register](limitation_register.example.json).
 * [Scheduling](SCHEDULING.md): actual saved schedule, stable attempts, meaningful changes, bounded recurring work, explicit stop.
@@ -67,3 +67,5 @@ See [candid product evaluation](Product_Evaluation.md) for the owner reported ex
 
 [Human reading order audit](HUMAN_FIRST_AUDIT.json) records the reviewed pages and which explanations were updated. Use plain language to introduce a problem, show a concrete example and explain practical value before detailed agent commands. Specialist code and reference pages can retain their explicit technical purpose.
 * [External reminders](EXTERNAL_REMINDERS.md): GUIDE37, human routes, deterministic simulation, provider authority and separate destination receipt.
+
+* [Beginner quick start](BEGINNER_QUICK_START.md): plain explanations, actual desktop and Computer Use setup, Codex examples and connected computer access.

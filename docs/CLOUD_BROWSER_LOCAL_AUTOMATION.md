@@ -2,7 +2,7 @@
 
 Your Dot can sometimes open a website on its own cloud computer or use an app you connected. It can also work on your actual desktop when you connect it. These are different places with different sign ins, files and capabilities. Start by choosing the one that already has what your task needs.
 
-Topic GUIDE34. Source author: Astra, exact served model revision unavailable. Official references checked January 1, 2027 UTC. This is a route selection and acceptance guide, not a universal browser capability claim.
+Topic GUIDE34. Source author: Astra, exact served model revision unavailable. Official references checked January 1, 2027 UTC. This guide helps you choose where the AI works and how to check its result.
 
 ## Which route should I use?
 

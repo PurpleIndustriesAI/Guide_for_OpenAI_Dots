@@ -8,7 +8,7 @@ class DesktopWebGuide(unittest.TestCase):
     def test_prominent_desktop_web_choice(self):
         s=read("README.md")
         self.assertLess(s.index("## Website or desktop app?"),s.index("## Save usage"))
-        for phrase in ("full local engineering workflow","current ChatGPT desktop app","website does not connect your computer","Android or iOS","https://chatgpt.com/download/"):
+        for phrase in ("Install the ChatGPT desktop app","website alone cannot control your computer","Computer Use enabled","Codex and This computer","previously connected computer","https://chatgpt.com/download/","BEGINNER_QUICK_START.md"):
             self.assertIn(phrase,s)
     def test_explicit_connection_and_read_before_install(self):
         s=read("docs/GETTING_STARTED.md")

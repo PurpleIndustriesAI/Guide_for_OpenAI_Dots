@@ -12,20 +12,26 @@ Most guides begin with an explanation for people and practical examples. Detaile
 
 ## Website or desktop app?
 
-**For the full local engineering workflow, download the current ChatGPT desktop app on the computer you want your Dot to use.** The website is useful for chat, Dot coordination, connected app research and eligible cloud work. Opening a Dot on the website does not connect your computer.
+**Install the ChatGPT desktop app if you want the AI to use apps on your computer, edit files on it, write programs or test and repair software on that computer.** The website alone cannot control your computer's screen.
 
-| Your goal | Where to start |
+The website is great for asking questions, talking to your Dot, connected apps and cloud work. A Dot has its own cloud computer. It can also work on a different computer you have connected through the desktop app. Codex can write and test code in the cloud without using your PC.
+
+| What you want to do | Where to start |
 | --- | --- |
-| Questions, planning, reminders or public research | Desktop website or ChatGPT app |
-| Source research, documents or a portable build | Dot cloud computer or eligible cloud task |
-| Local source files, terminal tools, installed software or native acceptance | Supported desktop app and separately authorized computer connection |
-| Give directions or review progress away from your computer | ChatGPT app for Android or iOS |
+| Ask a question, draft a message or plan something | ChatGPT website or app |
+| Give an ongoing job, check a list or set reminders | Your Dot on the website or app |
+| Let the AI click buttons or use programs on your PC | ChatGPT desktop app with Computer Use enabled |
+| Edit documents, create an app or fix a program on your PC | ChatGPT desktop app, select Codex and This computer |
+| Write code without leaving your computer on | Codex Cloud or your Dot's cloud computer |
+| Give instructions from your phone while your PC works | ChatGPT mobile app and your previously connected computer |
 
-Get the [official desktop app](https://chatgpt.com/download/), sign in to the same account and workspace, then connect only the intended computer. Windows and macOS are the documented desktop platforms. The [device setup and first read](docs/GETTING_STARTED.md#choose-your-device) and [computer decision guide](docs/COMPUTERS_AND_PERMISSIONS.md#choose-the-right-surface) explain the exact steps. Cloud work does not require the local computer to remain on.
+Download the [official desktop app](https://chatgpt.com/download/). Sign in to the same account. Open your Dot's profile, find Computers and allow access on the computer you want it to use. In desktop Settings, open Computer use and follow the available Any App setup. The [beginner quick start](docs/BEGINNER_QUICK_START.md) shows exactly what to do and includes simple projects you can try.
 
-## Recursive Harness Improvement
+**New to AI?** Start with a document, a small file organizer, an email reply program or a Discord to email relay. You do not need to be a programmer. The [beginner guide](docs/BEGINNER_QUICK_START.md) includes prompts, examples and expected results.
 
-Improve the instructions, tools, validators and recovery around a model by testing actual results. Our [Automation Bot Program case study](docs/AUTOMATION_BOT_CASE_STUDY.md) documents anonymous real local inference, failures, independently checked source corrections and a fresh eight case reasoning result. It explains the process for Qwen without claiming model weight changes or a fixed usage saving.
+## Make your AI and software better through repeated tests (Recursive Harness Improvement)
+
+Improve the instructions and tools around an AI model by checking what works and what fails. This is called recursive harness improvement. Our [Automation Bot Program case study](docs/AUTOMATION_BOT_CASE_STUDY.md) shows real test results from a smaller local AI model, fixes to the tools around it and a new test that passed all eight questions. The case explains how to improve Qwen without changing the model weights or promising a fixed saving.
 
 ## Voice guided and autonomous development use cases
 
@@ -38,11 +44,11 @@ Each case separates product and model choice, published plan and usage prices, a
 
 ## Save usage and improve your software recursively
 
-**The core method:** make your Dot the project coordinator and direct acceptance tester. Keep the project in GitHub. Delegate independent source work to an eligible Astra worker, have a separate reviewer reproduce and check the patch, then use Codex or a proven local worker only for the native steps that need it. The Dot verifies the actual result, records evidence, and sends a precise regression back for another correction until the requested behavior is verified.
+**The core method:** Give your Dot the goal. Let it test the running app, then ask Codex to read the code. The Dot sends the findings to Astra to write and review the fix in GitHub. Codex installs the reviewed change. The Dot tests the app again and keeps going until the original problem is fixed.
 
 > [Start here: the detailed setup and recursive improvement workflow](docs/WORKFLOW.md)
 
-This walkthrough covers a brand new account, the GitHub connection and optional CLI, supported computer use exercises, explicit prompts for source workers and native installers, a reusable job record, a complete fictional source and computer input practice exercise, recovery paths, and detailed desktop analytics.
+This walkthrough covers a brand new account, connecting GitHub, using Computer Use, giving agents programming tasks, installing changes, saving the job list, testing the final app and checking usage.
 
 | Stage | Use |
 | --- | --- |
@@ -61,7 +67,7 @@ Direct Dot work does not currently reduce the shared ChatGPT and Codex allowance
 
 ## An honest view of Dots
 
-Dots is useful, but in owner reported use context loss, uneven coordination and mechanical replies sometimes get in the way. A durable job record, careful scheduling and independent acceptance can make the experience more dependable. Read the [candid product evaluation](docs/Product_Evaluation.md) for what works, what needs improvement, and the real permission and usage boundaries.
+Dots is useful, but in owner reported use context loss, uneven coordination and mechanical replies sometimes get in the way. A saved job list, reminders and checking the actual result can make the experience more dependable. Read the [honest product evaluation](docs/Product_Evaluation.md) for what works, what needs improvement, and which permissions and usage limits matter.
 
 ![Reliable assistant orchestration](docs/Orchestration.svg)
 
@@ -69,6 +75,7 @@ Dots is useful, but in owner reported use context loss, uneven coordination and 
 
 | I want to… | Read |
 | --- | --- |
+| I am new to AI or want to build a simple program | [Beginner quick start](docs/BEGINNER_QUICK_START.md) |
 | Set up my Dot and give it a first task | [Getting started](docs/GETTING_STARTED.md) and [offline setup companion](docs/SETUP_RELEASE.md) |
 | Make reminders, handle email drafts or prepare for meetings | [Everyday workflows](docs/EVERYDAY_WORKFLOWS.md) |
 | Connect apps or a computer, sign in safely | [Computers and permissions](docs/COMPUTERS_AND_PERMISSIONS.md) |
@@ -92,7 +99,7 @@ Read the [Daybreak Trusted Access guide](docs/DAYBREAK_TRUSTED_ACCESS.md) for in
 
 ## AI prose and user advocacy
 
-[Writing rules and verified user advocacy](docs/AI_PROSE_USER_ADVOCACY.md) covers accurate positive wording, private note separation, rendered typography, and the public AI Prose standard.
+[Writing rules and user advocacy](docs/AI_PROSE_USER_ADVOCACY.md) cover positive accurate wording, plain language inspired by Simplified Technical English, and checking the finished documents and app screens.
 
 ## Reference library
 
@@ -110,7 +117,7 @@ Under the current published terms, work carried out by a Dot itself does not con
 
 The [local schedule manager](apps/local_schedule_manager/README.md) is a separate community example for local schedule records and draft handoffs. It does not establish a hosted Dot integration. Read the [Windows fixture acceptance](apps/local_schedule_manager/WINDOWS_ACCEPTANCE.md) before relying on it.
 
-Last reference check: December 31, 2026. Product availability changes by plan, region, workspace and rollout. This handbook contains fictional examples and no account data. It is not an official OpenAI product or an installer. [MIT license](LICENSE).
+Last reference check: January 1, 2027 UTC. Product availability changes by plan, region, workspace and rollout. This handbook contains fictional examples and no account data. It is not an official OpenAI product or an installer. [MIT license](LICENSE).
 
 * [Git management and knowledge store](docs/GIT_KNOWLEDGE_STORE.md), [cloud browser and local desktop automation](docs/CLOUD_BROWSER_LOCAL_AUTOMATION.md)
 

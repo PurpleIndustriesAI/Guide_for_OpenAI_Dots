@@ -8,7 +8,7 @@ status: documented_workflow
 
 Imagine talking to your AI while looking at your app: you point out a confusing button or broken screen, it captures the issue and sends the right details to a worker. After the fix, you and the Dot can check the same screen again. This is how live feedback becomes a verified improvement.
 
-**Use case VG01.** This is a practical workflow for a developer, designer or owner who wants to talk through a running app while a Dot coordinates the changes. The conversation, source work and installed app are distinct evidence boundaries. The procedure is proposed; no new Voice session or live app test was executed for this guide.
+**Use case VG01.** This is a practical workflow for a developer, designer or owner who wants to talk through a running app while a Dot coordinates the changes. Keep what you said, what changed in the code and what actually works in the app as separate records. The procedure is proposed; no new Voice session or live app test was executed for this guide.
 
 Product sources checked January 1, 2027 at 05:41 UTC. Before each session, check the current account, client version, available models, selected computer, permissions, usage and reset time. The session date and elapsed time belong in the receipt, not an assumed benchmark.
 

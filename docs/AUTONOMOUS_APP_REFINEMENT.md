@@ -8,7 +8,7 @@ status: documented_workflow
 
 Suppose an app keeps breaking in the same way and you want the AI to fix it while you do something else. Give your Dot a clear goal and a test it can repeat. It can coordinate research, fixes and review, then check whether the original problem is gone.
 
-**Use case AU01.** A Dot can coordinate the same positive development goal without a live call. Start from explicit acceptance criteria and an authorized target. The developer chooses a bounded fixture and independently verifies the real result. This is a proposed workflow, not a report of a new unattended app run.
+**Use case AU01.** A Dot can coordinate the same positive development goal without a live call. Explain what success looks like and choose the app to test. The developer uses a small test example and checks the real result separately. This is a proposed workflow, not a report of a new unattended app run.
 
 Product sources checked January 1, 2027 at 05:41 UTC. Review current client, model availability, account limits and device permissions before beginning. See [Dots overview](https://learn.chatgpt.com/docs/dots) and [Computer Use](https://learn.chatgpt.com/docs/computer-use).
 

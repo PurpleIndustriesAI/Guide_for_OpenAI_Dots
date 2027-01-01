@@ -9,6 +9,7 @@ ROOT = Path(__file__).resolve().parents[1]
 ALLOWED_HOSTS = {"help.openai.com", "developers.openai.com", "learn.chatgpt.com", "status.openai.com"}
 # Exact public setup entry points and official Git tooling references.
 REVIEWED_SETUP_URLS = {
+    ("www.asd-ste100.org", "/"),
     ("ai.engineer", "/speakers/lauren-tan"),
     ("youtu.be", "/O_zcc6Xl12g"),
     ("github.com", "/cursor/plugins/blob/main/pstack/skills/no-comments/SKILL.md"),
@@ -213,7 +214,7 @@ class GuideChecks(unittest.TestCase):
         paths={row["document"] for row in topics}
         for path in (ROOT/"docs").glob("*.md"):
             self.assertIn(str(path.relative_to(ROOT)),paths)
-        self.assertEqual(len(paths),37)
+        self.assertEqual(len(paths),38)
     def test_primary_source_register_has_no_unreviewed_urls(self):
         source=(ROOT/"docs/SOURCES.md").read_text(encoding="utf-8")
         self.assertFalse(findings(source))

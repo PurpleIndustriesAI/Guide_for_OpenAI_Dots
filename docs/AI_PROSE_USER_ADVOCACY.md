@@ -11,6 +11,19 @@ You want an AI to write something that sounds appropriate for you and helps you 
 
 **Use case PR01.** Write for the actual user and reader, rather than allowing private deliberation or generic model wording to become part of an outgoing document or product. This guide incorporates the public [AI Prose standard](https://github.com/PurpleIndustriesAI/AI_Prose) and [client advocacy guidance](https://github.com/PurpleIndustriesAI/AI_Prose/blob/main/docs/CLIENT_ADVOCACY.md). Sources and examples checked January 1, 2027 UTC. The examples are anonymous paraphrases of recurring editorial corrections, not private records or claims about a particular person.
 
+## Make technical writing easy to read
+
+Use plain language as a suggested writing style. The official [ASD Simplified Technical English site](https://www.asd-ste100.org/) describes a controlled language designed for technical documentation. Take inspiration from its focus on understandable wording. This guide does not claim formal conformity with ASD-STE100 or reproduce the standard.
+
+For a person new to AI, explain the term before using it. Prefer short sentences, familiar verbs, one main idea per sentence and one action per numbered step. Explain what happens and why, then give the exact instructions. Keep exact product menu labels, code, source links and names where needed.
+
+| Before | Easier to read |
+| --- | --- |
+| Full local engineering workflow | Use the AI to edit, build and test software on your computer. |
+| Native acceptance | Open the actual app and check that the change works. |
+| Durable job record | Save the job and what still needs to happen. |
+| Reconcile an uncertain effect | Check whether the action happened before trying it again. |
+
 ## Immediate user prompt
 
 > Draft the requested letter, resume or app text in my voice. Lead with the outcome and strongest supported evidence. Keep private editorial notes out of the delivered document. Preserve actual required facts and conditions. Remove unnecessary hyphens and dash punctuation from prose, while preserving exact technical identifiers and quotations. Review the actual rendered output. Do not send or publish a draft just because it is ready.

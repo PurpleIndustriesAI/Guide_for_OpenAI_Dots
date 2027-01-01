@@ -6,7 +6,7 @@ status: documentation
 ---
 # The Dot developer workflow and recursive improvement
 
-This is a complete setup and delivery playbook for a new account. The goal is to use the Dot as the coordinator and acceptance tester, request specialist source work only where useful, and reserve native deployment for a worker that can actually perform it. GitHub provides one durable source of truth. The loop is driven by observed results rather than instructions that a model may forget.
+This guide shows how to get started with a new account and finish a real software project. Your Dot manages the job and checks the result. Other AI workers help write and review the code. A worker with access to your computer installs the change. GitHub saves the code and its history. The Dot keeps testing until the app works.
 
 ## The improvement loop in plain language
 

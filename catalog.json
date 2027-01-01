@@ -479,6 +479,21 @@
         "Qwen4"
       ],
       "document": "docs/EXTERNAL_REMINDERS.md"
+    },
+    {
+      "id": "GUIDE38",
+      "category": "Getting started",
+      "tags": [
+        "beginner",
+        "desktop",
+        "computer_use",
+        "codex",
+        "automation",
+        "email",
+        "discord",
+        "simple_english"
+      ],
+      "document": "docs/BEGINNER_QUICK_START.md"
     }
   ],
   "scheduling_checked": "2026-12-31",

@@ -74,3 +74,7 @@ The [project instruction pack guide](PROJECT_INSTRUCTION_PACKS.md) links the pub
 ## External reminders
 
 January 1, 2027 UTC: [tasks and memory](https://learn.chatgpt.com/docs/dots/tasks-and-memory), [Dot channels](https://learn.chatgpt.com/docs/dots/channels), [Dot email](https://help.openai.com/en/articles/20001732-set-up-and-use-your-dots-email), [Plugin Creator](https://learn.chatgpt.com/docs/build-plugins), [plugins](https://learn.chatgpt.com/docs/plugins), [computers and apps](https://learn.chatgpt.com/docs/dots/computers-and-apps), [Scheduled tasks](https://help.openai.com/en/articles/10291617-scheduled-tasks-in-chatgpt), [shared usage](https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-shared-usage-limits). These establish supported surfaces and account conditions, not automatic arbitrary inbound Dot messaging. The local simulator is independent source; no external delivery or measured cost.
+
+## Beginner and plain language references
+
+January 1, 2027 UTC: [ASD Simplified Technical English](https://www.asd-ste100.org/), [Computer Use](https://learn.chatgpt.com/docs/computer-use), [Dot computer setup](https://learn.chatgpt.com/docs/dots/computers-and-apps), [Dot controls](https://learn.chatgpt.com/docs/dots/controls), [Codex environments](https://learn.chatgpt.com/docs/environments/modes) and [cloud environments](https://learn.chatgpt.com/docs/environments/cloud-environments). The guide uses plain language inspired by the standard; formal conformity was not audited.

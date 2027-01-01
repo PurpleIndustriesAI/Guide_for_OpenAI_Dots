@@ -189,3 +189,5 @@ Another assistant → authorized reminder channel or manual handoff.
 Local scheduler → selected due card → simulated receipt → optional future supported provider review.
 
 See [external reminder walkthrough](EXTERNAL_REMINDERS.md).
+
+* [Beginner quick start](BEGINNER_QUICK_START.md): chat → Dot → connect computer → Computer Use or Codex → test first result.
