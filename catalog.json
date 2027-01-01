@@ -1,5 +1,5 @@
 {
-  "edition": "1.4.4",
+  "edition": "1.5.0",
   "checked": "2027-01-01",
   "topics": [
     {
@@ -614,9 +614,47 @@
         "acceptance",
         "category_preferences",
         "actual_model",
-        "employment"
+        "employment",
+        "model_escalation",
+        "capability_gap"
       ],
       "document": "docs/MODEL_ROUTING.md"
+    },
+    {
+      "id": "GUIDE46",
+      "category": "Development",
+      "tags": [
+        "cad",
+        "machining",
+        "3d_modeling",
+        "voice",
+        "cursor_context",
+        "parametric",
+        "sketch",
+        "geometry_validation",
+        "step",
+        "stl",
+        "3mf",
+        "qwen",
+        "acceptance"
+      ],
+      "document": "docs/CAD_MACHINING_LIVE.md"
+    },
+    {
+      "id": "GUIDE47",
+      "category": "Research and decision making",
+      "tags": [
+        "deep_research",
+        "primary_sources",
+        "github",
+        "evidence",
+        "model_routing",
+        "independent_review",
+        "validation",
+        "cost",
+        "qwen"
+      ],
+      "document": "docs/DEEP_RESEARCH_PLAYBOOK.md"
     }
   ],
   "scheduling_checked": "2026-12-31",

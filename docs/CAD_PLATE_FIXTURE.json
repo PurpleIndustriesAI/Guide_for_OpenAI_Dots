@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "fixture_id": "CAD01",
+  "model": "fictional practice plate",
+  "units": "mm",
+  "workplane": "XY",
+  "origin_xy": [
+    0,
+    0
+  ],
+  "extrusion_direction": "+Z",
+  "expected_solid_count": 1,
+  "width_mm": 60,
+  "height_mm": 40,
+  "thickness_mm": 6,
+  "corner_vertical_offset_mm": 10,
+  "hole_diameter_mm": 6,
+  "hole_centers_xy": [
+    [
+      15,
+      20
+    ],
+    [
+      45,
+      20
+    ]
+  ],
+  "before": {
+    "angle_deg": 45,
+    "corner_top_xy": [
+      50.0,
+      40
+    ],
+    "corner_right_xy": [
+      60,
+      30
+    ],
+    "volume_mm3": 13760.707993
+  },
+  "after": {
+    "angle_deg": 30,
+    "corner_top_xy": [
+      42.679492,
+      40
+    ],
+    "corner_right_xy": [
+      60,
+      30
+    ],
+    "volume_mm3": 13541.092751
+  },
+  "undo_expected": "before",
+  "repeat_expected": "after",
+  "numeric_check_tolerance": {
+    "length_mm": 0.01,
+    "angle_deg": 0.01,
+    "volume_mm3": 0.1
+  },
+  "manufacturing_tolerances": null,
+  "actual_cad_run": false,
+  "actual_export": false,
+  "actual_manufacturing": false,
+  "attribution": "OpenAI source assistant; exact served model unavailable"
+}

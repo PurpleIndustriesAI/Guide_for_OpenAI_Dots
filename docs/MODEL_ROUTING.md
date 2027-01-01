@@ -55,7 +55,7 @@ Try: “Catalog these supplied fictional meme images by subject. Keep the origin
 
 ## Change the actual model or effort
 
-**Desktop ChatGPT and Codex:** Open the control below the message box. In Codex, choose the model and reasoning level; if you see a Power slider, open Advanced. Select the model explicitly if you want to stay with it rather than move across a range of models. For routine Sol work choose Low or Light if shown. For Astra Ultra choose it only when it appears and the task benefits from parallel work. You can adjust the next turn as your work changes.
+**Desktop ChatGPT and Codex:** Open the control below the message box. In Codex, choose the model and reasoning level; if you see a Power slider, open Advanced. Select the model explicitly if you want to stay with it rather than move across a range of models. For routine Sol work choose Low or Light if shown. For Astra Ultra choose it only when it appears and the task benefits from parallel work. The highest setting can be labeled Pro in ChatGPT Work on a Pro plan and Ultra in Codex. Use the actual label offered by your current interface. You can adjust the next turn as your work changes.
 
 **ChatGPT web:** Use the model or reasoning control offered in the composer. You may be able to request subagents, depending on your account. Desktop Codex commands are not web composer commands.
 
@@ -71,6 +71,20 @@ Use one command to start the chosen session, not both. In a supported CLI sessio
 **Persistent and Goal modes:** In desktop Settings, General, enable Persistent mode if offered. Return to the Codex composer, select Astra and the infinity control. On supported models, `/persistent` and `/goal` enable Persistent mode in the desktop app. With other compatible models, `/goal` starts ordinary Goal mode. In an interactive Codex CLI session, `/goal` starts Goal mode. State the outcome, scope and acceptance criteria, steer the same job and pause or stop when appropriate. A long running job still has normal permissions and costs.
 
 Official controls checked January 1, 2027: [Models](https://learn.chatgpt.com/docs/models), [Developer commands](https://learn.chatgpt.com/docs/developer-commands), [GPT 6.3 Astra](https://learn.chatgpt.com/docs/whats-new/gpt-63-astra), [Long running work](https://learn.chatgpt.com/docs/long-running-work).
+
+## When your AI needs a stronger model
+
+Sometimes a quick model is ideal for the first pass but struggles with a difficult job. You should not have to notice every mistake yourself. Ask the AI to tell you when it repeatedly misses evidence, misunderstands a drawing, cannot reconcile conflicting sources, fails a known test, or loses track of a complicated task. Let it suggest a better fit and explain why.
+
+A useful message from the AI sounds like this:
+
+> I found the two possible causes. The current model has missed the same geometry check twice. I recommend GPT 6.3 Astra at a higher available reasoning level for the remaining analysis. It may use more of your allowance. I can keep collecting the relevant files while you choose.
+
+Open the model selector in the ChatGPT composer or Codex settings and choose an available model and reasoning level. In an interactive Codex CLI, use `/model` and read the available choices. If the AI can select a model through an authorized worker interface, you can ask it to do so within your approved budget. Verify the choice. See the [official model selection instructions](https://help.openai.com/en/articles/20001354-choosing-a-model-in-chatgpt) for current controls.
+
+A missing tool, locked account, unavailable file or exhausted allowance is a different problem. Changing models will not grant missing permission or create new evidence. Ask the AI to explain the actual dependency and keep useful independent work moving. Prefer the least expensive model that passes the real acceptance checks.
+
+For a smaller local model, reduce the task to one step, provide exact inputs and expected outputs, and test it. If it cannot achieve the required result after a bounded correction, hand the unresolved evidence to a more capable available model. Carry forward the goal, completed work, source links and original test instead of restarting everything.
 
 ## Let a small swarm solve a problem
 
@@ -103,6 +117,8 @@ Direct supported Dot work currently uses its separate Dot allowance rather than 
 Review Settings, Usage and any separate provider budget before and after a matched task. A rounded meter may not reveal the actual charge of a small job. Find the plan rules and example measurements in [costs](COST_MINIMIZATION.md) and [usage benchmark](USAGE_BENCHMARK.md). The [official shared allowance guide](https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-shared-usage-limits) describes the distinction. The coordinator records the actual route, model, observed meter and unknowns for each worker. It does not assume separate workers are free.
 
 ## Instructions for the coordinating AI
+
+Speak up when observed evidence shows that the selected model or effort is inadequate. Identify the failed check, why higher capability may help, a currently available model or setting if verified, the supported way to select it, and the cost or usage implication. Ask before starting extra metered work outside approved scope. Do not silently substitute a model, invent a model identity, or treat tool access as a reasoning problem. Preserve the current job and its evidence, continue safe independent tasks, then retest the original failure after any approved switch.
 
 A saved instruction is not a model selector. Read the saved project preference before dispatching. Record both the requested and actual available model and effort. If selection is unavailable, report it and use the owner-approved alternative.
 

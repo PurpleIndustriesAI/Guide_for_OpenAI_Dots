@@ -34,7 +34,7 @@ class PreferencesAndTaskMessages(unittest.TestCase):
         self.assertIn('CUE004',s);self.assertIn('A cue alone is not proof of an antifeature',s)
         self.assertIn('Preserve necessary safeguards',s)
     def test_index_and_edition(self):
-        d=json.loads((ROOT/'catalog.json').read_text()); self.assertEqual(d['edition'],'1.4.4')
+        d=json.loads((ROOT/'catalog.json').read_text()); self.assertEqual(d['edition'],'1.5.0')
         rows={x['id']:x for x in d['topics']}
         self.assertIn('task_message',rows['GUIDE08']['tags'])
         self.assertIn('matched_comparison',rows['GUIDE37']['tags'])

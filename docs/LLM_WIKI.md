@@ -224,6 +224,20 @@ Each row has its stable ID and tags. The [machine catalog](../catalog.json) cont
 | --- | --- | --- |
 | GUIDE45 | [Choose models and work together with agents](MODEL_ROUTING.md) | model_selection, reasoning_effort, astra, sol, qwen, swarm, persistent, usage, acceptance, category_preferences, actual_model, employment |
 
+### Design and engineering
+
+| ID | Guide | Tags |
+| --- | --- | --- |
+| GUIDE46 | [Design a part with AI and review it together](CAD_MACHINING_LIVE.md) | cad, machining, 3d_modeling, voice, cursor_context, parametric, sketch, geometry_validation, step, stl, 3mf, qwen, acceptance |
+
+[Practice plate arithmetic fixture](CAD_PLATE_FIXTURE.json).
+
+### Research and decision making
+
+| ID | Guide | Tags |
+| --- | --- | --- |
+| GUIDE47 | [Deep research playbook](DEEP_RESEARCH_PLAYBOOK.md) | deep_research, primary_sources, github, evidence, model_routing, independent_review, validation, cost |
+
 ## Contributors and verification
 
 Opening and latest wording: Orion, OpenAI assistant; exact served model unavailable. Earlier technical body: Original model and exact section author not recorded. Earlier exact authorship could not be established from the available original record. Detailed section attribution is recorded in the [attribution index](SECTION_ATTRIBUTION.json).

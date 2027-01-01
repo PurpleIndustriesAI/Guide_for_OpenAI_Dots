@@ -12,6 +12,16 @@ Checked December 31, 2026. The guide is independent documentation. These officia
 
 | Reference | Scope checked |
 | --- | --- |
+| [OpenAI Deep research](https://help.openai.com/en/articles/10500283-deep-research-in-chatgpt), [model picker](https://help.openai.com/en/articles/20001354-choosing-a-model-in-chatgpt), [usage](https://help.openai.com/en/articles/20001516-managing-usage-with-gpt-6-astra-in-chatgpt-and-codex) | Research plans, source access, model and reasoning controls, usage; January 1, 2027 |
+| [GitHub repository search](https://docs.github.com/en/search-github/searching-on-github/searching-for-repositories), [code search](https://docs.github.com/en/search-github/github-code-search/understanding-github-code-search-syntax), [issues and pull requests](https://docs.github.com/en/search-github/searching-on-github/searching-issues-and-pull-requests) | Search types, qualifiers and exact scope; January 1, 2027 |
+| [GitHub CLI search](https://cli.github.com/manual/gh_search), [CLI code search](https://cli.github.com/manual/gh_search_code), [release listing](https://cli.github.com/manual/gh_release_list) | Read only discovery, flags, legacy code search distinctions; January 1, 2027 |
+| [JSON Schema validator documentation](https://python-jsonschema.readthedocs.io/en/stable/validate/) and [source repository](https://github.com/python-jsonschema/jsonschema) | Format checking behavior; separately observed local example with installed 4.26.0, January 1, 2027 |
+| [FreeCAD features](https://www.freecad.org/features/) | Parametric solid geometry and export; January 1, 2027 |
+| [Fusion sketch dimensions](https://help.autodesk.com/cloudhelp/ENU/Fusion-Sketch/files/SKT-CREATE-DIMENSIONS.htm) | Driving dimensions and angle edits; January 1, 2027 |
+| [Fusion supported formats](https://help.autodesk.com/cloudhelp/ENU/Fusion-Designs/files/TPD-SUPPORTED-FILE-FORMATS.htm) | CAD and mesh export availability, license differences; January 1, 2027 |
+| [Fusion export designs](https://help.autodesk.com/cloudhelp/ENU/Fusion-Designs/files/ASM-EXPORT-DESIGN.htm) | CAD exchange; January 1, 2027 |
+| [Fusion mesh export](https://help.autodesk.com/cloudhelp/ENU/Fusion-Mesh/files/MESH-EXPORT-TOOLS.htm) | Mesh export route; January 1, 2027 |
+| [3MF specification](https://3mf.io/spec/) | Format family and model units; January 1, 2027 |
 | [Models](https://learn.chatgpt.com/docs/models) | Available model and reasoning controls; January 1, 2027 |
 | [Developer commands](https://learn.chatgpt.com/docs/developer-commands) | Codex interactive model and goal commands; January 1, 2027 |
 | [Subagents](https://learn.chatgpt.com/docs/agent-configuration/subagents) | Eligible parallel agent routes and usage; January 1, 2027 |

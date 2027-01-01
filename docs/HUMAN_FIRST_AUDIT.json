@@ -1,8 +1,12 @@
 {
-  "checked_utc": "2027-01-01T06:36:00Z",
+  "checked_utc": "2027-01-01T07:37:00Z",
   "author": "Orion, OpenAI assistant, exact served variant unavailable",
   "purpose": "Human explanation before procedural instructions. Deliberately technical reference files preserve their audience and published release integrity.",
   "pages": [
+    {
+      "path": "CONTRIBUTING.md",
+      "status": "human_intro_improved"
+    },
     {
       "path": "README.md",
       "status": "existing_human_intro_retained"
@@ -56,6 +60,10 @@
       "status": "technical_reference_by_design"
     },
     {
+      "path": "docs/AI_GUIDE_BOOTSTRAP.md",
+      "status": "existing_human_intro_retained"
+    },
+    {
       "path": "docs/AI_PROSE_USER_ADVOCACY.md",
       "status": "human_intro_improved"
     },
@@ -80,6 +88,10 @@
       "status": "human_intro_improved"
     },
     {
+      "path": "docs/CAD_MACHINING_LIVE.md",
+      "status": "human_intro_improved"
+    },
+    {
       "path": "docs/CAREER_INTAKE_BY_VOICE.md",
       "status": "human_intro_improved"
     },
@@ -101,6 +113,10 @@
     },
     {
       "path": "docs/DAYBREAK_TRUSTED_ACCESS.md",
+      "status": "human_intro_improved"
+    },
+    {
+      "path": "docs/DEEP_RESEARCH_PLAYBOOK.md",
       "status": "human_intro_improved"
     },
     {
@@ -153,6 +169,10 @@
     },
     {
       "path": "docs/MIND_MAP.md",
+      "status": "human_intro_improved"
+    },
+    {
+      "path": "docs/MODEL_ROUTING.md",
       "status": "human_intro_improved"
     },
     {
@@ -213,18 +233,6 @@
     },
     {
       "path": "docs/YOUTUBE_ACCEPTANCE_BATTERY.md",
-      "status": "human_intro_improved"
-    },
-    {
-      "path": "docs/AI_GUIDE_BOOTSTRAP.md",
-      "status": "existing_human_intro_retained"
-    },
-    {
-      "path": "CONTRIBUTING.md",
-      "status": "human_intro_improved"
-    },
-    {
-      "path": "docs/MODEL_ROUTING.md",
       "status": "human_intro_improved"
     }
   ],

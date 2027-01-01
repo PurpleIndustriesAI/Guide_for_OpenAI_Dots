@@ -46,6 +46,8 @@ If you are starting a new account, the AI can instead offer a calendar or inbox 
 | Let the Dot manage any ongoing goal | [Interview and autonomy](AUTONOMY_AND_APPROVALS.md) |
 | Sort email, documents, meetings and reminders | [Everyday workflows](EVERYDAY_WORKFLOWS.md) |
 | Find work and prepare applications | [Job search and career intake](AUTONOMOUS_JOB_APPLICATIONS.md) |
+| Design a part, edit dimensions or review CAD live | [CAD and machining](CAD_MACHINING_LIVE.md) |
+| Investigate a question or choose an open source tool | [Deep research playbook](DEEP_RESEARCH_PLAYBOOK.md) |
 | Fix an app or build software | [Recursive developer workflow](WORKFLOW.md) |
 | Keep an AI job moving over time | [Job board](JOB_BOARD.md), [context recovery](CONTEXT_CONTINUITY.md) and [reminders](EXTERNAL_REMINDERS.md) |
 | Save usage and compare costs | [Cost minimization](COST_MINIMIZATION.md), [measured usage](USAGE_BENCHMARK.md) |

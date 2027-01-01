@@ -44,6 +44,8 @@ Check the result. When it works, give the AI another job. You do not need to be 
 | New to AI | [Use this guide in your AI chat](docs/AI_GUIDE_BOOTSTRAP.md), [Website or desktop app](#website-or-desktop-app), [beginner quick start](docs/BEGINNER_QUICK_START.md), [connect computers and apps](docs/COMPUTERS_AND_PERMISSIONS.md) |
 | Give AI more independence | [Manual approval versus autonomy](docs/AUTONOMY_AND_APPROVALS.md), [autonomous job applications](docs/AUTONOMOUS_JOB_APPLICATIONS.md), [reminders and scheduling](docs/EXTERNAL_REMINDERS.md), [job board](docs/JOB_BOARD.md) |
 | Build and improve software | [Repeated tests and improvement](#make-your-ai-and-software-better-through-repeated-tests-recursive-harness-improvement), [full workflow](docs/WORKFLOW.md), [Git management](docs/GIT_KNOWLEDGE_STORE.md) |
+| Research and technical discovery | [Deep research playbook](docs/DEEP_RESEARCH_PLAYBOOK.md), [choose a stronger model](docs/MODEL_ROUTING.md#when-your-ai-needs-a-stronger-model) |
+| Design and machining | [Live CAD and 3D modeling](docs/CAD_MACHINING_LIVE.md) |
 | Practical examples | [Voice and app development](#voice-guided-and-autonomous-development-use-cases), [everyday tasks](docs/EVERYDAY_WORKFLOWS.md), [career conversation](docs/CAREER_INTAKE_BY_VOICE.md), [organize documents](docs/DOCUMENT_EVIDENCE_PACKAGES.md) |
 | Cost and usage | [Save usage](#save-usage-and-improve-your-software-recursively), [measured comparison](docs/USAGE_BENCHMARK.md) |
 | Problems and security | [Unrequested restrictions](docs/LIMITATIONS.md), [honest product evaluation](#an-honest-view-of-dots), [troubleshooting](docs/TROUBLESHOOTING.md), [Daybreak](docs/DAYBREAK_TRUSTED_ACCESS.md) |
@@ -76,6 +78,14 @@ Ask for an available model, reasoning effort or independent workers for your goa
 ## Make your AI and software better through repeated tests (Recursive Harness Improvement)
 
 Improve the instructions and tools around an AI model by checking what works and what fails. This is called recursive harness improvement. Our [Automation Bot Program case study](docs/AUTOMATION_BOT_CASE_STUDY.md) shows real test results from a smaller local AI model, fixes to the tools around it and a new test that passed all eight questions. The case explains how to improve Qwen without changing the model weights or promising a fixed saving.
+
+## Design parts and work with CAD
+
+Use [AI assisted CAD and machining design](docs/CAD_MACHINING_LIVE.md) to discuss a part by voice or chat, identify actual sketch geometry, change a dimension or angle and verify an editable solid. The guide includes a simple practice plate and independent numerical checks.
+
+## Research deeply and find the right tools
+
+Use the [deep research playbook](docs/DEEP_RESEARCH_PLAYBOOK.md) to find official documents, search GitHub repositories, compare source code and releases, and test claims before acting. Ask your AI to explain when it needs a stronger model or a different tool and show you how to select one.
 
 ## Voice guided and autonomous development use cases
 

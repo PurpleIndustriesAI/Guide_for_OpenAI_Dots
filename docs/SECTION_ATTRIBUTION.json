@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_utc": "2027-01-01T06:38:00Z",
+  "checked_utc": "2027-01-01T07:37:00Z",
   "scope": "Public guide pages and released companion references; model labels are observed when available, otherwise explicitly unknown. Original section authors not identified are not inferred. A writing model and deterministic test executor are separate.",
   "pages": [
     {
@@ -95,6 +95,14 @@
         {
           "section": "Choose the right AI model and team: category preferences",
           "writer": "OpenAI source assistant; exact served model unavailable"
+        },
+        {
+          "section": "Design parts and work with CAD",
+          "writer": "OpenAI source assistant; exact served model unavailable"
+        },
+        {
+          "section": "Research deeply and find the right tools",
+          "writer": "Orion, OpenAI assistant; exact served model unavailable"
         }
       ],
       "verification": "Documentation and local fixture checks; no live action implied."
@@ -1173,6 +1181,10 @@
         {
           "section": "Updated routing and reminder tags",
           "writer": "OpenAI source assistant; exact served model unavailable"
+        },
+        {
+          "section": "CAD and deep research routine links",
+          "writer": "Orion, OpenAI assistant; exact served model unavailable"
         }
       ],
       "verification": "Documentation and local fixture checks; no live action implied."
@@ -1269,6 +1281,10 @@
         {
           "section": "Checkpoint and preference routing map",
           "writer": "OpenAI source assistant; exact served model unavailable"
+        },
+        {
+          "section": "CAD and deep research routine links",
+          "writer": "Orion, OpenAI assistant; exact served model unavailable"
         }
       ],
       "verification": "Documentation and local fixture checks; no live action implied."
@@ -1352,6 +1368,10 @@
         {
           "section": "A prompt is not a permission",
           "writer": "Original model and exact section author not recorded"
+        },
+        {
+          "section": "CAD and deep research routine links",
+          "writer": "Orion, OpenAI assistant; exact served model unavailable"
         }
       ],
       "verification": "Documentation and local fixture checks; no live action implied."
@@ -1901,6 +1921,10 @@
         {
           "section": "Testing the immediate welcome",
           "writer": "Orion, OpenAI assistant; exact served model unavailable"
+        },
+        {
+          "section": "CAD and deep research routine links",
+          "writer": "Orion, OpenAI assistant; exact served model unavailable"
         }
       ],
       "verification": "Independent fictional inbox exercise and documentation checks.",
@@ -1993,6 +2017,10 @@
         {
           "section": "Save your preferred model for each kind of work",
           "writer": "OpenAI source assistant and Orion final plain English edit; exact served model versions unavailable"
+        },
+        {
+          "section": "When your AI needs a stronger model and instructions for the coordinating AI",
+          "writer": "Orion, OpenAI assistant; exact served model unavailable"
         }
       ],
       "verification": "Official product source retrieval and 120 local documentation checks, independently rerun by Orion.",
@@ -2008,6 +2036,38 @@
           "model": "Exact served model unavailable"
         }
       ]
+    },
+    {
+      "path": "docs/CAD_MACHINING_LIVE.md",
+      "opening_writer": "OpenAI source assistant; exact served model unavailable",
+      "body_writer": "OpenAI source assistant; exact served model unavailable",
+      "sections": [
+        {
+          "section": "All CAD and machining workflow guidance",
+          "writer": "OpenAI source assistant; exact served model unavailable"
+        },
+        {
+          "section": "Illustrated plate before and after the corner angle change",
+          "writer": "Orion, OpenAI assistant; exact served model unavailable"
+        }
+      ],
+      "verification": "Official references, fictional arithmetic and documentation checks; no CAD app or fabrication run."
+    },
+    {
+      "path": "docs/DEEP_RESEARCH_PLAYBOOK.md",
+      "opening_writer": "OpenAI source assistant; exact served model unavailable",
+      "body_writer": "OpenAI source assistant; exact served model unavailable",
+      "sections": [
+        {
+          "section": "All deep research and model escalation workflow guidance",
+          "writer": "OpenAI source assistant; exact served model unavailable"
+        },
+        {
+          "section": "Integration, source registration and release checks",
+          "writer": "Orion, OpenAI assistant; exact served model unavailable"
+        }
+      ],
+      "verification": "Official public references, actual isolated fictional JSON Schema behavior, independent documentation and publication checks; no application installation."
     }
   ]
 }

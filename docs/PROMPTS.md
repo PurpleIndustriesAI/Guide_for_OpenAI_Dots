@@ -42,6 +42,12 @@ Choose an appropriate cadence rather than polling continuously. Review the [samp
 
 This prompt requests an authorized task; pasted text itself does not prove it was saved. See [Scheduling](SCHEDULING.md).
 
+## CAD and deep research
+
+> Design a practice part with me. Ask the CAD app to confirm units, geometry selection and dimension before each edit. Make one reversible change, inspect the actual geometry, and save the editable version. See [CAD and machining](CAD_MACHINING_LIVE.md).
+
+> Research this decision using authoritative sources and GitHub where relevant. Identify exact versions, link each source, compare alternatives and test the key claim. Tell me if the model or tools cannot reliably finish, how to change them, and what useful work can continue. See [deep research](DEEP_RESEARCH_PLAYBOOK.md).
+
 ## A prompt is not a permission
 
 A saved direction guides supported actions; it cannot grant a missing plugin, device or service permission, change the current account entitlement, force a new credit approval or override required human steps. State your intended boundaries, then review the actual controls. See [computers and permissions](COMPUTERS_AND_PERMISSIONS.md).

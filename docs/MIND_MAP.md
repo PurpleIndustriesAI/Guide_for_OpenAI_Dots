@@ -216,6 +216,14 @@ Start with [a guide link and goal in your AI chat](AI_GUIDE_BOOTSTRAP.md), then 
 
 [Choose models and work together with agents](MODEL_ROUTING.md): goal → saved category preference → available model and effort → independent tasks → exact source and native tests → observed usage and receipt.
 
+## Design and engineering
+
+[CAD and machining design](CAD_MACHINING_LIVE.md): voice or chat → exact CAD selection → one reversible sketch change → solid measurements → native source and exchange file readback.
+
+## Deep research and model choice
+
+[Deep research playbook](DEEP_RESEARCH_PLAYBOOK.md): question → primary sources → repository and release search → conflicting evidence → independent check → decision and receipt. [Model routing](MODEL_ROUTING.md#when-your-ai-needs-a-stronger-model): observed failure → stronger available model or missing tool explanation → approved choice → original test.
+
 ## Contributors and verification
 
 Opening and latest wording: Orion, OpenAI assistant; exact served model unavailable. Earlier technical body: Original model and exact section author not recorded. Earlier exact authorship could not be established from the available original record. Detailed section attribution is recorded in the [attribution index](SECTION_ATTRIBUTION.json).

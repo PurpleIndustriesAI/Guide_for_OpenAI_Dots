@@ -9,6 +9,37 @@ ROOT = Path(__file__).resolve().parents[1]
 ALLOWED_HOSTS = {"help.openai.com", "developers.openai.com", "learn.chatgpt.com", "status.openai.com"}
 # Exact public setup entry points and official Git tooling references.
 REVIEWED_SETUP_URLS = {
+    # Exact public research reference paths.
+    ("api.congress.gov", "/"),
+    ("cli.github.com", "/manual/gh_release_list"),
+    ("cli.github.com", "/manual/gh_search"),
+    ("cli.github.com", "/manual/gh_search_code"),
+    ("cli.github.com", "/manual/gh_search_issues"),
+    ("cli.github.com", "/manual/gh_search_repos"),
+    ("csrc.nist.gov", "/publications"),
+    ("datatracker.ietf.org", "/"),
+    ("docs.aws.amazon.com", "/"),
+    ("docs.github.com", "/en/search-github/github-code-search/understanding-github-code-search-syntax"),
+    ("docs.github.com", "/en/search-github/searching-on-github/searching-for-repositories"),
+    ("docs.github.com", "/en/search-github/searching-on-github/searching-issues-and-pull-requests"),
+    ("github.com", "/advisories/"),
+    ("github.com", "/python-jsonschema/jsonschema"),
+    ("learn.microsoft.com", "/en-us/docs/"),
+    ("nvd.nist.gov", "/"),
+    ("pubmed.ncbi.nlm.nih.gov", "/"),
+    ("python-jsonschema.readthedocs.io", "/en/stable/validate/"),
+    ("www.cisa.gov", "/known-exploited-vulnerabilities-catalog"),
+    ("www.crossref.org", "/"),
+    ("www.federalregister.gov", "/"),
+    ("www.govinfo.gov", "/"),
+    ("www.w3.org", "/standards/"),
+    # Exact public CAD vendor and format reference paths.
+    ("www.freecad.org", "/features/"),
+    ("help.autodesk.com", "/cloudhelp/ENU/Fusion-Sketch/files/SKT-CREATE-DIMENSIONS.htm"),
+    ("help.autodesk.com", "/cloudhelp/ENU/Fusion-Designs/files/TPD-SUPPORTED-FILE-FORMATS.htm"),
+    ("help.autodesk.com", "/cloudhelp/ENU/Fusion-Designs/files/ASM-EXPORT-DESIGN.htm"),
+    ("help.autodesk.com", "/cloudhelp/ENU/Fusion-Mesh/files/MESH-EXPORT-TOOLS.htm"),
+    ("3mf.io", "/spec/"),
     ("www.asd-ste100.org", "/"),
     ("ai.engineer", "/speakers/lauren-tan"),
     ("youtu.be", "/O_zcc6Xl12g"),
@@ -216,7 +247,7 @@ class GuideChecks(unittest.TestCase):
         paths={row["document"] for row in topics}
         for path in (ROOT/"docs").glob("*.md"):
             self.assertIn(str(path.relative_to(ROOT)),paths)
-        self.assertEqual(len(paths),45)
+        self.assertEqual(len(paths),47)
     def test_primary_source_register_has_no_unreviewed_urls(self):
         source=(ROOT/"docs/SOURCES.md").read_text(encoding="utf-8")
         self.assertFalse(findings(source))
