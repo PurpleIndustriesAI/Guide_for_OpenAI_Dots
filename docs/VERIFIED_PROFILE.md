@@ -40,6 +40,8 @@ Do not overwrite conflicting values with the most recent chat message or merge t
 
 ## Use the profile narrowly before work
 
+Before the first question, use the [memory first intake checklist](MEMORY_FIRST_INTAKE.md) to distinguish a known applicable field from a genuine missing fact or a separate action confirmation.
+
 1. Identify the task, specific field needed and permitted audience. Retrieve only the minimum relevant record from the authoritative private store.
 2. Check its state, precise evidence date, latest applicable correction, and whether the current task needs a fresh observation. If access is unavailable or a known fact is stale, report the specific gap and continue unrelated authorized work.
 3. Use the value only when its evidence supports the intended claim. If conflicts matter, retrieve the original sources through the ordinary supported route and resolve or hold. Do not use guessing to fill fields.

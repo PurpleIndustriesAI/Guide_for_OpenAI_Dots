@@ -582,6 +582,16 @@
         "status": "revised"
       },
       "navigation": "linked_page_contents"
+    },
+    {
+      "path": "docs/MEMORY_FIRST_INTAKE.md",
+      "status": "human_intro_improved",
+      "perspective_review": {
+        "date": "2027-01-01",
+        "model": "OpenAI assistant in Astra source role; exact served model unavailable",
+        "status": "revised"
+      },
+      "navigation": "linked_page_contents"
     }
   ],
   "plain_language_suggestion": "Use ASD Simplified Technical English inspired wording, define tools before instructions and replace unexplained jargon in human sections. Technical references remain precise.",

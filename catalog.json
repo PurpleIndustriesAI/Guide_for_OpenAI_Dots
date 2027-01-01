@@ -747,6 +747,24 @@
         "table_of_contents"
       ],
       "document": "docs/DEEP_RESEARCH_PLAYBOOK.md"
+    },
+    {
+      "id": "GUIDE48",
+      "category": "Operations",
+      "tags": [
+        "memory",
+        "context",
+        "intake",
+        "provenance",
+        "missing_fields",
+        "continuity",
+        "privacy",
+        "Qwen4",
+        "author_voice",
+        "table_of_contents",
+        "regression"
+      ],
+      "document": "docs/MEMORY_FIRST_INTAKE.md"
     }
   ],
   "scheduling_checked": "2026-12-31",

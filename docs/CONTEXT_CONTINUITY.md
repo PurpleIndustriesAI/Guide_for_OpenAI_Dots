@@ -36,6 +36,8 @@ An estimate of remaining messages is separate from any measured capacity. Show i
 
 ## Blocker first retrieval
 
+Check relevant saved facts and the original authorized source before the first question, not only after a task stalls. See [memory first intake](MEMORY_FIRST_INTAKE.md) for the decision checklist and fictional regression cases.
+
 1. Start with the current goal, exact acceptance criteria, approved scope, the newest owner decisions and one stable record per intended effect.
 2. Read the blocker and current job stage before searching. Retrieve only the authorized previous decision, exact source revision, original attempt receipt or destination readback needed to settle it. Prefer durable records to a remembered summary; label stale and unverified material. Never treat a memory entry as a new permission or a worker report as proof of effect.
 3. When records conflict, keep both references, identify the most recent applicable owner decision and reconcile actual destination state. Do not silently replace, discard or recreate missing evidence. Hold uncertain external effects until original receipt or destination readback is known.

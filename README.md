@@ -42,7 +42,7 @@ Check the result. When it works, give the AI another job. You do not need to be 
 | Topic | Start here |
 | --- | --- |
 | New to AI | [Use this guide in your AI chat](docs/AI_GUIDE_BOOTSTRAP.md), [Website or desktop app](#website-or-desktop-app), [beginner quick start](docs/BEGINNER_QUICK_START.md), [connect computers and apps](docs/COMPUTERS_AND_PERMISSIONS.md) |
-| Give AI more independence | [Manual approval versus autonomy](docs/AUTONOMY_AND_APPROVALS.md), [autonomous job applications](docs/AUTONOMOUS_JOB_APPLICATIONS.md), [reminders and scheduling](docs/EXTERNAL_REMINDERS.md), [job board](docs/JOB_BOARD.md) |
+| Give AI more independence | [Manual approval versus autonomy](docs/AUTONOMY_AND_APPROVALS.md), [autonomous job applications](docs/AUTONOMOUS_JOB_APPLICATIONS.md), [reminders and scheduling](docs/EXTERNAL_REMINDERS.md), [job board](docs/JOB_BOARD.md), [check memory before asking](docs/MEMORY_FIRST_INTAKE.md) |
 | Build and improve software | [Repeated tests and improvement](#make-your-ai-and-software-better-through-repeated-tests-recursive-harness-improvement), [full workflow](docs/WORKFLOW.md), [Git management](docs/GIT_KNOWLEDGE_STORE.md) |
 | Research and technical discovery | [Deep research playbook](docs/DEEP_RESEARCH_PLAYBOOK.md), [choose a stronger model](docs/MODEL_ROUTING.md#when-your-ai-needs-a-stronger-model) |
 | Design and machining | [Live CAD and 3D modeling](docs/CAD_MACHINING_LIVE.md) |
@@ -116,7 +116,7 @@ If a scheduled check repeatedly reports status without advancing a ready job, tr
 
 The best way to make your Dot independent is to spend a little time teaching it what you want upfront. Have it interview you, read the documents you provide and save the answers it will need later. You can do this by voice or text. Once it knows the task, it can make routine decisions using your approved rules instead of stopping to ask the same questions.
 
-You can also approve sensible defaults in advance. If the Dot encounters a new question, it can look at what you already told it, use a reasonable inference within your instructions, and tell you what it decided. A missing fact or a decision outside the scope may still need your help.
+You can also approve sensible defaults in advance. If the Dot encounters a new question, it can look at what you already told it, use a reasonable inference within your instructions, and tell you what it decided. A missing fact or a decision outside the scope may still need your help. Use the [memory first intake checklist](docs/MEMORY_FIRST_INTAKE.md) so your Dot checks what you already supplied before its first question.
 
 Start with the [initial interview and autonomy guide](docs/AUTONOMY_AND_APPROVALS.md). Use it for any goal, from shopping and travel to emails, documents or software. The guide also covers [payments](docs/AUTONOMY_AND_APPROVALS.md#let-your-dot-prepare-purchases), [secure storage](docs/CLOUD_BROWSER_LOCAL_AUTOMATION.md#store-important-information-securely) and [GPT 6.3 Astra Persistent mode](docs/COST_MINIMIZATION.md#gpt-63-astra-persistent-mode). Try the [job application example](docs/AUTONOMOUS_JOB_APPLICATIONS.md) for an interview that builds a reusable career profile.
 

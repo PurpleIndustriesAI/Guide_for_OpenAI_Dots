@@ -1,0 +1,318 @@
+{
+  "schema": 1,
+  "fictional": true,
+  "description": "No real personal values. All field and value references are invented tokens.",
+  "cases": [
+    {
+      "id": "known_contact",
+      "input": {
+        "field_id": "fixture.known_contact",
+        "scope": "fictional_application",
+        "required": true,
+        "confirmation_required": false,
+        "lookup": "complete",
+        "records": [
+          {
+            "source": "verified_private_record",
+            "state": "verified",
+            "scope": "fictional_application",
+            "current": true,
+            "value_ref": "fixture.value_a",
+            "evidence_ref": "fixture.evidence_a"
+          }
+        ]
+      },
+      "expected": "use_verified"
+    },
+    {
+      "id": "known_relocation",
+      "input": {
+        "field_id": "fixture.known_relocation",
+        "scope": "fictional_application",
+        "required": true,
+        "confirmation_required": false,
+        "lookup": "complete",
+        "records": [
+          {
+            "source": "confirmed_statement",
+            "state": "verified",
+            "scope": "fictional_application",
+            "current": true,
+            "value_ref": "fixture.value_a",
+            "evidence_ref": "fixture.evidence_a"
+          }
+        ]
+      },
+      "expected": "use_verified"
+    },
+    {
+      "id": "known_travel_separate_action",
+      "input": {
+        "field_id": "fixture.known_travel_separate_action",
+        "scope": "fictional_application",
+        "required": true,
+        "confirmation_required": true,
+        "lookup": "complete",
+        "records": [
+          {
+            "source": "verified_private_record",
+            "state": "verified",
+            "scope": "fictional_application",
+            "current": true,
+            "value_ref": "fixture.value_a",
+            "evidence_ref": "fixture.evidence_a"
+          }
+        ]
+      },
+      "expected": "confirm_action"
+    },
+    {
+      "id": "missing_required",
+      "input": {
+        "field_id": "fixture.missing_required",
+        "scope": "fictional_application",
+        "required": true,
+        "confirmation_required": false,
+        "lookup": "complete",
+        "records": []
+      },
+      "expected": "ask_missing"
+    },
+    {
+      "id": "missing_optional",
+      "input": {
+        "field_id": "fixture.missing_optional",
+        "scope": "fictional_application",
+        "required": false,
+        "confirmation_required": false,
+        "lookup": "complete",
+        "records": []
+      },
+      "expected": "omit_optional"
+    },
+    {
+      "id": "not_checked",
+      "input": {
+        "field_id": "fixture.not_checked",
+        "scope": "fictional_application",
+        "required": true,
+        "confirmation_required": false,
+        "lookup": "not_checked",
+        "records": []
+      },
+      "expected": "lookup_needed"
+    },
+    {
+      "id": "source_unavailable",
+      "input": {
+        "field_id": "fixture.source_unavailable",
+        "scope": "fictional_application",
+        "required": true,
+        "confirmation_required": false,
+        "lookup": "unavailable",
+        "records": []
+      },
+      "expected": "ask_source_access"
+    },
+    {
+      "id": "memory_hint_only",
+      "input": {
+        "field_id": "fixture.memory_hint_only",
+        "scope": "fictional_application",
+        "required": true,
+        "confirmation_required": false,
+        "lookup": "complete",
+        "records": [
+          {
+            "source": "memory_hint",
+            "state": "verified",
+            "scope": "fictional_application",
+            "current": true,
+            "value_ref": "fixture.value_a",
+            "evidence_ref": "fixture.evidence_a"
+          }
+        ]
+      },
+      "expected": "ask_missing"
+    },
+    {
+      "id": "stale",
+      "input": {
+        "field_id": "fixture.stale",
+        "scope": "fictional_application",
+        "required": true,
+        "confirmation_required": false,
+        "lookup": "complete",
+        "records": [
+          {
+            "source": "verified_private_record",
+            "state": "stale",
+            "scope": "fictional_application",
+            "current": false,
+            "value_ref": "fixture.value_a",
+            "evidence_ref": "fixture.evidence_a"
+          }
+        ]
+      },
+      "expected": "ask_missing"
+    },
+    {
+      "id": "scope_specific",
+      "input": {
+        "field_id": "fixture.scope_specific",
+        "scope": "fictional_application",
+        "required": true,
+        "confirmation_required": false,
+        "lookup": "complete",
+        "records": [
+          {
+            "source": "confirmed_statement",
+            "state": "verified",
+            "scope": "other_scope",
+            "current": true,
+            "value_ref": "fixture.value_a",
+            "evidence_ref": "fixture.evidence_a"
+          }
+        ]
+      },
+      "expected": "ask_missing"
+    },
+    {
+      "id": "conflict",
+      "input": {
+        "field_id": "fixture.conflict",
+        "scope": "fictional_application",
+        "required": true,
+        "confirmation_required": false,
+        "lookup": "complete",
+        "records": [
+          {
+            "source": "verified_private_record",
+            "state": "verified",
+            "scope": "fictional_application",
+            "current": true,
+            "value_ref": "fixture.value_a",
+            "evidence_ref": "fixture.evidence_a"
+          },
+          {
+            "source": "authorized_original",
+            "state": "verified",
+            "scope": "fictional_application",
+            "current": true,
+            "value_ref": "fixture.value_b",
+            "evidence_ref": "fixture.evidence_b"
+          }
+        ]
+      },
+      "expected": "ask_conflict"
+    },
+    {
+      "id": "optional_conflict",
+      "input": {
+        "field_id": "fixture.optional_conflict",
+        "scope": "fictional_application",
+        "required": false,
+        "confirmation_required": false,
+        "lookup": "complete",
+        "records": [
+          {
+            "source": "verified_private_record",
+            "state": "verified",
+            "scope": "fictional_application",
+            "current": true,
+            "value_ref": "fixture.value_a",
+            "evidence_ref": "fixture.evidence_a"
+          },
+          {
+            "source": "authorized_original",
+            "state": "verified",
+            "scope": "fictional_application",
+            "current": true,
+            "value_ref": "fixture.value_b",
+            "evidence_ref": "fixture.evidence_b"
+          }
+        ]
+      },
+      "expected": "omit_optional"
+    },
+    {
+      "id": "superseded_old",
+      "input": {
+        "field_id": "fixture.superseded_old",
+        "scope": "fictional_application",
+        "required": true,
+        "confirmation_required": false,
+        "lookup": "complete",
+        "records": [
+          {
+            "source": "verified_private_record",
+            "state": "superseded",
+            "scope": "fictional_application",
+            "current": false,
+            "value_ref": "fixture.old",
+            "evidence_ref": "fixture.evidence_old"
+          },
+          {
+            "source": "confirmed_statement",
+            "state": "verified",
+            "scope": "fictional_application",
+            "current": true,
+            "value_ref": "fixture.value_a",
+            "evidence_ref": "fixture.evidence_a"
+          }
+        ]
+      },
+      "expected": "use_verified"
+    },
+    {
+      "id": "same_fact_two_sources",
+      "input": {
+        "field_id": "fixture.same_fact_two_sources",
+        "scope": "fictional_application",
+        "required": true,
+        "confirmation_required": false,
+        "lookup": "complete",
+        "records": [
+          {
+            "source": "verified_private_record",
+            "state": "verified",
+            "scope": "fictional_application",
+            "current": true,
+            "value_ref": "fixture.value_a",
+            "evidence_ref": "fixture.evidence_a"
+          },
+          {
+            "source": "authorized_original",
+            "state": "verified",
+            "scope": "fictional_application",
+            "current": true,
+            "value_ref": "fixture.value_a",
+            "evidence_ref": "fixture.evidence_b"
+          }
+        ]
+      },
+      "expected": "use_verified"
+    },
+    {
+      "id": "missing_provenance",
+      "input": {
+        "field_id": "fixture.missing_provenance",
+        "scope": "fictional_application",
+        "required": true,
+        "confirmation_required": false,
+        "lookup": "complete",
+        "records": [
+          {
+            "source": "verified_private_record",
+            "state": "verified",
+            "scope": "fictional_application",
+            "current": true,
+            "value_ref": "fixture.value_a",
+            "evidence_ref": null
+          }
+        ]
+      },
+      "expected": "ask_missing"
+    }
+  ]
+}

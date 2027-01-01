@@ -145,6 +145,8 @@ flowchart TD
 
 See [verified private profile](VERIFIED_PROFILE.md). This is a documentation pattern, not a profile service.
 
+Before the first question: relevant field → latest applicable confirmed source → use known fact, resolve conflict, ask for one genuine required gap or omit optional field → separate action confirmation → continue independent work. See [memory first intake](MEMORY_FIRST_INTAKE.md).
+
 See [candid product evaluation](Product_Evaluation.md) for my experience using Dots, documented product constraints, evidence based improvement and [orchestration diagram](Orchestration.svg).
 
 ## Recursive Harness Improvement

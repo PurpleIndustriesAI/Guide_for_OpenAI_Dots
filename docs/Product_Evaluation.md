@@ -44,6 +44,8 @@ Dots, Codex and ordinary ChatGPT handle long work differently:
 | Codex | A coding conversation can be compacted while keeping the same job. Supported clients offer the `/compact` command. | Save the source revision, tests and next step; start a new chat for a different job. |
 | ChatGPT Classic | Long conversations can reach their length limit. Memory and chat history can help bring relevant information into another conversation. | Keep the important decisions and recent draft close at hand. |
 
+A recurring failure I want corrected is a first reply that asks for information I have already supplied. The Dot should check the relevant confirmed profile or original authorized source before asking a question. The [memory first intake checklist](MEMORY_FIRST_INTAKE.md) describes the correction and a fictional regression test. This is not a measured product wide failure rate.
+
 A context window is the text and other information the model can work with at a particular moment. It is different from account usage or saved memory. A Dot may remember the subject but lose an exact requirement during a long project. The [context recovery guide](CONTEXT_CONTINUITY.md) explains how to keep work moving.
 
 Direct Dot work has a separate limit from the shared ChatGPT and Codex allowance. A separate Work or Codex task can consume that allowance. That makes the Dot useful for coordinating research and tests while reserving Codex for the work that needs it. Plan availability and limits change; see the [cost guide](COST_MINIMIZATION.md) and [measured results](USAGE_BENCHMARK.md).

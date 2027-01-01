@@ -46,7 +46,7 @@ Ask the Dot to interview you once, by voice or text. Give it your resume, releva
 
 Review the answers together. Save a private profile with the confirmed facts, the original source for each important field, your preferences and the choices you have authorized the Dot to make. This is useful even if you start a new conversation or switch devices, because the Dot has a record to consult.
 
-A new job posting may raise a question you have not answered. The Dot should first search the materials you gave it. If it has enough evidence and you approved a reasonable default, it can choose a suitable resume format, select the most relevant experience or rank a job, then include the choice in its next report. When a required answer is genuinely missing, such as an unconfirmed license, work authorization or personal declaration, it should ask and save the new answer for later. It can continue searching and preparing other applications while waiting.
+A new job posting may raise a question you have not answered. Before asking, the Dot should check your confirmed private profile, relevant original answers and the materials you gave it. Use the [memory first intake checklist](MEMORY_FIRST_INTAKE.md) to keep known facts separate from new declarations and submission permission. If it has enough evidence and you approved a reasonable default, it can choose a suitable resume format, select the most relevant experience or rank a job, then include the choice in its next report. When a required answer is genuinely missing, such as an unconfirmed license, work authorization or personal declaration, it should ask and save the new answer for later. It can continue searching and preparing other applications while waiting.
 
 Try saying:
 

@@ -21,7 +21,7 @@ This can be an easier starting point than repeatedly filling out online forms. T
 
 ## Start the conversation
 
-Ask your Dot to work through one question at a time. For example:
+Ask your Dot to retrieve the relevant profile facts and prior answers before the first question. Use the [memory first intake checklist](MEMORY_FIRST_INTAKE.md). Work through one genuinely missing question at a time. For example:
 
 * What work have you done?
 * What do you enjoy, and what would you like to do less often?

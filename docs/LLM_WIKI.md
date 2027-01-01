@@ -55,6 +55,7 @@ Model attribution: retain verified actual model/revision per reported job, mark 
 * [Context continuity](CONTEXT_CONTINUITY.md): observed transitions and telemetry, unknown estimates, blocker first retrieval, carry forward, stable reminders and actual outcome receipts.
 
 * [Verified private profile](VERIFIED_PROFILE.md): local owner controlled source of truth, field evidence and dates, conflict custody, narrow authorized lookup, data separation and public source audit.
+* [Memory first intake](MEMORY_FIRST_INTAKE.md): check relevant confirmed facts before asking, distinguish missing required fields from authorization, and test fictional retrieval decisions.
 
 See [candid product evaluation](Product_Evaluation.md) for my experience using Dots, documented product constraints, evidence based improvement and [orchestration diagram](Orchestration.svg).
 
@@ -200,6 +201,7 @@ Each row has its stable ID and tags. The [machine catalog](../catalog.json) cont
 | --- | --- | --- |
 | GUIDE07 | [Security and privacy](../SECURITY.md) | privacy, permissions |
 | GUIDE24 | [Central verified private profile](VERIFIED_PROFILE.md) | profile, private_records, provenance, verification, conflict, privacy, Qwen4 |
+| GUIDE48 | [Check memory before asking again](MEMORY_FIRST_INTAKE.md) | memory, context, intake, provenance, missing_fields, continuity, privacy, Qwen4 |
 | GUIDE32 | [OpenAI Daybreak Trusted Access for defensive cybersecurity](DAYBREAK_TRUSTED_ACCESS.md) | daybreak, cybersecurity, trusted_access, blue, red, defensive_review, security_keys, model_access, costs |
 
 ### Support
