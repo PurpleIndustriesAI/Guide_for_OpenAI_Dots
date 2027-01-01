@@ -39,3 +39,5 @@ Record whether the Dot performed direct supported work itself or launched a sepa
 See the [measured usage benchmark](USAGE_BENCHMARK.md) for initial observations with different timing boundaries and a rounded usage meter. Use [worksheet](Usage_Trial_Worksheet.csv) for a blank trial record. Report median and P90 completion time, pass rate, duplicate effects and total attempts alongside cost. Do not manufacture savings by skipping verification.
 
 [Official allowance treatment](https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-shared-usage-limits) | [Credit rates](https://help.openai.com/en/articles/12642688-chatgpt-rate-card-for-plus-pro-and-business)
+
+[Recursive Harness Improvement case study](AUTOMATION_BOT_CASE_STUDY.md) distinguishes actual local inference, tool effect, timeout, independent source controls, resource sampling and separate model weight tuning.

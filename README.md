@@ -21,6 +21,10 @@ Review the saved task and the first result. Once it works, add another responsib
 
 Get the [official desktop app](https://chatgpt.com/download/), sign in to the same account and workspace, then connect only the intended computer. Windows and macOS are the documented desktop platforms. The [device setup and first read](docs/GETTING_STARTED.md#choose-your-device) and [computer decision guide](docs/COMPUTERS_AND_PERMISSIONS.md#choose-the-right-surface) explain the exact steps. Cloud work does not require the local computer to remain on.
 
+## Recursive Harness Improvement
+
+Improve the instructions, tools, validators and recovery around a model by testing actual results. Our [Automation Bot Program case study](docs/AUTOMATION_BOT_CASE_STUDY.md) documents anonymous real local inference, failures, independently checked source corrections and a fresh eight case reasoning result. It explains the process for Qwen without claiming model weight changes or a fixed usage saving.
+
 ## Save usage and improve your software recursively
 
 **The core method:** make your Dot the project coordinator and direct acceptance tester. Keep the project in GitHub. Delegate independent source work to an eligible Astra worker, have a separate reviewer reproduce and check the patch, then use Codex or a proven local worker only for the native steps that need it. The Dot verifies the actual result, records evidence, and sends a precise regression back for another correction until the requested behavior is verified.

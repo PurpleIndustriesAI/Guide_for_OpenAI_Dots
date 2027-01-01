@@ -19,6 +19,7 @@ Original guide: independent reference, not an affiliated product or installer. R
 * [Prompts](PROMPTS.md): reusable templates, not execution receipts.
 * [Measurement](MEASUREMENT.md): comparable verified outcomes, observed cost and latency.
 * [Measured Dot, Codex and Classic usage](USAGE_BENCHMARK.md): initial matched results, recursive correction, observed meter delta, timing scope, plan cost comparison and detailed desktop Analytics route. The workflow includes a complete fictional computer fixture and repository repair exercise, copyable dispatch and terminal receipt instructions, and recovery branches.
+* [Recursive Harness Improvement with the Automation Bot Program](AUTOMATION_BOT_CASE_STUDY.md): anonymous actual local inference, tool failure, source controls and recursive acceptance; [machine receipt](AUTOMATION_BOT_CASE_STUDY.json).
 * [Security](../SECURITY.md): no private records in this public guide; authorization and revocation.
 * [Mind map](MIND_MAP.md): relationships and acceptance path.
 * [Machine catalog](../catalog.json): stable topic IDs and relative document links.

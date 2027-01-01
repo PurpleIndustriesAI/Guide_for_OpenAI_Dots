@@ -119,6 +119,10 @@ See [verified private profile](VERIFIED_PROFILE.md). This is a documentation pat
 
 See [candid product evaluation](Product_Evaluation.md) for the owner reported experience, documented product constraints, evidence based improvement and [orchestration diagram](Orchestration.svg).
 
+## Recursive Harness Improvement
+
+Observed failure → preserve exact input privately → independent oracle → smallest source correction → independent review → authorized runtime application → same input actual acceptance → independent unseen battery. Keep native inference, source controls, actual tool effects and weight tuning separate. See [case study](AUTOMATION_BOT_CASE_STUDY.md) and [machine receipt](AUTOMATION_BOT_CASE_STUDY.json).
+
 ## New account to verified software delivery
 
 ```mermaid

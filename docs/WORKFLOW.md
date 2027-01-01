@@ -10,6 +10,10 @@ This is a complete setup and delivery playbook for a new account. The goal is to
 
 This is an independent operating method using supported product capabilities. It is not an OpenAI product, a special billing arrangement or a way to bypass access checks.
 
+## Recursive Harness Improvement in practice
+
+Read the [actual Automation Bot Program case study](AUTOMATION_BOT_CASE_STUDY.md) for anonymous local Qwen results, tool failure recovery, independent source controls and explicit instruction scaling. Improve the external instructions, validators, tools and receipts before considering model training. A fresh reasoning result passed eight of eight independently checked cases; the earlier tasks used different inputs. Keep actual runtime acceptance separate from source tests.
+
 ## 1. Start with a new account
 
 ### Choose a surface first

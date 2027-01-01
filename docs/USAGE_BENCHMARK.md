@@ -118,6 +118,8 @@ The normal Usage summary and the detailed desktop Analytics view were independen
 
 Use Settings > Usage & billing > Analytics in the Codex desktop surface where available. Under Usage history, select a period and By model; Top chats may show chat lifetime amounts, and credit history is a different metric. Follow [the official personal usage instructions](https://help.openai.com/en/articles/20001516-managing-usage-with-gpt-6-astra-in-chatgpt-and-codex) and [desktop analytics documentation](https://help.openai.com/en/articles/20001478-reviewing-work-and-codex-usage-and-using-personal-analytics-in-chatgpt-desktop). Record detailed raw account observations privately, and publish only anonymized measurements and documented limits.
 
+See the [Recursive Harness Improvement case study](AUTOMATION_BOT_CASE_STUDY.md) for a separate anonymous local model and native tool qualification record. Those distinct tasks are not a timing or cost comparator for B01, B02 or B03.
+
 ## Next measurement: complete comparable delivery cycles
 
 For each route select the same fictional task with the identical allowed inputs, tests and real completion criteria. Repeat at least five meaningful tasks with the same allowance window and available models. Capture model and effort, review count, defect count, duration, human wait, native test output and failure. Record before and after usage even when unchanged. Avoid extra work just to move the meter; if values remain rounded or concurrent account activity prevents attribution, report the observed change and uncertainty.

@@ -1,0 +1,227 @@
+{
+  "schema": 1,
+  "id": "GUIDE27",
+  "name": "Automation Bot Program",
+  "published_scope": "anonymous approved aggregate evidence",
+  "observations": [
+    {
+      "id": "AB01",
+      "mode": "native_inference",
+      "task": "reasoning fixture",
+      "passed": 2,
+      "total": 8,
+      "elapsed_seconds": null,
+      "acceptance": "partial",
+      "syntax_observation": "Accessibility exposed indentation failed parsing; original model syntax uncertain."
+    },
+    {
+      "id": "AB02",
+      "mode": "native_inference",
+      "task": "distinct deduplication task",
+      "passed": 7,
+      "total": 7,
+      "elapsed_seconds": null,
+      "timing_resolution": "UI minutes only",
+      "acceptance": "reported JSON fields independently checked"
+    },
+    {
+      "id": "AB03",
+      "mode": "native_tool_exercise",
+      "task": "bounded tool calls",
+      "failed_calls": 3,
+      "total_calls": 10,
+      "timeout_seconds": 120.338,
+      "interrupt_readback": true,
+      "original_state_unchanged": true,
+      "acceptance": "held"
+    },
+    {
+      "id": "AB04",
+      "mode": "offline_fixture",
+      "task": "deterministic harness",
+      "controls": 54,
+      "model_score": null,
+      "native_acceptance": false
+    },
+    {
+      "id": "AB05",
+      "mode": "offline_fixture",
+      "task": "separate regression harness",
+      "controls": 73,
+      "model_score": null,
+      "native_acceptance": false
+    },
+    {
+      "id": "AB06",
+      "mode": "source_loop",
+      "task": "public benchmark B03",
+      "passing_by_iteration": [
+        2,
+        6,
+        7
+      ],
+      "total": 7,
+      "elapsed_seconds": 65.193,
+      "elapsed_scope": "whole recorded source and review loop",
+      "native_acceptance": false
+    },
+    {
+      "id": "AB07",
+      "mode": "native_resource_observation",
+      "task": "local process and Windows GPU sample",
+      "process_sample": true,
+      "windows_gpu_sample": true,
+      "nvml_sample": false,
+      "new_inference": false,
+      "weight_edits": false
+    },
+    {
+      "id": "AB08",
+      "mode": "native_inference",
+      "task": "fresh fictional prefix first threshold fixture with explicit ordered steps",
+      "passed": 8,
+      "total": 8,
+      "exact_expected_and_observed": [
+        2,
+        0,
+        2,
+        -1,
+        2,
+        -1,
+        0,
+        -1
+      ],
+      "last_working_observed_seconds_after_send": 7.513,
+      "first_finished_exact_readback_seconds_after_send": 27.521,
+      "exact_inference_latency_seconds": null,
+      "single_send": true,
+      "input_readback_verified": true,
+      "prelaunch_parser_error_corrected": true,
+      "minimized_ui_switch_unavailable_then_restored": true,
+      "external_effects": false,
+      "weight_edits": false,
+      "visible_shared_allowance_delta_percentage_points": 0,
+      "attributable_task_cost": null,
+      "acceptance": "exact response independently checked for this fixture only",
+      "synthetic_cases": [
+        [
+          [
+            2,
+            -4,
+            5
+          ],
+          3
+        ],
+        [
+          [
+            4,
+            -8,
+            6,
+            1
+          ],
+          4
+        ],
+        [
+          [
+            -3,
+            1,
+            5
+          ],
+          0
+        ],
+        [
+          [],
+          0
+        ],
+        [
+          [
+            1,
+            1,
+            1
+          ],
+          3
+        ],
+        [
+          [
+            3,
+            -1,
+            -1
+          ],
+          4
+        ],
+        [
+          [
+            -2,
+            -2,
+            -2
+          ],
+          -3
+        ],
+        [
+          [
+            0,
+            0,
+            0
+          ],
+          1
+        ]
+      ],
+      "oracle_contract": "Start total at zero. Add each integer left to right and immediately test total >= target. Return the first zero based element index, otherwise negative one. Never test the empty prefix. Return exact JSON array only."
+    },
+    {
+      "id": "AB09",
+      "mode": "native_inference",
+      "task": "same thread seen correction, original input",
+      "observed_date_utc": "2026-12-31",
+      "passed": 8,
+      "total": 8,
+      "prefix_groups_passed": 8,
+      "elapsed_seconds": null,
+      "acceptance": "seen input corrected; prior context and answer exposure may contribute",
+      "weight_edits": false
+    },
+    {
+      "id": "AB10",
+      "mode": "native_inference",
+      "task": "earlier unseen transfer",
+      "observed_date_utc": "2026-12-31",
+      "passed": 3,
+      "total": 8,
+      "prefix_groups_passed": 8,
+      "elapsed_seconds": null,
+      "acceptance": "final indices partial despite correct intermediate totals",
+      "weight_edits": false
+    }
+  ],
+  "earlier_public_benchmark": {
+    "visible_shared_allowance_delta_percentage_points": 0,
+    "measurement_scope": "earlier matched source and inference routes only",
+    "rounded_meter": true,
+    "attributable_task_cost": null,
+    "cost_savings_percentage": null,
+    "source": "USAGE_BENCHMARK.md"
+  },
+  "promotion": {
+    "model_weights_edited": false,
+    "native_program_qualified": false,
+    "next": "same input native retest after reviewed correction and independent unseen task battery"
+  },
+  "attribution": {
+    "source_writer": "Astra, exact served model unavailable",
+    "observations": "Orion verified anonymous private receipt aggregates",
+    "roles": [
+      "Dot orchestration and acceptance",
+      "Astra source and independent review",
+      "Codex authorized native implementation",
+      "local Qwen inference",
+      "Classic ChatGPT comparison"
+    ]
+  },
+  "method": "Recursive Harness Improvement",
+  "instruction_scaling": {
+    "status": "proposed comparison, not measured",
+    "parameter_count_alone_predicts_capability": false,
+    "model_weight_edits": false,
+    "next": "same model and same input, deterministic field oracle, separate unseen input"
+  }
+}

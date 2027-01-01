@@ -328,6 +328,21 @@
         "timing"
       ],
       "document": "docs/USAGE_BENCHMARK.md"
+    },
+    {
+      "id": "GUIDE27",
+      "category": "Measurement",
+      "tags": [
+        "recursive_harness_improvement",
+        "automation_bot",
+        "qwen",
+        "qualification",
+        "actual_receipts",
+        "recursive_improvement",
+        "native_acceptance",
+        "measurement"
+      ],
+      "document": "docs/AUTOMATION_BOT_CASE_STUDY.md"
     }
   ],
   "scheduling_checked": "2026-12-31",
