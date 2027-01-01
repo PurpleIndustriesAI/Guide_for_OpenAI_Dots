@@ -20,6 +20,7 @@ Original guide: independent reference, not an affiliated product or installer. R
 * [Measurement](MEASUREMENT.md): comparable verified outcomes, observed cost and latency.
 * [Measured Dot, Codex and Classic usage](USAGE_BENCHMARK.md): initial matched results, recursive correction, observed meter delta, timing scope, plan cost comparison and detailed desktop Analytics route. The workflow includes a complete fictional computer fixture and repository repair exercise, copyable dispatch and terminal receipt instructions, and recovery branches.
 * [Recursive Harness Improvement with the Automation Bot Program](AUTOMATION_BOT_CASE_STUDY.md): anonymous actual local inference, tool failure, source controls and recursive acceptance; [machine receipt](AUTOMATION_BOT_CASE_STUDY.json).
+* [Daybreak Trusted Access](DAYBREAK_TRUSTED_ACCESS.md): individual Blue, organization Blue and Red, physical key requirements, exact model and surface, dated controls, cost and bounded defensive workflow.
 * [Security](../SECURITY.md): no private records in this public guide; authorization and revocation.
 * [Mind map](MIND_MAP.md): relationships and acceptance path.
 * [Machine catalog](../catalog.json): stable topic IDs and relative document links.
@@ -46,3 +47,14 @@ Model attribution: retain verified actual model/revision per reported job, mark 
 * [Verified private profile](VERIFIED_PROFILE.md): local owner controlled source of truth, field evidence and dates, conflict custody, narrow authorized lookup, data separation and public source audit.
 
 See [candid product evaluation](Product_Evaluation.md) for the owner reported experience, documented product constraints, evidence based improvement and [orchestration diagram](Orchestration.svg).
+
+## App refinement use cases
+
+* [Voice guided app refinement](VOICE_GUIDED_APP_REFINEMENT.md): consent, live feedback, exact scope, actual app acceptance and cost.
+* [Autonomous app refinement](AUTONOMOUS_APP_REFINEMENT.md): deterministic fixtures, actual Qwen and browser observations, separate native effects.
+* [YouTube playback acceptance battery](YOUTUBE_ACCEPTANCE_BATTERY.md): proposed synthetic and authorized player controls.
+* [Case register](APP_REFINEMENT_CASES.json): dated routes, evidence and unknown costs.
+
+* [Email composition field placement repair](EMAIL_COMPOSITION_FIELD_REPAIR.md): scoped account and exact draft fields; no send in the fixture.
+
+* [AI prose and user advocacy](AI_PROSE_USER_ADVOCACY.md): positive supported facts, no private editorial notes, rendered typography review.

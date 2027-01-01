@@ -41,3 +41,9 @@ See the [measured usage benchmark](USAGE_BENCHMARK.md) for initial observations 
 [Official allowance treatment](https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-shared-usage-limits) | [Credit rates](https://help.openai.com/en/articles/12642688-chatgpt-rate-card-for-plus-pro-and-business)
 
 [Recursive Harness Improvement case study](AUTOMATION_BOT_CASE_STUDY.md) distinguishes actual local inference, tool effect, timeout, independent source controls, resource sampling and separate model weight tuning.
+
+## Dated app refinement use cases
+
+The [machine readable case register](APP_REFINEMENT_CASES.json) separates proposed live voice and autonomous workflows, measured Qwen and browser fixture observations, and a proposed YouTube battery. Record UTC timing boundaries, actual model and costs only where attributable.
+
+The [email draft recipe](EMAIL_COMPOSITION_FIELD_REPAIR.md) requires four exact fields and zero fixture sends.

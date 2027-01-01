@@ -1,0 +1,41 @@
+---
+type: guide
+title: AI prose and user advocacy
+id: GUIDE35
+tags: [writing, advocacy, privacy, typography, resume, documentation, model_review, costs]
+status: documented_workflow
+---
+# AI prose and user advocacy
+
+**Use case PR01.** Write for the actual user and reader, rather than allowing private deliberation or generic model wording to become part of an outgoing document or product. This guide incorporates the public [AI Prose standard](https://github.com/PurpleIndustriesAI/AI_Prose) and [client advocacy guidance](https://github.com/PurpleIndustriesAI/AI_Prose/blob/main/docs/CLIENT_ADVOCACY.md). Sources and examples checked January 1, 2027 UTC. The examples are anonymous paraphrases of recurring editorial corrections, not private records or claims about a particular person.
+
+## Immediate user prompt
+
+> Draft the requested letter, resume or app text in my voice. Lead with the outcome and strongest supported evidence. Keep private editorial notes out of the delivered document. Preserve actual required facts and conditions. Remove unnecessary hyphens and dash punctuation from prose, while preserving exact technical identifiers and quotations. Review the actual rendered output. Do not send or publish a draft just because it is ready.
+
+## Typical failures and better wording
+
+| Situation | Unhelpful output | Corrected output and acceptance |
+| --- | --- | --- |
+| Resume education | An unsolicited note that an applicant did not graduate | List the verified credential or relevant coursework accurately. Keep unsupported awards out and keep private editorial notes out of the employer copy. |
+| Claim or negotiation | An unnecessary argument for denying the client's request | Present the documented facts, the requested remedy and the actual outstanding condition. A private review note can evaluate weaknesses separately. |
+| Credit estimate | Repeated negative statements about what is not proven | Estimated credit: $125, pending itemized reconciliation. This is a fictional amount; the actual evidence must determine the number. |
+| Release update | Generic cautionary paragraphs or internal prompt language in visible product copy | Setup instructions are available. Native installer tests are pending. Use an accessible material limitation label only where an actual feature differs from the request. |
+| Graphics or prose | Decorative hyphens, en dashes and em dashes that the project did not request | Rephrase naturally with spaces, commas or full stops. Preserve exact code, source links, model identifiers, technical literals and valid quotations. |
+
+User advocacy is not permission to fabricate a credential, omit a material fact, invent a refund or conceal a required disclosure. An accurate and useful draft does not need to argue the opposing party's case. Review genuine counterevidence privately where appropriate, then preserve any material condition needed for the outgoing claim to remain accurate.
+
+## AI instructions and verification
+
+1. Read the target project's existing writing, developer and security rules. Identify the actual recipient, purpose and approved context.
+2. Separate supported evidence from internal deliberation. Draft the strongest accurate version from the user's perspective. Use positive, specific status statements and place meaningful limitations beside the claim they affect.
+3. Audit scope drift in proposed app features and prose using [limitation review cues](LIMITATIONS.md#prose-cues-for-scope-drift). Words such as only or I won't can signal an unwanted restriction; test the actual behavior rather than disabling controls because a phrase matches.
+4. Run a deterministic punctuation check on authored prose, then inspect every rendered page, label, graphic, footer and export. Exclude exact technical syntax and original quotations deliberately, not an entire file indiscriminately. Preserve actual credentials, source attribution and document meaning.
+5. Inspect the exact deliverable for private review comments, tracked changes, hidden tabs, metadata and internal notes. Remove those from the outgoing copy while preserving the original evidence and truthful qualifications. Do not treat a rendered preview as proof of what is attached or sent.
+6. Return a concise receipt with the requested outcome, source, actual rendered check, model and tool, changed fields, observed result, any material remaining limitation and next action. Ask the owner to review the exact outgoing item before any necessary separate delivery approval.
+
+## Products, models, cost and evidence
+
+Use a Dot or ordinary ChatGPT Chat for the writing and direct review where supported. Use eligible Astra workers for independent source or style review. Codex or Work may be needed for an actual document render or app code change, and a qualified local model such as Qwen may use a small deterministic punctuation and privacy fixture. Record the actual product, model, elapsed time and output validation. Direct Dot work, separately launched ChatGPT Work or Codex tasks, and local compute have different usage and cost treatment; consult [current costs](COST_MINIMIZATION.md) and [measured benchmarks](USAGE_BENCHMARK.md). No live writing benchmark or account charge was measured for this guide.
+
+The table above is a proposed teaching fixture. Positive validation requires the actual final output to preserve evidence, contain no private editorial notes, and satisfy the requested style without introducing unsupported claims. Author: Orion, OpenAI assistant, exact served model revision unavailable.

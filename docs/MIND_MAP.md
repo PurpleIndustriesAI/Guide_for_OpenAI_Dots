@@ -63,6 +63,10 @@ flowchart TD
 
 See [getting started](GETTING_STARTED.md#choose-your-device) and [computers and permissions](COMPUTERS_AND_PERMISSIONS.md#choose-the-right-surface). Mobile instructions can coordinate an already connected computer; the phone is not itself an authorized local target.
 
+## Authorized cybersecurity workflow
+
+Exact owner scope → verified approved identity and model → bounded source review → smallest correction → independent test → normal authorized release or source acceptance. Daybreak eligibility, model access and task permission remain separate. See [Daybreak Trusted Access](DAYBREAK_TRUSTED_ACCESS.md).
+
 ## Material behavior and limitations
 
 Accepted specification → compare actual additions and limitations → classify and locate exact evidence → record provenance, owner approval and development impact → correct authorized avoidable behavior or retain necessary boundary → disclose with accessible text and stable ID → verify actual target behavior. See [limitations and antifeatures](LIMITATIONS.md).
@@ -147,3 +151,25 @@ See [the complete workflow](WORKFLOW.md) and [cost and usage](COST_MINIMIZATION.
 [Measured usage benchmark](USAGE_BENCHMARK.md) connects observed allowance, timing, equivalent controls and actual review or correction loops. Keep unknown attribution separate from measured meter changes.
 
 A [worked practice loop](WORKFLOW.md) demonstrates the actual input fixture, failing source test, separate review, exact remote state, target verification and failure recovery. The [benchmark guide](USAGE_BENCHMARK.md) explains summary versus detailed desktop analytics and historical data freshness.
+
+## Live feedback and autonomous development
+
+```mermaid
+flowchart TD
+  A[Positive owner goal] --> B{Input route}
+  B -->|Voice and consent| C[Observed feedback]
+  B -->|Autonomous fixture| D[Independent oracle]
+  C --> E[One job and one writer]
+  D --> E
+  E --> F[Independent review and exact source]
+  F --> G[Actual intended target acceptance]
+  G --> H[Owner feedback or next unseen control]
+  H --> E
+```
+Read [voice guided](VOICE_GUIDED_APP_REFINEMENT.md), [autonomous](AUTONOMOUS_APP_REFINEMENT.md), and [YouTube controls](YOUTUBE_ACCEPTANCE_BATTERY.md). The cases and measured evidence are separate.
+
+The same loop supports [email field placement repair](EMAIL_COMPOSITION_FIELD_REPAIR.md) through a fictional draft.
+
+## User advocacy and writing
+
+Owner evidence → draft → private review → exact rendered output → verified delivery. See [AI prose and user advocacy](AI_PROSE_USER_ADVOCACY.md).

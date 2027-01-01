@@ -25,6 +25,15 @@ Get the [official desktop app](https://chatgpt.com/download/), sign in to the sa
 
 Improve the instructions, tools, validators and recovery around a model by testing actual results. Our [Automation Bot Program case study](docs/AUTOMATION_BOT_CASE_STUDY.md) documents anonymous real local inference, failures, independently checked source corrections and a fresh eight case reasoning result. It explains the process for Qwen without claiming model weight changes or a fixed usage saving.
 
+## Voice guided and autonomous development use cases
+
+* [Voice guided app refinement](docs/VOICE_GUIDED_APP_REFINEMENT.md): talk through a running app, turn feedback into a reproducible job, verify the exact correction and retest with the owner.
+* [Autonomous app refinement](docs/AUTONOMOUS_APP_REFINEMENT.md): the same positive goal with deterministic fixtures, a single writer and independent source and browser evidence.
+* [YouTube playback acceptance battery](docs/YOUTUBE_ACCEPTANCE_BATTERY.md): proposed read and playback controls, safe synthetic tests and actual effect readback.
+* [Email composition field placement repair](docs/EMAIL_COMPOSITION_FIELD_REPAIR.md): exact account, recipient, subject and body, with safe draft acceptance.
+
+Each case separates product and model choice, published plan and usage prices, actual measurements, and current limitations.
+
 ## Save usage and improve your software recursively
 
 **The core method:** make your Dot the project coordinator and direct acceptance tester. Keep the project in GitHub. Delegate independent source work to an eligible Astra worker, have a separate reviewer reproduce and check the patch, then use Codex or a proven local worker only for the native steps that need it. The Dot verifies the actual result, records evidence, and sends a precise regression back for another correction until the requested behavior is verified.
@@ -74,6 +83,14 @@ Dots is useful, but in owner reported use context loss, uneven coordination and 
 3. Review material decisions and confirm sensitive actions through the supported interface.
 4. Check the actual result. A draft, accepted request or test pass is a stage, not always the final outcome.
 5. Correct the specific missed step and retain the evidence. Stop when the goal is satisfied.
+
+## Daybreak for authorized security work
+
+Read the [Daybreak Trusted Access guide](docs/DAYBREAK_TRUSTED_ACCESS.md) for individual and organization eligibility, secure physical key setup, supported model tiers and a bounded defensive code review workflow. A Dot coordinates the work; it does not inherit program access automatically.
+
+## AI prose and user advocacy
+
+[Writing rules and verified user advocacy](docs/AI_PROSE_USER_ADVOCACY.md) covers accurate positive wording, private note separation, rendered typography, and the public AI Prose standard.
 
 ## Reference library
 

@@ -129,3 +129,9 @@ At a later production comparison, test the same source correction, independent r
 For recurring operation, preserve the fictional input and the original failed result, exact candidate, independent source test, actual target evidence, elapsed time and correction history. Link [workflow](WORKFLOW.md), [measurement](MEASUREMENT.md), [cost guide](COST_MINIMIZATION.md) and [job ledger](JOB_BOARD.md).
 
 Author: Orion, OpenAI assistant; exact served revision unavailable. Codex model label and effort were read from the completed task; Classic model label and exact answer were read from the native interface. The A3 source author and reviewer were requested on the eligible Astra model; exact served revision was not exposed. No actual credentials, external submissions or production software were changed in this benchmark.
+
+## App refinement use case budgets
+
+See [Voice guided app refinement](VOICE_GUIDED_APP_REFINEMENT.md), [autonomous app refinement](AUTONOMOUS_APP_REFINEMENT.md) and [YouTube acceptance](YOUTUBE_ACCEPTANCE_BATTERY.md) for dated published plan and model rates, scope and explicitly unknown actual task costs.
+
+The [email field placement recipe](EMAIL_COMPOSITION_FIELD_REPAIR.md) has explicit model and cost boundaries and unknown actual task costs.

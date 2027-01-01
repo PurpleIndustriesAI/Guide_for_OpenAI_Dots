@@ -1,0 +1,299 @@
+{
+  "schema": 1,
+  "checked_utc": "2027-01-01T05:41:00Z",
+  "freshness": "Recheck official pricing, account eligibility, model, version, permissions and usage before each session.",
+  "method": "Recursive Harness Improvement",
+  "published_us_monthly_usd": {
+    "plus": 20,
+    "pro_100": 100,
+    "pro_200": 200,
+    "pro_500": 500
+  },
+  "published_standard_credits_per_million": {
+    "gpt_6_3_astra": {
+      "input": 200,
+      "cached_input": 10,
+      "output": 1000
+    },
+    "gpt_6_2_sol": {
+      "input": 50,
+      "cached_input": 2.5,
+      "output": 250
+    }
+  },
+  "desktop_voice_purchased_credits_per_connected_minute": 1.25,
+  "price_scope": "Published plans and rate card only; not observed charges.",
+  "routes": {
+    "direct_dot": {
+      "product": "Dots",
+      "model": "observed_or_unknown",
+      "billing": "Eligible Pro and Business Premium conversations excluded from shared ChatGPT limits; separate tasks and deeper work limits apply."
+    },
+    "ordinary_voice": {
+      "product": "ChatGPT Voice",
+      "model": "Live 1.2 on eligible Plus and Pro",
+      "billing": "Applicable shared usage and optional purchased credits; account limits vary."
+    },
+    "source_review": {
+      "product": "Work or Codex",
+      "model": "GPT-6.3 Astra if eligible; exact actual identity required",
+      "billing": "Applicable allowance or credits including additional agents."
+    },
+    "native_execution": {
+      "product": "Codex or supported Computer Use",
+      "model": "GPT-6.2 Sol or actual approved model",
+      "billing": "Applicable allowance or credits."
+    },
+    "local_inference": {
+      "product": "Local model runtime",
+      "model": "Qwen 4 35B if selected; loaded artifact requires independent verification",
+      "billing": "Local compute, power, time and any hosted provider cost; actual amount unknown."
+    }
+  },
+  "cases": [
+    {
+      "id": "VG01",
+      "document": "VOICE_GUIDED_APP_REFINEMENT.md",
+      "status": "proposed",
+      "routes": [
+        "direct_dot",
+        "ordinary_voice",
+        "source_review",
+        "native_execution",
+        "local_inference"
+      ],
+      "actual_duration_seconds": null,
+      "actual_cost": null,
+      "new_native_effect": false,
+      "new_voice_session": false,
+      "recipe": {
+        "title": "Voice Guided App Refinement",
+        "user_prompt": "Describe the current app and desired behavior. Record one exact correction and retest with me.",
+        "owner_role": "Describe goal, authorize target and retest actual result.",
+        "expected_result": "The exact app behavior is verified and existing controls remain accessible.",
+        "execution_steps": [
+          "Capture observed and owner reported states separately.",
+          "Bind exact source and target.",
+          "Assign one source writer and independent reviewer.",
+          "Verify changed hashes and normal release.",
+          "Repeat exact native flow and request owner feedback.",
+          "Record private consent and actual evidence."
+        ],
+        "positive_and_negative_controls": [
+          "Desired layout",
+          "Unchanged other controls",
+          "No simultaneous foreground input"
+        ],
+        "stage_routes": {
+          "coordination": "direct_dot",
+          "source_and_review": "source_review",
+          "native_acceptance": "native_execution",
+          "optional_fixture": "local_inference",
+          "optional_voice": "ordinary_voice"
+        },
+        "one_writer": true,
+        "uncertain_effect_replay": false
+      }
+    },
+    {
+      "id": "AU01",
+      "document": "AUTONOMOUS_APP_REFINEMENT.md",
+      "status": "proposed",
+      "routes": [
+        "direct_dot",
+        "source_review",
+        "native_execution",
+        "local_inference",
+        "ordinary_voice"
+      ],
+      "actual_duration_seconds": null,
+      "actual_cost": null,
+      "new_native_effect": false,
+      "new_voice_session": false,
+      "prior_observations": [
+        {
+          "reference": "AUTOMATION_BOT_CASE_STUDY.json",
+          "id": "AB08",
+          "passed": 8,
+          "total": 8,
+          "last_working_seconds_after_send": 7.513,
+          "first_finished_readback_seconds_after_send": 27.521,
+          "pure_inference_seconds": null,
+          "actual_cost": null,
+          "native_effect": false,
+          "same_input_comparison": false
+        },
+        {
+          "id": "BROWSER01",
+          "mode": "anonymous_browser_fixture",
+          "original_source_failed": 3,
+          "original_source_passed": 2,
+          "same_witness_passed": 5,
+          "fresh_controller_passed": 5,
+          "combined_source_passed": 305,
+          "gallery_controls_passed": 8,
+          "original_readiness_timeout_seconds": 41.232,
+          "separate_browser_fixture_seconds": 5.867,
+          "local_gallery_seconds": 3.491,
+          "local_gallery_links": 6,
+          "installed_product_acceptance": false,
+          "voice_session": false,
+          "controlled_speed_comparison": false,
+          "actual_cost": null,
+          "exact_model": null,
+          "observed_utc": null,
+          "reviewed_utc_date": "2027-01-01"
+        }
+      ],
+      "recipe": {
+        "title": "Autonomous App Refinement",
+        "user_prompt": "Improve the selected app using the original failing fixture, independent review and an unseen control.",
+        "owner_role": "Specify target, acceptance and budget; review evidence.",
+        "expected_result": "Same original failure corrected and unseen control passes with actual target acceptance separate.",
+        "execution_steps": [
+          "Run pinned baseline and independent oracle.",
+          "Preserve original failure and passing controls.",
+          "Correct smallest responsible component.",
+          "Review exact candidate and rollback independently.",
+          "Apply compatible reviewed change on authorized target.",
+          "Repeat original and separate unseen tests."
+        ],
+        "positive_and_negative_controls": [
+          "Original failure reproduced before patch",
+          "Fresh negative and positive controls",
+          "Actual target readback"
+        ],
+        "stage_routes": {
+          "coordination": "direct_dot",
+          "source_and_review": "source_review",
+          "native_acceptance": "native_execution",
+          "optional_fixture": "local_inference",
+          "optional_voice": "ordinary_voice"
+        },
+        "one_writer": true,
+        "uncertain_effect_replay": false
+      }
+    },
+    {
+      "id": "YT01",
+      "document": "YOUTUBE_ACCEPTANCE_BATTERY.md",
+      "status": "proposed",
+      "routes": [
+        "direct_dot",
+        "source_review",
+        "native_execution",
+        "local_inference",
+        "ordinary_voice"
+      ],
+      "tests": [
+        "YT01A",
+        "YT01B",
+        "YT01C",
+        "YT01D",
+        "YT01E",
+        "YT01F",
+        "YT01G"
+      ],
+      "actual_duration_seconds": null,
+      "actual_cost": null,
+      "new_native_effect": false,
+      "new_voice_session": false,
+      "recipe": {
+        "title": "Youtube Acceptance Battery",
+        "user_prompt": "Qualify player read, Play and Pause using a fictional fixture and approved target only.",
+        "owner_role": "Select harmless clip or fixture and authorize exact target and actions.",
+        "expected_result": "Verified state transitions, unchanged wrong targets and no uncertain replay.",
+        "execution_steps": [
+          "Read designated target and state.",
+          "Run deterministic read and play/pause fixture.",
+          "Verify seek only when scoped.",
+          "Run wrong target and blocked playback controls.",
+          "Reconcile uncertainty without replay.",
+          "Restore initial state when authorized."
+        ],
+        "positive_and_negative_controls": [
+          "State read only",
+          "One effect count",
+          "Wrong target and revoked access no effects"
+        ],
+        "stage_routes": {
+          "coordination": "direct_dot",
+          "source_and_review": "source_review",
+          "native_acceptance": "native_execution",
+          "optional_fixture": "local_inference",
+          "optional_voice": "ordinary_voice"
+        },
+        "one_writer": true,
+        "uncertain_effect_replay": false
+      }
+    },
+    {
+      "id": "EM01",
+      "document": "EMAIL_COMPOSITION_FIELD_REPAIR.md",
+      "status": "proposed",
+      "routes": [
+        "direct_dot",
+        "source_review",
+        "native_execution",
+        "local_inference",
+        "ordinary_voice"
+      ],
+      "tests": [
+        "EM01A",
+        "EM01B",
+        "EM01C",
+        "EM01D",
+        "EM01E",
+        "EM01F"
+      ],
+      "expected_fields": [
+        "sender_account",
+        "recipient",
+        "subject",
+        "body"
+      ],
+      "expected_fixture_sends": 0,
+      "actual_duration_seconds": null,
+      "actual_cost": null,
+      "new_native_effect": false,
+      "new_voice_session": false,
+      "recipe": {
+        "title": "Email Composition Field Repair",
+        "user_prompt": "Fix sender account and exact recipient, subject and body in a fictional draft; do not send.",
+        "owner_role": "Identify intended private account and approve exact draft scope and any later send separately.",
+        "expected_result": "All four draft fields exact; zero sends in fixture; unrelated drafts unchanged.",
+        "execution_steps": [
+          "Reproduce wrong sender or body in subject.",
+          "Verify selected account identity.",
+          "Set and read recipient, subject and body separately.",
+          "Compare complete draft against independent expected fields.",
+          "Review and verify smallest exact source correction.",
+          "Repeat original failure and positive controls in draft only; reconcile uncertainty."
+        ],
+        "positive_and_negative_controls": [
+          "Short subject differs from multiline body",
+          "Wrong account does not edit",
+          "Zero fixture sends",
+          "No duplicate effect"
+        ],
+        "stage_routes": {
+          "coordination": "direct_dot",
+          "source_and_review": "source_review",
+          "native_acceptance": "native_execution",
+          "optional_fixture": "local_inference",
+          "optional_voice": "ordinary_voice"
+        },
+        "one_writer": true,
+        "uncertain_effect_replay": false
+      }
+    }
+  ],
+  "feedback": {
+    "consent_required_for_private_feedback_record": true,
+    "publish_raw_audio": false,
+    "publish_private_prompts": false,
+    "publish_personal_records": false
+  },
+  "source_writer": "OpenAI assistant, exact served variant unavailable",
+  "source_scope": "Public documentation and already approved anonymous observations; no newly measured voice session, native operation or paid task."
+}

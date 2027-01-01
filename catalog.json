@@ -343,6 +343,86 @@
         "measurement"
       ],
       "document": "docs/AUTOMATION_BOT_CASE_STUDY.md"
+    },
+    {
+      "id": "GUIDE28",
+      "category": "Development",
+      "tags": [
+        "voice",
+        "live_feedback",
+        "recursive_harness_improvement",
+        "cost",
+        "acceptance"
+      ],
+      "document": "docs/VOICE_GUIDED_APP_REFINEMENT.md"
+    },
+    {
+      "id": "GUIDE29",
+      "category": "Development",
+      "tags": [
+        "autonomy",
+        "deterministic_oracle",
+        "qwen",
+        "recursive_harness_improvement",
+        "cost",
+        "acceptance"
+      ],
+      "document": "docs/AUTONOMOUS_APP_REFINEMENT.md"
+    },
+    {
+      "id": "GUIDE30",
+      "category": "Measurement",
+      "tags": [
+        "youtube",
+        "computer_use",
+        "fixture",
+        "native_acceptance",
+        "cost"
+      ],
+      "document": "docs/YOUTUBE_ACCEPTANCE_BATTERY.md"
+    },
+    {
+      "id": "GUIDE31",
+      "category": "Development",
+      "tags": [
+        "email",
+        "field_placement",
+        "draft_only",
+        "computer_use",
+        "recursive_harness_improvement",
+        "acceptance",
+        "cost"
+      ],
+      "document": "docs/EMAIL_COMPOSITION_FIELD_REPAIR.md"
+    },
+    {
+      "id": "GUIDE32",
+      "category": "Security",
+      "tags": [
+        "daybreak",
+        "cybersecurity",
+        "trusted_access",
+        "blue",
+        "red",
+        "defensive_review",
+        "security_keys",
+        "model_access",
+        "costs"
+      ],
+      "document": "docs/DAYBREAK_TRUSTED_ACCESS.md"
+    },
+    {
+      "id": "GUIDE35",
+      "category": "Writing and advocacy",
+      "tags": [
+        "ai_prose",
+        "user_advocacy",
+        "privacy",
+        "punctuation",
+        "cost",
+        "acceptance"
+      ],
+      "document": "docs/AI_PROSE_USER_ADVOCACY.md"
     }
   ],
   "scheduling_checked": "2026-12-31",

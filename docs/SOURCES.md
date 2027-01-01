@@ -14,6 +14,9 @@ Checked December 31, 2026. The guide is independent documentation. These officia
 | [Current ChatGPT desktop transition](https://help.openai.com/en/articles/20001276-moving-to-the-new-chatgpt-desktop-app) | Windows and macOS app selection, Classic transition and desktop versus remote task navigation; refreshed January 1, 2027 |
 | [macOS compatibility](https://help.openai.com/en/articles/9275200-downloading-the-chatgpt-macos-app) | macOS 14 minimum and scheduled Intel support end January 15, 2027; refreshed January 1, 2027 |
 | [Official desktop download](https://chatgpt.com/download/) | Current app acquisition, not a bundled installer |
+| [Daybreak requirements](https://help.openai.com/en/articles/20001734-openai-daybreak-trusted-access-requirements), [Trusted Access overview](https://help.openai.com/en/articles/20001258-openai-daybreak-trusted-access) | Individual and organization eligibility, security, tier matrix, and announced dates; checked January 1, 2027 UTC |
+| [Cyber safety guidance](https://learn.chatgpt.com/docs/cyber-safety), [usage policies](https://openai.com/policies/usage-policies/) | Authorized defensive work, security and access boundaries; checked January 1, 2027 UTC |
+| [Daybreak API guide](https://developers.openai.com/api/docs/guides/daybreak), [API pricing](https://developers.openai.com/api/docs/pricing) | Exact model and request setting distinctions, current separate billing; checked January 1, 2027 UTC |
 | [Dots overview](https://learn.chatgpt.com/docs/dots) | Persistent assistant, cloud computer and supported messaging |
 | [Connecting GitHub to ChatGPT](https://help.openai.com/en/articles/11145903-connecting-github-to-chatgpt) | Plugin installation, selected repositories, standard read scope, missing repository troubleshooting |
 | [Using Codex Cloud](https://help.openai.com/en/articles/20001545-using-codex-cloud) | Prepared environment, distinct task workspace and repository permissions |
@@ -30,6 +33,19 @@ Checked December 31, 2026. The guide is independent documentation. These officia
 | [Scheduled tasks](https://help.openai.com/en/articles/10291617-scheduled-tasks-in-chatgpt) | Active limits, cadence, eligible events, task copies and permissions |
 | [OpenAI status](https://status.openai.com/) | Service status reference, not an account diagnosis |
 
+## App refinement source check
+
+January 1, 2027, 05:41 UTC.
+
+| Official reference | Scope |
+| --- | --- |
+| [Dot calls](https://learn.chatgpt.com/docs/dots/channels) | Voice and chat together, eligible device surfaces, continued work |
+| [Computer Use](https://learn.chatgpt.com/docs/computer-use) | Windows foreground, macOS scope, native permission |
+| [ChatGPT Voice](https://help.openai.com/en/articles/20001274-chatgpt-voice) | Mobile screen sharing eligibility, ordinary Voice model and usage |
+| [Current pricing](https://chatgpt.com/pricing/) | Published US monthly plan cost, not a task measurement |
+| [YouTube IFrame Player API](https://developers.google.com/youtube/iframe_api_reference) | Supported embedded player state, play, pause, seek and autoplay control |
+| [YouTube player requirements](https://developers.google.com/youtube/terms/required-minimum-functionality) | Normal player controls and visibility |
+
 ## How to maintain this guide
 
 Check official sources before making a new claim about availability, usage or pricing. Date the fact and label time limited offers as such. Do not infer that a feature works on every device or account. Record actual source or runtime tests separately, and keep unknowns explicitly unknown.
@@ -43,3 +59,5 @@ Source author for the quality revision: Astra, exact served model revision unava
 [Official Dots setup entry](https://chatgpt.com/dots), [getting started walkthrough](https://learn.chatgpt.com/docs/dots/getting-started) and [tasks and memory](https://learn.chatgpt.com/docs/dots/tasks-and-memory) reviewed December 31, 2026. The setup companion guides these supported interfaces; it does not create an account or configure any permissions.
 
 Desktop setup clarification: Astra source author, exact served model unavailable. The cited official client and computer setup pages were checked January 1, 2027. No account setup or device connection was executed for this documentation change.
+
+[Public AI Prose standard](https://github.com/PurpleIndustriesAI/AI_Prose) and [client advocacy rule](https://github.com/PurpleIndustriesAI/AI_Prose/blob/main/docs/CLIENT_ADVOCACY.md), checked January 1, 2027 UTC.

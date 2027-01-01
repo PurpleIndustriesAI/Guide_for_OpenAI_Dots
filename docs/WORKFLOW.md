@@ -580,3 +580,9 @@ Read next: [developer playbook](DEVELOPER_PLAYBOOK.md), [copyable prompts](PROMP
 ### Detect scope drift in model prose
 
 Before accepting a plan, inspect phrases such as keep separate, distinguish, only, rather than and requires approval. These may reveal a model introduced behavior that was not requested. Compare each proposed behavior against the agreed scope and actual implementation. For confirmed material additions or constraints, use the prominent label, exact source locator, owner approval state and acceptance test described in [Prose cues for scope drift](LIMITATIONS.md#prose-cues-for-scope-drift). Do not treat ordinary evidence distinctions as code changes or remove mandatory protections based on wording alone.
+
+## App refinement paths
+
+See the [voice guided live feedback workflow](VOICE_GUIDED_APP_REFINEMENT.md), [autonomous app refinement](AUTONOMOUS_APP_REFINEMENT.md) and [proposed YouTube acceptance battery](YOUTUBE_ACCEPTANCE_BATTERY.md). Each retains one author, a separate reviewer, an authorized native actor, exact before and after evidence and current cost boundaries.
+
+See [email composition field placement repair](EMAIL_COMPOSITION_FIELD_REPAIR.md) for the exact draft workflow and field acceptance.

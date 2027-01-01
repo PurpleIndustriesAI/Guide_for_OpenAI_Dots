@@ -43,3 +43,9 @@ Check the date, eligibility and complete pricing. For a booking or purchase, sho
 Ask for updates when something changes: a reply arrived, a deadline is at risk, a document is ready or an approval is needed. Avoid frequent identical reports. For multi step work, ask the Dot to keep a simple list of open tasks and report the highest priority next decision.
 
 If a result is missing, check the original task. Do not start the same side effect again until its outcome is established. Use [reliability](RELIABILITY.md) and [troubleshooting](TROUBLESHOOTING.md).
+
+## Live development feedback
+
+Use [Voice guided app refinement](VOICE_GUIDED_APP_REFINEMENT.md) for a running app, [autonomous refinement](AUTONOMOUS_APP_REFINEMENT.md) for a bounded independent fixture and [YouTube acceptance](YOUTUBE_ACCEPTANCE_BATTERY.md) for a proposed media control exercise.
+
+See [email composition field placement repair](EMAIL_COMPOSITION_FIELD_REPAIR.md) for a dedicated verified draft recipe.
