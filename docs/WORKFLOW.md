@@ -8,6 +8,12 @@ status: documentation
 
 This is a complete setup and delivery playbook for a new account. The goal is to use the Dot as the coordinator and acceptance tester, request specialist source work only where useful, and reserve native deployment for a worker that can actually perform it. GitHub provides one durable source of truth. The loop is driven by observed results rather than instructions that a model may forget.
 
+## The improvement loop in plain language
+
+You describe the goal and the Dot opens the running app with Computer Use. The Dot runs a test battery and records exactly what failed. Codex examines the relevant local code and returns source findings to the Dot. The Dot sends the problem and evidence to the Astra swarm, which researches, writes and independently reviews a GitHub patch. The Dot checks the returned revision and hands the reviewed installation to Codex. After Codex installs it and returns an actual receipt, the Dot opens the app again and runs the same battery. If the failure persists or a new regression appears, the Dot repeats the loop using the new evidence. You can give feedback or stop the process at any stage.
+
+[See the illustrated sequence](Orchestration.svg). Use a qualified local worker in place of Codex only when its actual capability is established. Save each verified stage in the job record; resume from the last known state after a reminder, not from the beginning.
+
 This is an independent operating method using supported product capabilities. It is not an OpenAI product, a special billing arrangement or a way to bypass access checks.
 
 ## Recursive Harness Improvement in practice
