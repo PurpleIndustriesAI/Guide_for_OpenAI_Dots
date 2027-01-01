@@ -22,6 +22,12 @@ Build a fictional local player fixture with a state oracle and no external media
 
 For a player you own, the public [YouTube IFrame Player API](https://developers.google.com/youtube/iframe_api_reference) documents playback methods and state events. Respect [player requirements](https://developers.google.com/youtube/terms/required-minimum-functionality), ordinary controls, autoplay restrictions and player visibility. The API for an embedded player is not a generic remote control for unrelated website tabs. For a designated interactive YouTube page, use only the supported browser or Computer Use route and existing authorized session if required. Prefer a direct documented API if the application owns the player; do not improvise hidden or private endpoints.
 
+## Artist video identity and human validation
+
+Choose an artist familiar to the user and a small ordered list of official music video page titles. Use fictional identifiers Artist A and Video A1 through A3 in public records. The owner supplies the actual links privately, checks the expected titles and channels, and chooses the authorized test content. For public music video pages use visible metadata to validate selection, ordering and identity without fetching protected music. Perform playback state tests with owner supplied media or an appropriately licensed fixture. The user can independently verify their own playback. Do not capture, reproduce or embed copyrighted audio.
+
+For each selected page, record the expected artist, exact title, channel, visible player identity, order, and the actual observed metadata. Confirm the intended player before every action. For an authorized fixture, record initial and final play or pause state and position, then compare against the independent oracle. Test the same ordered set before and after a correction. This makes incorrect selection, skipped items and wrong player effects visible to the human tester.
+
 ## Exact test sequence
 
 | ID | Action and independent acceptance |

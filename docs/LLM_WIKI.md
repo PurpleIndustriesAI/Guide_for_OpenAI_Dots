@@ -58,3 +58,7 @@ See [candid product evaluation](Product_Evaluation.md) for the owner reported ex
 * [Email composition field placement repair](EMAIL_COMPOSITION_FIELD_REPAIR.md): scoped account and exact draft fields; no send in the fixture.
 
 * [AI prose and user advocacy](AI_PROSE_USER_ADVOCACY.md): positive supported facts, no private editorial notes, rendered typography review.
+* [Git management and knowledge store](GIT_KNOWLEDGE_STORE.md): exact source custody, privacy, remote hosting and indexed knowledge.
+* [Cloud browser and local desktop automation](CLOUD_BROWSER_LOCAL_AUTOMATION.md): route choice, scoped authentication and actual acceptance.
+
+* [Project instruction packs](PROJECT_INSTRUCTION_PACKS.md): select → inspect conflicts → activate → test → record → retire or restore.

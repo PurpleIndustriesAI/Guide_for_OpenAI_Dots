@@ -173,3 +173,9 @@ The same loop supports [email field placement repair](EMAIL_COMPOSITION_FIELD_RE
 ## User advocacy and writing
 
 Owner evidence → draft → private review → exact rendered output → verified delivery. See [AI prose and user advocacy](AI_PROSE_USER_ADVOCACY.md).
+## Git and browser routes
+
+* [Git management](GIT_KNOWLEDGE_STORE.md): exact base → reviewed source → remote readback → indexed knowledge.
+* [Cloud and local browser routes](CLOUD_BROWSER_LOCAL_AUTOMATION.md): scoped access → protected sign in → exact readback → receipt.
+
+* [Project instruction packs](PROJECT_INSTRUCTION_PACKS.md): versioned context, scoped activation and retirement.

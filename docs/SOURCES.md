@@ -61,3 +61,10 @@ Source author for the quality revision: Astra, exact served model revision unava
 Desktop setup clarification: Astra source author, exact served model unavailable. The cited official client and computer setup pages were checked January 1, 2027. No account setup or device connection was executed for this documentation change.
 
 [Public AI Prose standard](https://github.com/PurpleIndustriesAI/AI_Prose) and [client advocacy rule](https://github.com/PurpleIndustriesAI/AI_Prose/blob/main/docs/CLIENT_ADVOCACY.md), checked January 1, 2027 UTC.
+## Git and browser route references
+
+January 1, 2027 UTC: source references, model attribution and scope are listed in [Git management](GIT_KNOWLEDGE_STORE.md) and [cloud browser automation](CLOUD_BROWSER_LOCAL_AUTOMATION.md). No live setting changes or sign in.
+
+## Instruction scaffolding
+
+The [project instruction pack guide](PROJECT_INSTRUCTION_PACKS.md) links the published pstack material and indexed public talks checked January 1, 2027 at 05:59 UTC. Talk playback was not inspected.

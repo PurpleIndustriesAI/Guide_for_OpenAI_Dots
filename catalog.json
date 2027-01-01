@@ -412,6 +412,35 @@
       "document": "docs/DAYBREAK_TRUSTED_ACCESS.md"
     },
     {
+      "id": "GUIDE33",
+      "category": "Development",
+      "tags": [
+        "git",
+        "github",
+        "origin",
+        "privacy",
+        "knowledge_store",
+        "wiki",
+        "pstack",
+        "verification"
+      ],
+      "document": "docs/GIT_KNOWLEDGE_STORE.md"
+    },
+    {
+      "id": "GUIDE34",
+      "category": "Automation",
+      "tags": [
+        "cloud_browser",
+        "local_desktop",
+        "passwords",
+        "authentication",
+        "permissions",
+        "route",
+        "verification"
+      ],
+      "document": "docs/CLOUD_BROWSER_LOCAL_AUTOMATION.md"
+    },
+    {
       "id": "GUIDE35",
       "category": "Writing and advocacy",
       "tags": [
@@ -423,6 +452,20 @@
         "acceptance"
       ],
       "document": "docs/AI_PROSE_USER_ADVOCACY.md"
+    },
+    {
+      "id": "GUIDE36",
+      "category": "Development",
+      "tags": [
+        "instructions",
+        "agent_scaffolding",
+        "pstack",
+        "git",
+        "qwen",
+        "context",
+        "maintenance"
+      ],
+      "document": "docs/PROJECT_INSTRUCTION_PACKS.md"
     }
   ],
   "scheduling_checked": "2026-12-31",

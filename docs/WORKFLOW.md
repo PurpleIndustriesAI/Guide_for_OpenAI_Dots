@@ -586,3 +586,5 @@ Before accepting a plan, inspect phrases such as keep separate, distinguish, onl
 See the [voice guided live feedback workflow](VOICE_GUIDED_APP_REFINEMENT.md), [autonomous app refinement](AUTONOMOUS_APP_REFINEMENT.md) and [proposed YouTube acceptance battery](YOUTUBE_ACCEPTANCE_BATTERY.md). Each retains one author, a separate reviewer, an authorized native actor, exact before and after evidence and current cost boundaries.
 
 See [email composition field placement repair](EMAIL_COMPOSITION_FIELD_REPAIR.md) for the exact draft workflow and field acceptance.
+
+For project specific agent behavior, use [Swap Project Instructions](PROJECT_INSTRUCTION_PACKS.md). Load the reviewed scope, test it and record the active revision. Keep real technical invariants in code and tests, and retire temporary operating context when its purpose ends.

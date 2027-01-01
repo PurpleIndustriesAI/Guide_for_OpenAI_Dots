@@ -109,3 +109,7 @@ Under the current published terms, work carried out by a Dot itself does not con
 The [local schedule manager](apps/local_schedule_manager/README.md) is a separate community example for local schedule records and draft handoffs. It does not establish a hosted Dot integration. Read the [Windows fixture acceptance](apps/local_schedule_manager/WINDOWS_ACCEPTANCE.md) before relying on it.
 
 Last reference check: December 31, 2026. Product availability changes by plan, region, workspace and rollout. This handbook contains fictional examples and no account data. It is not an official OpenAI product or an installer. [MIT license](LICENSE).
+
+* [Git management and knowledge store](docs/GIT_KNOWLEDGE_STORE.md), [cloud browser and local desktop automation](docs/CLOUD_BROWSER_LOCAL_AUTOMATION.md)
+
+**[Project instruction packs and agent scaffolding](docs/PROJECT_INSTRUCTION_PACKS.md):** version, scope and retire reusable instructions without accumulating stale operating notes in application code.
