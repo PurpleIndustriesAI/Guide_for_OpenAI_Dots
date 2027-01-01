@@ -70,3 +70,7 @@ January 1, 2027 UTC: source references, model attribution and scope are listed i
 ## Instruction scaffolding
 
 The [project instruction pack guide](PROJECT_INSTRUCTION_PACKS.md) links the published pstack material and indexed public talks checked January 1, 2027 at 05:59 UTC. Talk playback was not inspected.
+
+## External reminders
+
+January 1, 2027 UTC: [tasks and memory](https://learn.chatgpt.com/docs/dots/tasks-and-memory), [Dot channels](https://learn.chatgpt.com/docs/dots/channels), [Dot email](https://help.openai.com/en/articles/20001732-set-up-and-use-your-dots-email), [Plugin Creator](https://learn.chatgpt.com/docs/build-plugins), [plugins](https://learn.chatgpt.com/docs/plugins), [computers and apps](https://learn.chatgpt.com/docs/dots/computers-and-apps), [Scheduled tasks](https://help.openai.com/en/articles/10291617-scheduled-tasks-in-chatgpt), [shared usage](https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-shared-usage-limits). These establish supported surfaces and account conditions, not automatic arbitrary inbound Dot messaging. The local simulator is independent source; no external delivery or measured cost.

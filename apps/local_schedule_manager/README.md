@@ -1,6 +1,8 @@
 # Local scheduled task manager
 
-Version A2 source prototype. Category: scheduling, local task custody, portability, privacy. Source author: Astra, OpenAI assistant; exact served model identifier unavailable. The Python implementation runs locally, with an optional Tk desktop window and a standard library command line. This is a standalone local application, not an OpenAI product or a connected schedule service.
+A simple local reminder helps you return to a project without asking a model to repeat the same instruction. Each hour, for example, create a local card to review the example project. Inspect the cards, simulate local delivery, and pause or cancel the task. See the [human walkthrough](../../docs/EXTERNAL_REMINDERS.md).
+
+Version A3 source prototype. Category: scheduling, local task custody, portability, privacy. Source author: Astra, OpenAI assistant; exact served model identifier unavailable. The Python implementation runs locally, with an optional Tk desktop window and a standard library command line. This is a standalone local application, not an OpenAI product or a connected schedule service.
 
 ## What this app does
 
@@ -49,6 +51,18 @@ See [Scheduled tasks in ChatGPT](https://help.openai.com/en/articles/10291617-sc
 python -B -m unittest discover -s tests -v
 ```
 
-Cloud proof: 17/17 deterministic synthetic unit tests and eight actual CLI subprocess checks; Python source syntax checked. The test cases cover UTC and DST, concurrent reservation, crash uncertainty, rollback on failed event insert, exact identity, pause/cancel, local private metadata boundary, unrelated database preservation and unavailable provider. The Tk window requires native rendering/visual acceptance; no such acceptance, hosted schedule delivery or third party account access is claimed by this source review. No release or installation.
+Cloud proof for this revision: 26/26 fictional unit tests, including the 17 retained tests, and nine actual local CLI subprocess checks. No network or external delivery. The prior revision recorded eight CLI checks. The test cases cover UTC and DST, concurrent reservation, crash uncertainty, rollback on failed event insert, exact identity, pause/cancel, local private metadata boundary, unrelated database preservation and unavailable provider. The Tk window requires native rendering/visual acceptance; no such acceptance, hosted schedule delivery or third party account access is claimed by this source review. No release or installation.
 
 [Source index](docs/INDEX.md) | [Provider adapter](docs/Provider_Adapter.md) | [Qwen guide](docs/QWEN.md) | [Wiki](docs/WIKI.md) | [Mind map](docs/MIND_MAP.md)
+
+## Simulate a reminder locally
+
+Use actual IDs from create and poll. These commands consume only pending local cards for the chosen task or occurrence. Repeating that event command returns its original simulated receipt. Pause or cancel withdraws pending cards.
+
+```text
+python -B -m dots_schedule --db schedule.sqlite poll
+python -B -m dots_schedule --db schedule.sqlite simulate-task TASK_ID
+python -B -m dots_schedule --db schedule.sqlite simulate-reminder EVENT_ID
+```
+
+**Material limitation REMINDER01:** No external messages are sent. The local receipt records simulation only. The reviewed_local state is shared by ordinary review and simulation; the distinct digest identifies simulation and the explicit command verifies it. No schema migration is required. Use the CLI because the optional desktop GUI does not expose these new commands. See the [adapter contract](docs/Provider_Adapter.md).

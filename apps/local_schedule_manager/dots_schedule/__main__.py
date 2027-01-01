@@ -4,6 +4,7 @@ from pathlib import Path
 import json
 import time
 from .store import LocalSchedule, provider_status, instant
+from .reminder import simulate_reminder, simulate_task
 
 def main():
     p=argparse.ArgumentParser(description="Local schedule manager. No external execution.")
@@ -16,6 +17,8 @@ def main():
     for name in ("review","recover"):
         q=sub.add_parser(name);q.add_argument("event")
         if name=="recover":q.add_argument("attempt",type=int)
+    q=sub.add_parser("simulate-reminder");q.add_argument("event")
+    q=sub.add_parser("simulate-task");q.add_argument("task")
     a=p.parse_args()
     if a.op=="provider":
         print(json.dumps(provider_status(),indent=2));return
@@ -44,6 +47,8 @@ def main():
         elif a.op=="review":
             attempt=s.begin_local_review(a.event,now)
             result={"local_review_receipt":s.finish_local_review(a.event,attempt,now) if attempt else None,"external_delivery":False}
+        elif a.op=="simulate-reminder":result=simulate_reminder(s,a.event,now)
+        elif a.op=="simulate-task":result=simulate_task(s,a.task,now)
         else:result={"held_uncertain":s.recover_uncertain(a.event,a.attempt),"external_delivery":False}
         print(json.dumps(result,indent=2,ensure_ascii=False))
     finally:s.close()

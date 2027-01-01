@@ -18,6 +18,8 @@ mindmap
       Manual draft
       Official supported auth
       No implicit delivery
+      Local simulation receipt
+      Real connector separate
     Acceptance
       Synthetic source tests
       Native GUI and hosted verification pending

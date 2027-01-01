@@ -181,3 +181,11 @@ Owner evidence → draft → private review → exact rendered output → verifi
 * [Cloud and local browser routes](CLOUD_BROWSER_LOCAL_AUTOMATION.md): scoped access → protected sign in → exact readback → receipt.
 
 * [Project instruction packs](PROJECT_INSTRUCTION_PACKS.md): versioned context, scoped activation and retirement.
+
+## Reminder routes
+
+Native Dot schedule → actual saved task readback.  
+Another assistant → authorized reminder channel or manual handoff.  
+Local scheduler → selected due card → simulated receipt → optional future supported provider review.
+
+See [external reminder walkthrough](EXTERNAL_REMINDERS.md).

@@ -98,7 +98,7 @@ Read the [Daybreak Trusted Access guide](docs/DAYBREAK_TRUSTED_ACCESS.md) for in
 
 * [Copyable prompts](docs/PROMPTS.md), [request continuity](docs/REQUEST_CONTINUITY.md), [context continuity](docs/CONTEXT_CONTINUITY.md) and [verified private profile](docs/VERIFIED_PROFILE.md)
 * [Delivery workflow](docs/WORKFLOW.md), [job board](docs/JOB_BOARD.md), [reliability](docs/RELIABILITY.md) and [measurement](docs/MEASUREMENT.md)
-* [Scheduling](docs/SCHEDULING.md) and [project calendar](docs/PROJECT_CALENDAR.md)
+* [Scheduling](docs/SCHEDULING.md), [external reminder walkthrough and plugin skeleton](docs/EXTERNAL_REMINDERS.md) and [project calendar](docs/PROJECT_CALENDAR.md)
 * [Security policy](SECURITY.md) and [source register](docs/SOURCES.md)
 * [Knowledge wiki](docs/LLM_WIKI.md), [mind map](docs/MIND_MAP.md), [topic catalog](catalog.json)
 

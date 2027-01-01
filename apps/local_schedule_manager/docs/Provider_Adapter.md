@@ -16,3 +16,17 @@ Possible adapter interface (proposed, not implemented):
 - `read_runs(provider_task_id)`: supported run receipts, scoped summary only.
 
 No automatic registration, remote delivery, reconciliation authority or native integration is shipped. A separate independent review and intended-device validation are required for a configured adapter.
+
+## Proposed reminder plugin command template
+
+These proposed developer operation names are not service endpoints. No registered plugin is shipped.
+
+```json
+{"schema":1,"operation":"simulate_reminder","task_id":"TASK_ID","event_id":"EVENT_ID","mode":"local_simulation_only"}
+```
+
+Replace placeholders with actual local IDs in operation. The supported local commands are `simulate-reminder EVENT_ID` and `simulate-task TASK_ID`. The canonical receipt contains task, occurrence, UTC due seconds, attempt, simulation time, message digest and explicit external delivery false. Its hash is SHA256 of sorted compact ASCII JSON excluding the hash field. The existing transaction consumes the pending occurrence at most once; reopen and verify the original hash.
+
+A future external connector needs three distinct proposed operations: inspect scope, deliver a single authorized durable intent, and read its original destination receipt. Bind the actual documented provider, authenticated sender, exact recipient, text digest, permitted cadence, expiry and revocation. Do not accept caller supplied arbitrary endpoints or credentials. Unknown result remains held. Local simulation cannot satisfy destination proof. The provider methods remain unresolved until verified; do not invent them from this template.
+
+**Material limitation REMINDER01:** No external connector is supplied. The owner can inspect [Plugin Creator](https://learn.chatgpt.com/docs/build-plugins) and [Dot connections](https://learn.chatgpt.com/docs/dots/computers-and-apps) for supported options. No arbitrary programmatic inbound Dot wake endpoint is established.

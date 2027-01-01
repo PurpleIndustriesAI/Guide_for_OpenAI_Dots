@@ -66,3 +66,4 @@ See [candid product evaluation](Product_Evaluation.md) for the owner reported ex
 * [Project instruction packs](PROJECT_INSTRUCTION_PACKS.md): select → inspect conflicts → activate → test → record → retire or restore.
 
 [Human reading order audit](HUMAN_FIRST_AUDIT.json) records the reviewed pages and which explanations were updated. Use plain language to introduce a problem, show a concrete example and explain practical value before detailed agent commands. Specialist code and reference pages can retain their explicit technical purpose.
+* [External reminders](EXTERNAL_REMINDERS.md): GUIDE37, human routes, deterministic simulation, provider authority and separate destination receipt.

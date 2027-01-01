@@ -1,40 +1,154 @@
 {
   "author": "Astra / OpenAI assistant; exact served model unavailable",
-  "files": {
+  "external_reminder_A1_delta": {
     "README.md": {
-      "bytes": 6400,
-      "git_blob": "dd94e1c823868c274ebefbcfd1c28d95971c0403",
-      "sha256": "8e65c9bb94d339d5eb01a886cfd571222af6a4edd95720c753e8ea2a93d1a441"
+      "current": {
+        "bytes": 7717,
+        "git_blob": "22631c8f7ec2c09936dd1809376b5c604df28a2f",
+        "sha256": "07fadd52f3951e5fbf5a51e129da8d96197d382ec6daa29a2b6c8a16c3eb9f7d"
+      },
+      "prior": {
+        "bytes": 6400,
+        "git_blob": "dd94e1c823868c274ebefbcfd1c28d95971c0403",
+        "sha256": "8e65c9bb94d339d5eb01a886cfd571222af6a4edd95720c753e8ea2a93d1a441"
+      }
     },
     "TEST_RECEIPT.json": {
-      "bytes": 1136,
-      "git_blob": "0461e58cee367abcba0955275bc50d6bb0515ed4",
-      "sha256": "77eb5e8e75d8662c072ea4f025748bb4af04818cfb024e406ac1ce10d9634406"
+      "current": {
+        "bytes": 3124,
+        "git_blob": "9b8856f19695045f8486dbedc64b4bdf0caf6e49",
+        "sha256": "b9a15130708a93a914e463f72b67d277bc4cab7d21b67e168ca3820f329cc17c"
+      },
+      "prior": {
+        "bytes": 1136,
+        "git_blob": "0461e58cee367abcba0955275bc50d6bb0515ed4",
+        "sha256": "77eb5e8e75d8662c072ea4f025748bb4af04818cfb024e406ac1ce10d9634406"
+      }
     },
     "docs/INDEX.md": {
-      "bytes": 653,
-      "git_blob": "593dce2fc0afee5c2ab0397ccea9618a26245b5e",
-      "sha256": "196eac759be92203729fc2d391b8f0cb85edc3c1ebc21872140a927639be0555"
+      "current": {
+        "bytes": 829,
+        "git_blob": "89bd4af14387829fe14d7a22da6595075d0a117c",
+        "sha256": "e497d34ce01d5ddb79173377670f90770b6a7357cc67931294cd51527839bcd3"
+      },
+      "prior": {
+        "bytes": 653,
+        "git_blob": "593dce2fc0afee5c2ab0397ccea9618a26245b5e",
+        "sha256": "196eac759be92203729fc2d391b8f0cb85edc3c1ebc21872140a927639be0555"
+      }
     },
     "docs/MIND_MAP.md": {
-      "bytes": 486,
-      "git_blob": "dbf4a7f4a93cafb1de7bbe82d509fe93819458d0",
-      "sha256": "05ec586a20f3427d4f7f0f58c29310ec174377144bcee04a347720180abdd5fe"
+      "current": {
+        "bytes": 547,
+        "git_blob": "7a897109e2accd0d8a0053be718026a17b52278d",
+        "sha256": "5d642abbb696cf3078ee4ea32748b10c54c73068dc6cb7f4d5b41847dfc3e5ce"
+      },
+      "prior": {
+        "bytes": 486,
+        "git_blob": "dbf4a7f4a93cafb1de7bbe82d509fe93819458d0",
+        "sha256": "05ec586a20f3427d4f7f0f58c29310ec174377144bcee04a347720180abdd5fe"
+      }
     },
     "docs/Provider_Adapter.md": {
-      "bytes": 2920,
-      "git_blob": "912b6a2d20fd76a0fb0658e495b684ef6fddfcb2",
-      "sha256": "2bee5209b93813f7cf73c10ba293a600fb80d016a91af859d8227b4fae3a488f"
+      "current": {
+        "bytes": 4545,
+        "git_blob": "45767149fe1bff5ed3f6000a68dc8591d7a57236",
+        "sha256": "8d31159a6c595baaea4adf2a39768b9a7c05c8958dc633efba966a51862e930a"
+      },
+      "prior": {
+        "bytes": 2920,
+        "git_blob": "912b6a2d20fd76a0fb0658e495b684ef6fddfcb2",
+        "sha256": "2bee5209b93813f7cf73c10ba293a600fb80d016a91af859d8227b4fae3a488f"
+      }
     },
     "docs/QWEN.md": {
-      "bytes": 885,
-      "git_blob": "6dd74ecebe339bcc17ce24ac732506497d860950",
-      "sha256": "aa933011eb0d5776f8539229d0052a2340fa892c0fd6a21f83d376f7b236f06e"
+      "current": {
+        "bytes": 1352,
+        "git_blob": "8377ab752e7f0bd776782e4cded94f0c5b6fbc72",
+        "sha256": "0e1eae8ac39674a8e7829a6095cea85cf1d0bdb5480b4a08f59d8aeea7aa881d"
+      },
+      "prior": {
+        "bytes": 885,
+        "git_blob": "6dd74ecebe339bcc17ce24ac732506497d860950",
+        "sha256": "aa933011eb0d5776f8539229d0052a2340fa892c0fd6a21f83d376f7b236f06e"
+      }
     },
     "docs/WIKI.md": {
-      "bytes": 777,
-      "git_blob": "30bee4ae8498689601ec6bce31c12ab9e41e783f",
-      "sha256": "ac272f475ef4be9cf797ac26c227206cb0bba474fc07d4f75b31fd05fb1b6f11"
+      "current": {
+        "bytes": 1085,
+        "git_blob": "d5036ca549aefaeaeba687b33574ec220878ba52",
+        "sha256": "5fc6477e1a3da0623daa9bc1ac2a1b1d6c4f5d204aa2055cba5c8229c04f5402"
+      },
+      "prior": {
+        "bytes": 777,
+        "git_blob": "30bee4ae8498689601ec6bce31c12ab9e41e783f",
+        "sha256": "ac272f475ef4be9cf797ac26c227206cb0bba474fc07d4f75b31fd05fb1b6f11"
+      }
+    },
+    "dots_schedule/__main__.py": {
+      "current": {
+        "bytes": 3134,
+        "git_blob": "0769def593fe235fd9d8fcab3dc17464769365e3",
+        "sha256": "8e8fb90515f9a979d1394ad78407ba32217890556c0d31c04e052f589764978f"
+      },
+      "prior": {
+        "bytes": 2803,
+        "git_blob": "a1b9572279f39c4f975609d75fbf0ece0feb6b9e",
+        "sha256": "070abbdbef873abb64c387ad2bd66bd4b80dcd977c7c6d528432a76d8302b595"
+      }
+    },
+    "dots_schedule/reminder.py": {
+      "current": {
+        "bytes": 4006,
+        "git_blob": "d62b9693bb4a402e2281e05f882f407bb70479de",
+        "sha256": "f54c476b3472f50c680a780560bcfdf794b419024833a30f4e3f5e40d3f2312f"
+      },
+      "prior": null
+    },
+    "tests/test_reminder.py": {
+      "current": {
+        "bytes": 4924,
+        "git_blob": "d86e25f80585ffc15c2f3f4280aee79ff4ae61d1",
+        "sha256": "fa69c784cfb03ba4a5a0e422f3a3825651a07c316e0b5db6bb6b996153ec5f58"
+      },
+      "prior": null
+    }
+  },
+  "files": {
+    "README.md": {
+      "bytes": 7717,
+      "git_blob": "22631c8f7ec2c09936dd1809376b5c604df28a2f",
+      "sha256": "07fadd52f3951e5fbf5a51e129da8d96197d382ec6daa29a2b6c8a16c3eb9f7d"
+    },
+    "TEST_RECEIPT.json": {
+      "bytes": 3124,
+      "git_blob": "9b8856f19695045f8486dbedc64b4bdf0caf6e49",
+      "sha256": "b9a15130708a93a914e463f72b67d277bc4cab7d21b67e168ca3820f329cc17c"
+    },
+    "docs/INDEX.md": {
+      "bytes": 829,
+      "git_blob": "89bd4af14387829fe14d7a22da6595075d0a117c",
+      "sha256": "e497d34ce01d5ddb79173377670f90770b6a7357cc67931294cd51527839bcd3"
+    },
+    "docs/MIND_MAP.md": {
+      "bytes": 547,
+      "git_blob": "7a897109e2accd0d8a0053be718026a17b52278d",
+      "sha256": "5d642abbb696cf3078ee4ea32748b10c54c73068dc6cb7f4d5b41847dfc3e5ce"
+    },
+    "docs/Provider_Adapter.md": {
+      "bytes": 4545,
+      "git_blob": "45767149fe1bff5ed3f6000a68dc8591d7a57236",
+      "sha256": "8d31159a6c595baaea4adf2a39768b9a7c05c8958dc633efba966a51862e930a"
+    },
+    "docs/QWEN.md": {
+      "bytes": 1352,
+      "git_blob": "8377ab752e7f0bd776782e4cded94f0c5b6fbc72",
+      "sha256": "0e1eae8ac39674a8e7829a6095cea85cf1d0bdb5480b4a08f59d8aeea7aa881d"
+    },
+    "docs/WIKI.md": {
+      "bytes": 1085,
+      "git_blob": "d5036ca549aefaeaeba687b33574ec220878ba52",
+      "sha256": "5fc6477e1a3da0623daa9bc1ac2a1b1d6c4f5d204aa2055cba5c8229c04f5402"
     },
     "dots_schedule/__init__.py": {
       "bytes": 96,
@@ -42,9 +156,14 @@
       "sha256": "8b9eac5ec3f665460a31ce93ea37491b2146b588ff601c02b612f25d24051cdc"
     },
     "dots_schedule/__main__.py": {
-      "bytes": 2803,
-      "git_blob": "a1b9572279f39c4f975609d75fbf0ece0feb6b9e",
-      "sha256": "070abbdbef873abb64c387ad2bd66bd4b80dcd977c7c6d528432a76d8302b595"
+      "bytes": 3134,
+      "git_blob": "0769def593fe235fd9d8fcab3dc17464769365e3",
+      "sha256": "8e8fb90515f9a979d1394ad78407ba32217890556c0d31c04e052f589764978f"
+    },
+    "dots_schedule/reminder.py": {
+      "bytes": 4006,
+      "git_blob": "d62b9693bb4a402e2281e05f882f407bb70479de",
+      "sha256": "f54c476b3472f50c680a780560bcfdf794b419024833a30f4e3f5e40d3f2312f"
     },
     "dots_schedule/store.py": {
       "bytes": 12785,
@@ -55,6 +174,11 @@
       "bytes": 5664,
       "git_blob": "76921b66cdb924f73bdb2a02cc8561de4a30f46a",
       "sha256": "a41295c0212681dc4f5e9e0afa9fcf5f493b1bdb961158d8b3ba76851ed2b1e8"
+    },
+    "tests/test_reminder.py": {
+      "bytes": 4924,
+      "git_blob": "d86e25f80585ffc15c2f3f4280aee79ff4ae61d1",
+      "sha256": "fa69c784cfb03ba4a5a0e422f3a3825651a07c316e0b5db6bb6b996153ec5f58"
     },
     "tests/test_schedule.py": {
       "bytes": 7883,
@@ -124,12 +248,12 @@
       }
     }
   },
-  "job": "DOTS-SCHEDULE-MANAGER-A2",
+  "job": "GUIDE-EXTERNAL-REMINDER-SKELETON-A1",
   "native": false,
   "prior_a1_zip_sha256": "75a23d3f2d026ce8ab2796e40ec706d4f3bdb18b27e9b9fdbc0307643bc76727",
-  "provider": "unavailable_in_local_app",
+  "provider": "external_delivery_unavailable_local_simulation_only",
   "publication": false,
-  "source_scope": "original standalone local Python source, no existing repository modification",
+  "source_scope": "existing local schedule manager, additive local simulation CLI",
   "status": "public_sanitized_source_review_candidate",
   "test_receipt": "TEST_RECEIPT.json"
 }

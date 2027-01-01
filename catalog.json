@@ -466,10 +466,24 @@
         "maintenance"
       ],
       "document": "docs/PROJECT_INSTRUCTION_PACKS.md"
+    },
+    {
+      "id": "GUIDE37",
+      "category": "Operations",
+      "tags": [
+        "reminders",
+        "scheduling",
+        "plugin",
+        "local_simulation",
+        "receipts",
+        "Qwen4"
+      ],
+      "document": "docs/EXTERNAL_REMINDERS.md"
     }
   ],
   "scheduling_checked": "2026-12-31",
   "project_calendar_checked": "2026-12-31",
   "request_continuity_checked": "2026-12-31",
-  "setup_companion_version": "1.0.0"
+  "setup_companion_version": "1.0.0",
+  "external_reminders_checked": "2027-01-01"
 }

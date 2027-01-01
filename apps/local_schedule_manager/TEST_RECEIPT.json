@@ -1,13 +1,13 @@
 {
-  "job": "DOTS-SCHEDULE-MANAGER-A2",
+  "job": "GUIDE-EXTERNAL-REMINDER-SKELETON-A1",
   "author": "Astra / OpenAI assistant; exact served model unavailable",
   "scope": "fictional local fixture only",
   "unit_tests": {
-    "passed": 17,
+    "passed": 26,
     "failed": 0
   },
   "cli_subprocesses": {
-    "passed": 8,
+    "passed": 9,
     "failed": 0
   },
   "python_syntax": "all source parsed",
@@ -34,7 +34,65 @@
     "transaction rollback",
     "unrelated DB preserved",
     "hardlink rejection",
-    "extreme timezone conversion typed error; valid UTC boundaries and unavailable timezone source"
+    "extreme timezone conversion typed error; valid UTC boundaries and unavailable timezone source",
+    "exact canonical simulation receipt and restart",
+    "pause resume cancel and selected task",
+    "ordinary and uncertain review held",
+    "unknown and future held",
+    "failed update rollback",
+    "two connections single receipt",
+    "message digest drift held",
+    "invalid identities and bounds",
+    "pause after recorded simulation is readback"
   ],
-  "prior_A1_exact_red_replay": "2 OverflowError reproduced on exact A1"
+  "prior_A1_exact_red_replay": "2 OverflowError reproduced on exact A1",
+  "prior_A2_receipt": {
+    "job": "DOTS-SCHEDULE-MANAGER-A2",
+    "author": "Astra / OpenAI assistant; exact served model unavailable",
+    "scope": "fictional local fixture only",
+    "unit_tests": {
+      "passed": 17,
+      "failed": 0
+    },
+    "cli_subprocesses": {
+      "passed": 8,
+      "failed": 0
+    },
+    "python_syntax": "all source parsed",
+    "native_gui_rendered": false,
+    "provider_connected": false,
+    "provider_execution": false,
+    "network": false,
+    "publication": false,
+    "state": "source_review_pending",
+    "tests": [
+      "one-time exact boundary",
+      "restart dedupe",
+      "bounded UTC interval backlog",
+      "pause and future resume",
+      "expired paused one-time",
+      "cancel",
+      "receipt exact local attempt",
+      "interrupted local review",
+      "pause in progress",
+      "concurrent generation and claim",
+      "DST fold/gap",
+      "invalid scalars",
+      "manual provider draft only",
+      "transaction rollback",
+      "unrelated DB preserved",
+      "hardlink rejection",
+      "extreme timezone conversion typed error; valid UTC boundaries and unavailable timezone source",
+      "exact canonical simulation receipt and restart",
+      "pause resume cancel and selected task",
+      "ordinary and uncertain review held",
+      "unknown and future held",
+      "failed update rollback",
+      "two connections single receipt",
+      "message digest drift held",
+      "invalid identities and bounds",
+      "pause after recorded simulation is readback"
+    ],
+    "prior_A1_exact_red_replay": "2 OverflowError reproduced on exact A1"
+  }
 }

@@ -6,6 +6,8 @@ status: documentation
 ---
 # Productive scheduled work and receipts
 
+A reminder helps you return to an unfinished project at the right time. For example, ask your Dot to check one active job each hour and tell you when there is a new result. Start with the built in schedule, or follow the [external reminder walkthrough](EXTERNAL_REMINDERS.md) for another assistant or a small local program.
+
 Author: Astra style source contributor, exact served model unavailable. Source and documentation review only. No actual schedule, worker dispatch, account setting, device control or usage measurement is created by this guide.
 
 ## What the product supports
@@ -67,7 +69,7 @@ Background research may read permitted connected information, but action permiss
 
 ## Optional standalone scheduling interface
 
-The [standalone local schedule manager](../apps/local_schedule_manager/README.md) is available as independently reviewed source. It generates local review cards and manual provider drafts with durable deduplication. No verified public app release of a connected provider integration or installed hosted scheduler is established by this guide. The local Python GUI remains visually unverified, and external delivery is unavailable. Use the existing supported product controls for hosted scheduling.
+The [standalone local schedule manager](../apps/local_schedule_manager/README.md) is available as independently reviewed source. It generates local review cards, manual provider drafts and optional simulated reminder receipts with durable deduplication. No verified public app release of a connected provider integration or installed hosted scheduler is established by this guide. The local Python GUI remains visually unverified, and external delivery is unavailable. Use the existing supported product controls for hosted scheduling.
 
 ## Qwen 4 35B instructions
 

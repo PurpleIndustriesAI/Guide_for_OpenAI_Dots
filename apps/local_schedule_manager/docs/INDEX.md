@@ -11,3 +11,6 @@
 | docs/QWEN.md | Implementation | Qwen guidance |
 | docs/WIKI.md | Knowledge | Typed meanings and state |
 | docs/MIND_MAP.md | Map | Architecture |
+
+| dots_schedule/reminder.py | Simulator | One local reminder receipt, no remote delivery |
+| tests/test_reminder.py | Tests | Replay, cancel, concurrent and failure custody |
