@@ -1,7 +1,7 @@
 ---
 type: guide
 title: Dots Access compatibility and updates
-tags: [access, compatibility, release, distribution, verification]
+tags: [access, compatibility, release, distribution, verification, native_capability, three_hour_battery, browser, inference, computer_control]
 status: documentation
 ---
 # Dots Access compatibility and updates
@@ -15,6 +15,7 @@ Read the [public compatibility record](dots_access_compatibility.json) for the c
 * [Start with supported OpenAI Dots access](#start-with-supported-openai-dots-access)
 * [Before publishing any companion release](#before-publishing-any-companion-release)
 * [Update and verify](#update-and-verify)
+* [Three hour native capability cycle](#three-hour-native-capability-cycle)
 * [What is public today](#what-is-public-today)
 * [Qwen 4 35B maintenance guide](#qwen-4-35b-maintenance-guide)
 * [Contributors and verification](#contributors-and-verification)
@@ -39,6 +40,41 @@ Publish only packages that the maintainer has explicitly approved for public dis
 When a public package becomes available, compare the exact current and intended versions, operating system, architecture, host dependency and protocol against the public compatibility record. Review release notes and known limitations. Keep a verified existing package and supported recovery procedure before making changes. Check for pending work and settle uncertain effects before an update. Follow the documented installer or update action within the user's scope; do not use generic shell commands, undocumented endpoints, or a browser as a substitute for a missing protected capability.
 
 After updating, independently read the actual installed version and loaded runtime version where supported. Verify the expected connection, permission state and one harmless scoped operation. A staged package, checksum match or installer exit code is not end to end acceptance. If verification fails, preserve the original evidence, stop new effects, and follow the documented recovery procedure. Do not automatically retry or deregister an uncertain connection. Keep account and device specific receipts in protected local records.
+
+## Three hour native capability cycle
+
+I recommend checking the actual browser, inference and computer control capabilities of an existing authorized Dots Access installation every three hours when the project needs this cadence. The purpose is to find and fix real failures while preserving the current installation, not to generate repeated status reports. This is a proposed independent maintenance routine, not an active schedule or a public companion release.
+
+The three hour native cycle is separate from the [six hour Core Bot and Analyze regression battery](WORKFLOW.md#core-bot-and-analyze-improvement-cycle). Use one shared job ledger so a failure discovered in both cycles has one owner and one active correction. Verify that the supported scheduler actually saved the requested interval, timezone, budget and stop condition. If that interval is unavailable, use an offered interval or manual checkpoint. Do not stack schedules to bypass a service limit.
+
+At each authorized check, Orion verifies the actual target and supported provider registration, exact installed and loaded version when available, account or device scope and pending attempts. Run only the eligible checks below and record the actual results separately.
+
+| Capability | Harmless test | Independent evidence |
+| --- | --- | --- |
+| Browser | Read a permitted public test page using the actual Dots Access browser route | Expected page identity and known content verified independently, with the actual route and version |
+| Inference | Run a fixed synthetic task through the currently configured model, then a fresh unseen control | Exact output checked by a separate deterministic oracle, actual model identity when observable and comparable elapsed time |
+| Computer control | Inspect a fictional app state, or make an explicitly authorized reversible change in a disposable fixture | Actual target, before and after state, action specific effect receipt and restoration readback |
+
+A successful browser read does not establish input control; an inference answer does not establish a tool effect. A tool registration or dispatcher acknowledgment is not proof of either. A missing route is a specific dependency, not permission to substitute an unrelated browser or silently change the provider. Keep the other independent checks moving where their prerequisites are satisfied.
+
+For a confirmed regression, preserve the original input, expected result, actual output, error category, measured duration, exact source and current runtime identity. Orion reproduces the failure within its authorized scope and checks the exact GitHub revision. Astra prepares the smallest source correction and a distinct reviewer tests it. Codex installs and tests the reviewed compatible package on the intended host under existing authorization. Orion independently repeats the same input and oracle, compares the results and updates the job ledger. Use a qualified Core Bot for a native routine only after successful independent acceptance on the intended host. Keep the failed job open until the actual entry point passes or a precise prerequisite is recorded.
+
+If a possible consequential effect remains unknown, reconcile the original destination receipt before any repeat. Use disposable fixtures and read only checks for routine batteries. Never replay an uncertain live action or expand a permission to make a benchmark pass. Do not run a duplicate correction when the six hour battery finds the same issue. Stop at the authorized budget, duration, cancellation or lack of a supported safe next step; record the exact dependency and continue independent work.
+
+### Qwen 4 35B native check instructions
+
+~~~text
+1. Read the current job, attempt and prior receipt. Match the target.
+2. Verify the approved route and current capability. Report missing ones.
+3. Run only the assigned browser, inference or control fixture.
+4. Compare actual output and effect with the independent expected result.
+5. Record elapsed time, model, source, runtime and evidence or unknown.
+6. If an effect is uncertain, stop effects and reconcile its receipt.
+7. Return the exact failed check or verified outcome to Orion once.
+8. Do not install, change registration or repeat effects on your own.
+~~~
+
+Keep real account, host and source details in the authorized private record. The published guide uses fictional inputs only. An actual user authorization and supported installation remain prerequisites for native tests. See [scheduling](SCHEDULING.md) and [reliable receipts](RELIABILITY.md).
 
 ## What is public today
 

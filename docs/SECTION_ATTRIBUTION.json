@@ -124,6 +124,12 @@
         "model": "OpenAI assistant in Astra source role; exact served model unavailable",
         "status": "documentation_candidate",
         "scope": "Core Bot and Analyze improvement cycle and navigation"
+      },
+      "native_capability_revision": {
+        "date": "2027-01-01",
+        "model": "OpenAI assistant in Astra source role; exact served model unavailable",
+        "status": "documentation_candidate",
+        "scope": "Three hour native Dots Access capability cycle and navigation"
       }
     },
     {
@@ -1011,6 +1017,10 @@
         {
           "section": "Table of contents",
           "writer": "GPT 6.2 Chat Thinking (ChatGPT)"
+        },
+        {
+          "section": "Three hour native capability cycle",
+          "writer": "OpenAI assistant in Astra source role; exact served model unavailable"
         }
       ],
       "verification": "Documentation and local fixture checks; no live action implied.",
@@ -1018,6 +1028,12 @@
         "date": "2027-01-01",
         "model": "GPT 6.2 Chat Thinking (ChatGPT)",
         "scope": "Author perspective and navigation review; original writer and test credits retained."
+      },
+      "native_capability_revision": {
+        "date": "2027-01-01",
+        "model": "OpenAI assistant in Astra source role; exact served model unavailable",
+        "status": "documentation_candidate",
+        "scope": "Three hour native Dots Access capability cycle and navigation"
       }
     },
     {
@@ -1466,6 +1482,12 @@
         "model": "OpenAI assistant in Astra source role; exact served model unavailable",
         "status": "documentation_candidate",
         "scope": "Core Bot and Analyze improvement cycle and navigation"
+      },
+      "native_capability_revision": {
+        "date": "2027-01-01",
+        "model": "OpenAI assistant in Astra source role; exact served model unavailable",
+        "status": "documentation_candidate",
+        "scope": "Three hour native Dots Access capability cycle and navigation"
       }
     },
     {
@@ -1598,6 +1620,12 @@
         "model": "OpenAI assistant in Astra source role; exact served model unavailable",
         "status": "documentation_candidate",
         "scope": "Core Bot and Analyze improvement cycle and navigation"
+      },
+      "native_capability_revision": {
+        "date": "2027-01-01",
+        "model": "OpenAI assistant in Astra source role; exact served model unavailable",
+        "status": "documentation_candidate",
+        "scope": "Three hour native Dots Access capability cycle and navigation"
       }
     },
     {
@@ -1884,6 +1912,12 @@
         "date": "2027-01-01",
         "model": "GPT 6.2 Chat Thinking (ChatGPT)",
         "scope": "Author perspective and navigation review; original writer and test credits retained."
+      },
+      "native_capability_revision": {
+        "date": "2027-01-01",
+        "model": "OpenAI assistant in Astra source role; exact served model unavailable",
+        "status": "documentation_candidate",
+        "scope": "Three hour native Dots Access capability cycle and navigation"
       }
     },
     {
@@ -2331,6 +2365,12 @@
         "model": "OpenAI assistant in Astra source role; exact served model unavailable",
         "status": "documentation_candidate",
         "scope": "Core Bot and Analyze improvement cycle and navigation"
+      },
+      "native_capability_revision": {
+        "date": "2027-01-01",
+        "model": "OpenAI assistant in Astra source role; exact served model unavailable",
+        "status": "documentation_candidate",
+        "scope": "Three hour native Dots Access capability cycle and navigation"
       }
     },
     {

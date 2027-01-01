@@ -158,6 +158,8 @@ Observed failure → preserve exact input privately → independent oracle → s
 
 Core Bot and Analyze performance log → Orion independent output and exact source check → Astra correction and distinct review → Codex native installation and test → Orion same input oracle → measured result and six hour battery → next correction. Core Bot takes native work only after specific qualification. See [current cycle](WORKFLOW.md#core-bot-and-analyze-improvement-cycle).
 
+[Three hour native capability cycle](DOTS_ACCESS.md#three-hour-native-capability-cycle) → actual Dots Access route and target → separate browser, inference and control fixtures → independent readback → shared job ledger and correction. The six hour battery can discover the same defect but does not create duplicate work.
+
 ## New account to verified software delivery
 
 ```mermaid

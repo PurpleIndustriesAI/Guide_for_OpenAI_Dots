@@ -285,7 +285,12 @@
         "release",
         "verification",
         "author_voice",
-        "table_of_contents"
+        "table_of_contents",
+        "native_capability",
+        "three_hour_battery",
+        "browser",
+        "inference",
+        "computer_control"
       ],
       "document": "docs/DOTS_ACCESS.md"
     },
