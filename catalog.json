@@ -45,7 +45,11 @@
         "mobile",
         "device_acceptance",
         "author_voice",
-        "table_of_contents"
+        "table_of_contents",
+        "core_bot",
+        "analyze",
+        "six_hour_battery",
+        "regression_oracle"
       ],
       "document": "docs/WORKFLOW.md"
     },

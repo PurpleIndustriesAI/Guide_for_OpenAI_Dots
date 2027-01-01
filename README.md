@@ -83,7 +83,7 @@ Ask for an available model, reasoning effort or independent workers for your goa
 
 ## Make your AI and software better through repeated tests (Recursive Harness Improvement)
 
-Improve the instructions and tools around an AI model by checking what works and what fails. This is called recursive harness improvement. The [Automation Bot Program case study](docs/AUTOMATION_BOT_CASE_STUDY.md) shows real test results from a smaller local AI model, fixes to the tools around it and a new test that passed all eight questions. The case explains how to improve Qwen without changing the model weights or promising a fixed saving.
+Improve the instructions and tools around an AI model by checking what works and what fails. This is called recursive harness improvement. The [Automation Bot Program case study](docs/AUTOMATION_BOT_CASE_STUDY.md) shows real test results from a smaller local AI model, fixes to the tools around it and a new test that passed all eight questions. The case explains how to improve Qwen without changing the model weights or promising a fixed saving. The [Core Bot and Analyze improvement cycle](docs/WORKFLOW.md#core-bot-and-analyze-improvement-cycle) shows how to verify each reported failure, coordinate a source correction and actual installation, and run a scheduled regression battery every six hours when enabled.
 
 ## Design parts and work with CAD
 

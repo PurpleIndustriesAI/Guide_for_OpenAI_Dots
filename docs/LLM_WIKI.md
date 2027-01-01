@@ -12,6 +12,7 @@ Original guide: independent reference, not an affiliated product or installer. R
 
 * [Costs and usage](COST_MINIMIZATION.md): direct vs delegated route, separate allowance and budget, current dated references.
 * [Workflow and recursive improvement](WORKFLOW.md): complete new account setup, GitHub plugin and CLI, testing the real app with Computer Use, Astra code changes, Codex or qualified local install, actual effect, model prompts, measured savings and repeated correction.
+* [Core Bot and Analyze improvement cycle](WORKFLOW.md#core-bot-and-analyze-improvement-cycle): independently verify performance logs and exact source, correct and review, install and retest the same input, measure errors and run six hour batches when enabled.
 * [Reliable receipts](RELIABILITY.md): uncertain effects held pending destination readback.
 * [Limitations and antifeatures](LIMITATIONS.md): requested behavior, necessary boundaries, accessible disclosure, distinct supported alternatives, every material unrequested addition, actual governing code or official external source, provenance, owner approval, and [extended machine readable register](limitation_register.example.json).
 * [Scheduling](SCHEDULING.md): actual saved schedule, stable attempts, meaningful changes, bounded recurring work, explicit stop.
@@ -120,7 +121,7 @@ Each row has its stable ID and tags. The [machine catalog](../catalog.json) cont
 
 | ID | Guide | Tags |
 | --- | --- | --- |
-| GUIDE02 | [The Dot developer workflow and recursive improvement](WORKFLOW.md) | github, astra, codex, review, onboarding, github_plugin, computer_use, native_install, local_model, savings, recursive_improvement, receipt, agent_instructions, worked_example, qa_fixture, handoff, recovery, terminal_receipt, analytics, desktop_app, website, mobile, device_acceptance |
+| GUIDE02 | [The Dot developer workflow and recursive improvement](WORKFLOW.md) | github, astra, codex, review, onboarding, github_plugin, computer_use, native_install, local_model, savings, recursive_improvement, receipt, agent_instructions, worked_example, qa_fixture, handoff, recovery, terminal_receipt, analytics, desktop_app, website, mobile, device_acceptance, core_bot, analyze, six_hour_battery, regression_oracle |
 
 ### Development
 

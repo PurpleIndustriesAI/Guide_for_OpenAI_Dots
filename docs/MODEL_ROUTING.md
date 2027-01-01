@@ -136,6 +136,8 @@ A saved instruction is not a model selector. Read the saved project preference b
 
 For Qwen 4 35B and other agents, use a small ordered record: job ID, intended result, actual selected model and effort, surface, owner, source revision, target, permitted effects, expected check, budget and stop condition. Verify availability through the supported selector or provider receipt. If a model or effort is not observed, record unknown.
 
+For ongoing Core Bot and Analyze engineering, follow the [current improvement cycle and routing history](WORKFLOW.md#core-bot-and-analyze-improvement-cycle). Codex remains responsible for necessary native steps until the local worker independently qualifies for that specific capability.
+
 Assign each worker one concrete task and return format. Read only researchers can run in parallel. A writer may edit only its assigned scope. The reviewer uses the exact changed artifact and an independent oracle. Record start and finish time, observed result, evidence hash and untested scope. Verify the destination before marking the job complete. Use the original receipt to resolve uncertainty before a repeat. If the goal is unclear, ask one focused question and continue independent authorized work.
 
 Writing: OpenAI source assistant and Orion (exact model versions unavailable). Orion independently ran the documentation tests. [Section attribution](SECTION_ATTRIBUTION.json).

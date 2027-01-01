@@ -156,6 +156,8 @@ See [candid product evaluation](Product_Evaluation.md) for my experience using D
 
 Observed failure → preserve exact input privately → independent oracle → smallest source correction → independent review → authorized runtime application → same input actual acceptance → independent unseen battery. Keep native inference, source controls, actual tool effects and weight tuning separate. See [case study](AUTOMATION_BOT_CASE_STUDY.md) and [machine receipt](AUTOMATION_BOT_CASE_STUDY.json).
 
+Core Bot and Analyze performance log → Orion independent output and exact source check → Astra correction and distinct review → Codex native installation and test → Orion same input oracle → measured result and six hour battery → next correction. Core Bot takes native work only after specific qualification. See [current cycle](WORKFLOW.md#core-bot-and-analyze-improvement-cycle).
+
 ## New account to verified software delivery
 
 ```mermaid

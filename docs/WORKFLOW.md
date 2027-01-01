@@ -1,7 +1,7 @@
 ---
 type: guide
 title: The Dot developer workflow and recursive improvement
-tags: [onboarding, github, plugins, computer_use, astra, swarm, codex, local_model, testing, installation, savings, receipts, recursive_improvement, desktop_app, website, mobile, device_acceptance]
+tags: [onboarding, github, plugins, computer_use, astra, swarm, codex, local_model, testing, installation, savings, receipts, recursive_improvement, desktop_app, website, mobile, device_acceptance, core_bot, analyze, six_hour_battery, regression_oracle]
 status: documentation
 ---
 # The Dot developer workflow and recursive improvement
@@ -18,6 +18,7 @@ This guide shows how to get started with a new account and finish a real softwar
 * [4. Build the first real software job](#4-build-the-first-real-software-job)
 * [Scope and antifeature review before integration](#scope-and-antifeature-review-before-integration)
 * [5. The recursive improvement loop](#5-the-recursive-improvement-loop)
+* [Core Bot and Analyze improvement cycle](#core-bot-and-analyze-improvement-cycle)
 * [6. Instructions for the Dot and smaller models](#6-instructions-for-the-dot-and-smaller-models)
 * [7. Keep the system organized and working over time](#7-keep-the-system-organized-and-working-over-time)
 * [8. First day checklist](#8-first-day-checklist)
@@ -296,6 +297,38 @@ flowchart TD
 When a test fails, retain the evidence and the passing controls. Classify the failure as source, dependency, packaging, permission, runtime, target identity, delivery, test oracle or unknown result. Keep the stage and accountable owner explicit. Avoid replaying effects whose status is unknown. When the root finds the failure in an external or local prerequisite, continue independent work using other verified routes without hiding the limitation.
 
 Once the corrected result passes, save the reusable lesson in the project as a regression fixture and short operating procedure. Test that a smaller model can reproduce the steps on a synthetic fixture before assigning it the real capability. Over time the procedure can replace expensive repeated reasoning with deterministic execution.
+
+## Core Bot and Analyze improvement cycle
+
+I recommend using this same engineering loop for routine automation bots and research or media analysis assistants. A performance log is a starting point. The goal is to improve the actual result, not just generate a new report about it.
+
+When you or a bot log a failure, slow response or missed requirement, follow these steps:
+
+1. Orion, the coordinating Dot, retrieves the original input, actual output and receipt. It independently checks the reported result through a supported route and reads the relevant GitHub source at the exact revision. Record what was reproduced and what remains unknown. Preserve real prompts and account details privately.
+2. Orion creates or updates one stable job with an independent expected result. Astra investigates the smallest failing component and prepares a source correction with the original regression, retained controls, fresh cases and exact rollback. A distinct reviewer checks the exact candidate, security and actual tests.
+3. Codex performs the necessary authorized installation and test on the intended host, using the reviewed revision and normal release route. Orion verifies the actual installed version and independently tests the original input through the same supported entry point. Use Core Bot for a native step instead only after its particular capability has been qualified on that target.
+4. Compare the original and corrected output using the same independent oracle and timing boundary. Record actual durations by stage, failed assertions, error category, model and version if observed, input identity, source and package revision, effect receipt, and next action. Unknown timing or model identity stays unknown. If a failure remains, return the new witness to Astra and repeat. A source pass does not finish native acceptance.
+5. Every six hours, when enabled within the agreed schedule and budget, run a batched regression battery across qualified Core Bot and Analyze tasks. Reconcile already active jobs first, then group independent ready failures and assign one writer per overlapping source and one actor per live destination. Run positive, negative and unseen controls, compare baseline and current results, and advance actionable corrections immediately. Do not wait six hours before addressing a fresh confirmed problem. Continue safe independent work if a dependency is unavailable. Stop or suspend the schedule when its authorized scope, budget or duration ends.
+
+For Core Bot, the battery can cover a fictional source edit, deterministic tests, rollback, context recovery and read only computer use. Verify actual installed behavior and successive independent successes before transferring a routine Codex capability. For Analyze, compare coverage of the same source, independent corroboration, dates, exact unanswered evidence gaps, prose quality, actual response time and delivery. Use an isolated fixture or a verified draft destination for repeated tests so that an uncertain post, message or other consequential effect is never sent again. Before any repeat that could cause an effect, reconcile the previous attempt and independently verify the destination. Preserve unknown outcomes as unknown.
+
+**Routing history:** January 1, 2027. The current recommendation supersedes any earlier temporary pause on new Codex tasks for this engineering loop. Its original start date is unavailable in this guide's source history. The prior constraint remains historical, not a current blanket routing rule. Codex remains the native install and test worker until Core Bot qualifies for the specific step. This is a workflow recommendation for supported, authorized and budgeted routes, not a change to permissions, account limits or unrelated jobs.
+
+### Qwen 4 35B steps for each attempt
+
+~~~text
+1. Read the existing job and attempt record. Do not create a duplicate.
+2. Match the original input identity, expected result and exact source.
+3. Record the actual output, tool route, model and version, or unknown.
+4. Run the assigned deterministic checks. Compare each with the oracle.
+5. Report elapsed time for each measured stage and any exact failed check.
+6. Return the result, error, source revision, evidence and rollback reference.
+7. If a possible effect is unknown, stop effects and reconcile the receipt.
+8. Wait for the coordinator to assign the next authorized stage. Never
+   promote your own correction or treat source tests as native success.
+~~~
+
+Store the actual records in the authorized private job ledger. The [measurement guide](MEASUREMENT.md), [scheduling guide](SCHEDULING.md), [job board](JOB_BOARD.md) and [Automation Bot Program case](AUTOMATION_BOT_CASE_STUDY.md) explain the existing evidence and scheduling conventions. This section describes a proposed operating cadence; it does not start a schedule or claim that either bot has already passed the battery.
 
 ## 6. Instructions for the Dot and smaller models
 
