@@ -8,6 +8,23 @@ Start with one real task. You do not need a swarm, a special prompt or a complic
 
 Review the saved task and the first result. Once it works, add another responsibility.
 
+## Save usage and improve your software recursively
+
+**The core method:** make your Dot the project coordinator and direct acceptance tester. Keep the project in GitHub. Delegate independent source work to an eligible Astra worker, have a separate reviewer reproduce and check the patch, then use Codex or a proven local worker only for the native steps that need it. The Dot verifies the actual result, records evidence, and sends a precise regression back for another correction until the requested behavior is verified.
+
+> [Start here: the detailed setup and recursive improvement workflow](docs/WORKFLOW.md)
+
+This walkthrough covers a brand new account, the GitHub connection and optional CLI, supported computer use exercises, explicit prompts for source workers and native installers, a reusable job record, and the measurement method for actual savings.
+
+| Stage | Use |
+| --- | --- |
+| Coordinate, research and verify | Direct Dot work where supported |
+| Develop and independently review | Astra or another eligible source worker |
+| Build and install on the intended computer | Codex or a qualified local model or deterministic installer |
+| Test actual behavior, retain failure evidence and repeat | The Dot with supported computer use |
+
+Direct Dot work does not currently reduce the shared ChatGPT and Codex allowance. Separate ChatGPT or Codex tasks initiated by the Dot do count. Local models and other services have their own resources and costs. Track the actual route and compare equivalent completed work rather than assuming every swarm is free. This is why the method can save usage and reduce rework; the amount is measured, not promised. [Official usage terms](https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-shared-usage-limits).
+
 ## An honest view of Dots
 
 Dots is useful, but in owner reported use context loss, uneven coordination and mechanical replies sometimes get in the way. A durable job record, careful scheduling and independent acceptance can make the experience more dependable. Read the [candid product evaluation](docs/Product_Evaluation.md) for what works, what needs improvement, and the real permission and usage boundaries.
@@ -22,7 +39,7 @@ Dots is useful, but in owner reported use context loss, uneven coordination and 
 | Make reminders, handle email drafts or prepare for meetings | [Everyday workflows](docs/EVERYDAY_WORKFLOWS.md) |
 | Connect apps or a computer, sign in safely | [Computers and permissions](docs/COMPUTERS_AND_PERMISSIONS.md) |
 | Check the separate Dots Access companion publication state | [Dots Access compatibility](docs/DOTS_ACCESS.md) |
-| Delegate software work without losing track of it | [Developer playbook](docs/DEVELOPER_PLAYBOOK.md) |
+| Use a Dot, GitHub, swarms, Codex or a local model to ship tested software | [Detailed workflow and recursive improvement](docs/WORKFLOW.md), [developer playbook](docs/DEVELOPER_PLAYBOOK.md) |
 | Correct an unrequested restriction or disclose a material boundary | [Limitations and antifeatures](docs/LIMITATIONS.md) |
 | Fix a paused task, missing file or approval issue | [Troubleshooting](docs/TROUBLESHOOTING.md) |
 | Understand costs and usage | [Cost and usage](docs/COST_MINIMIZATION.md) |
