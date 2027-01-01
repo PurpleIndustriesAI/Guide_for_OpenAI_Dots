@@ -433,6 +433,14 @@
         {
           "section": "Instructions for the AI",
           "writer": "Orion, OpenAI assistant; exact served model unavailable"
+        },
+        {
+          "section": "Start with an interview",
+          "writer": "Orion, OpenAI assistant; exact served model unavailable"
+        },
+        {
+          "section": "When it runs into a new question",
+          "writer": "Orion, OpenAI assistant; exact served model unavailable"
         }
       ],
       "verification": "Documentation and local fixture checks; no live action implied."

@@ -84,7 +84,12 @@ A Dot doing the work itself does not currently use the shared ChatGPT and Codex 
 
 ## Manual approvals or autonomous work?
 
-You can start by reviewing everything, then let the Dot handle routine work independently within a clear task you authorize. Some app, account or system actions still need your approval. [Manual approval and autonomous work](docs/AUTONOMY_AND_APPROVALS.md) explains the settings, common interruptions, possible mistakes and how to make a routine reliable without giving it unlimited access. [Practical autonomous job applications and account setup](docs/AUTONOMOUS_JOB_APPLICATIONS.md) includes a search scope, authorization prompts, supported account and credential steps and a tested local decision example.
+The best way to make your Dot independent is to spend a little time teaching it what you want upfront. Have it interview you, read the documents you provide and save the answers it will need later. You can do this by voice or text. Once it knows the task, it can make routine decisions using your approved rules instead of stopping to ask the same questions.
+
+You can also approve sensible defaults in advance. If the Dot encounters a new question, it can look at what you already told it, use a reasonable inference within your instructions, and tell you what it decided. A missing fact or a decision outside the scope may still need your help.
+
+Start with the [initial interview and autonomy guide](docs/AUTONOMY_AND_APPROVALS.md). Then try the [job application example](docs/AUTONOMOUS_JOB_APPLICATIONS.md), where the Dot builds a reusable career profile and learns how to search, prepare and apply for jobs.
+
 
 ## When an AI adds something you did not request
 

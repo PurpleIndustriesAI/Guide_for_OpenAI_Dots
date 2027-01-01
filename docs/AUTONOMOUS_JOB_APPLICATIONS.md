@@ -9,11 +9,11 @@ status: documented_workflow
 
 Suppose you want to find a new job without spending your evenings filling out the same forms. Your Dot can help find suitable openings, tailor your resume, keep track of applications and, where the website and your permissions support it, submit routine applications for you.
 
-Start by telling it what you want, what you want it to do without asking, and which decisions you want to keep. The goal is to make an application process run reliably, not to make an AI apply to everything indiscriminately.
+Start with a career interview. Give the Dot your resume and any relevant records, describe the work you want and let it ask the remaining questions. Once you review its private profile, it can use those answers throughout your search rather than asking you to fill out the same information each time.
 
 ## 1. Set the goal and the limits
 
-Use the following fictional example as a starting point. Replace the values with your own choices.
+Start the interview with a few examples of jobs you would like. Ask the Dot to explain the job duties, salary and location in plain English, then agree on the search goal. Here is an example of what those decisions might look like.
 
 | Question | Example answer |
 | --- | --- |
@@ -29,11 +29,17 @@ Start with one or two drafts and inspect the results. After you are comfortable 
 
 ## 2. Prepare information once
 
-Add your actual resume, work history, relevant certificates, preferred locations and salary to a private record that you control. Include links or documents only when appropriate. Tell the Dot which record it may use for this job search.
+Ask the Dot to interview you once, by voice or text. Give it your resume, relevant certificates and links to profiles you want it to use. It can read what you give it, then ask about your work history, responsibilities, qualifications, preferred locations, salary, schedule and the practical questions employers often ask.
 
-Ask it to extract the confirmed facts, merge duplicate questions, and make one list of what is still missing. For example, an employer may ask about work authorization, availability or a particular license. Keep the response and its source in the private record so the Dot can retrieve it rather than asking again. Update a fact when it changes. Do not guess. If two documents disagree, resolve the specific field before including it in an application.
+Review the answers together. Save a private profile with the confirmed facts, the original source for each important field, your preferences and the choices you have authorized the Dot to make. This is useful even if you start a new conversation or switch devices, because the Dot has a record to consult.
 
-See the [verified private profile](VERIFIED_PROFILE.md) and [career conversation](CAREER_INTAKE_BY_VOICE.md) for details. Decline optional questions only when the form permits it and that is your selected preference. The public examples in this guide contain no actual candidate information.
+A new job posting may raise a question you have not answered. The Dot should first search the materials you gave it. If it has enough evidence and you approved a reasonable default, it can choose a suitable resume format, select the most relevant experience or rank a job, then include the choice in its next report. When a required answer is genuinely missing, such as an unconfirmed license, work authorization or personal declaration, it should ask and save the new answer for later. It can continue searching and preparing other applications while waiting.
+
+Try saying:
+
+> Interview me about my experience and the jobs I want. Read my resume and records first. Save my confirmed answers, ask me about anything that matters and suggest reasonable defaults. I will review the profile and approve the routine decisions you may make on future applications. Tell me about new questions you resolved and ask me when a necessary fact is missing.
+
+See [career intake by voice](CAREER_INTAKE_BY_VOICE.md) and [private profile setup](VERIFIED_PROFILE.md).
 
 ## 3. Connect the tools
 

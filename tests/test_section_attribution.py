@@ -33,5 +33,15 @@ class Attribution(unittest.TestCase):
             self.assertIn(leaked,prose)
         for product in ("Dots","Codex","ChatGPT Classic"):
             self.assertIn(product,human)
+    def test_initial_interview_autonomy(self):
+        a=(ROOT/"docs/AUTONOMY_AND_APPROVALS.md").read_text()
+        j=(ROOT/"docs/AUTONOMOUS_JOB_APPLICATIONS.md").read_text()
+        r=(ROOT/"README.md").read_text()
+        self.assertLess(a.index("## Start with an interview"),a.index("## Choose how much"))
+        for v in ("save the confirmed answers","approved reasonable defaults","continue independent work"):
+            self.assertIn(v,a)
+        self.assertIn("private profile with the confirmed facts",j)
+        self.assertIn("personal declaration",j)
+        self.assertIn("initial interview and autonomy guide",r)
 if __name__=="__main__":
     unittest.main()

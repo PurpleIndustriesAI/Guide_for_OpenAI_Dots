@@ -11,6 +11,34 @@ Imagine asking a Dot to look for jobs while you are at work. It finds a good ope
 
 You can often reduce these interruptions by giving the Dot a clear task and permission to handle routine actions within that task. Some actions still need your involvement. This guide explains the difference, what you can change, and what you can do when the Dot gets stuck.
 
+## Start with an interview
+
+Think of this as training a new assistant. Have a conversation about what you want done, the information it needs, the goal and the decisions it should make on your behalf. You can talk by voice, attach documents or give it useful links. It can read those materials first and ask about what is missing.
+
+1. Explain the goal and what a good result looks like.
+2. Share the documents and information relevant to the task.
+3. Let the Dot ask the remaining questions together so you can answer them in one sitting.
+4. Agree on reasonable defaults and decisions it may make independently.
+5. Ask it to save the confirmed answers, their sources, your preferences and the agreed scope in a private record it can retrieve later.
+6. Try the task and check the first result. Add useful answers or correct the record as you go.
+
+For example, if you want the Dot to manage your job search, it needs your resume, location preferences, salary target, verified qualifications and the kind of work you want. Once it has those facts, it can stop asking you about them on each job.
+
+The same interview works for organizing documents, arranging meetings and developing software. The [career interview example](CAREER_INTAKE_BY_VOICE.md) shows the process in more detail.
+
+### When it runs into a new question
+
+| Situation | What the Dot can do |
+| --- | --- |
+| The answer is already in your documents or saved profile. | Retrieve it and continue. |
+| A routine choice is unclear but you approved reasonable defaults. | Make the best supported choice, save its basis and tell you in the next summary. |
+| New information is missing or the decision would materially change the task. | Ask about that item and continue independent work in the meantime. |
+| The action requires your personal declaration or a provider confirmation. | Prepare the rest and let you complete the required step. |
+
+Try saying:
+
+> Interview me about this job. Read my relevant files first, group the remaining questions, and save my confirmed answers privately. Use the reasonable defaults I approve for routine choices. Tell me what you inferred and ask only when you need a new fact or a decision I have not delegated.
+
 ## Choose how much you want to review
 
 | Mode | What happens | Example |

@@ -35,7 +35,7 @@ If you conduct this interview with another person, ask whether they want a priva
 5. Save a portable copy and a simple start here guide. Use the protected file sharing method the recipient approves. Keep private documents out of the public app.
 6. Use the [autonomous job application guide](AUTONOMOUS_JOB_APPLICATIONS.md) when the person is ready to define a real search scope.
 
-A conversation can continue on another device. Turn the confirmed answers into a saved profile rather than relying on one long conversation.
+A conversation can continue on another device. Turn the confirmed answers into a saved profile rather than relying on one long conversation. Agree on routine choices the Dot may make, such as which resume format to use or how to rank a role. When it finds a new question, it can recover the answer from the approved records, make a supported choice within your agreed defaults and report its decision. Missing personal facts or required declarations need the actual answer.
 
 ## Why this method is worth trying
 
