@@ -167,11 +167,11 @@ Each row has its stable ID and tags. The [machine catalog](../catalog.json) cont
 | ID | Guide | Tags |
 | --- | --- | --- |
 | GUIDE05 | [Job board and ledger](JOB_BOARD.md) | job_board, ledger |
-| GUIDE08 | [Productive scheduled work and receipts](SCHEDULING.md) | scheduling, receipts, deduplication, budget, Qwen4 |
+| GUIDE08 | [Productive scheduled work and receipts](SCHEDULING.md) | scheduling, receipts, deduplication, budget, Qwen4, task_message, matched_comparison, checkpoint_identity |
 | GUIDE12 | [Private project calendar view](PROJECT_CALENDAR.md) | calendar, agenda, privacy, receipts |
 | GUIDE13 | [Long request continuity and recurring reconciliation](REQUEST_CONTINUITY.md) | intake, continuity, job_board, attribution, receipts, Qwen4 |
 | GUIDE23 | [Context continuity and blocker first reporting](CONTEXT_CONTINUITY.md) | context, compaction, job_board, receipts, blockers, memory, Qwen4 |
-| GUIDE37 | [External reminders and a local reminder plugin skeleton](EXTERNAL_REMINDERS.md) | reminders, scheduling, plugin, local_simulation, receipts, Qwen4 |
+| GUIDE37 | [External reminders and a local reminder plugin skeleton](EXTERNAL_REMINDERS.md) | reminders, scheduling, plugin, local_simulation, receipts, Qwen4, task_message, owner_observation, matched_comparison |
 
 ### Prompts
 
@@ -222,7 +222,7 @@ Each row has its stable ID and tags. The [machine catalog](../catalog.json) cont
 
 | ID | Guide | Tags |
 | --- | --- | --- |
-| GUIDE45 | [Choose models and work together with agents](MODEL_ROUTING.md) | model_selection, reasoning_effort, astra, sol, qwen, swarm, persistent, usage, acceptance |
+| GUIDE45 | [Choose models and work together with agents](MODEL_ROUTING.md) | model_selection, reasoning_effort, astra, sol, qwen, swarm, persistent, usage, acceptance, category_preferences, actual_model, employment |
 
 ## Contributors and verification
 

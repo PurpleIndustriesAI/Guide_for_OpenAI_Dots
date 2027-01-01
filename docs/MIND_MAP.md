@@ -188,7 +188,7 @@ Native Dot schedule → actual saved task readback.
 Another assistant → authorized reminder channel or manual handoff.  
 Local scheduler → selected due card → simulated receipt → optional future supported provider review.
 
-See [external reminder walkthrough](EXTERNAL_REMINDERS.md).
+See [external reminder walkthrough](EXTERNAL_REMINDERS.md): internal check or authorized external task message → one checkpoint → original delivery receipt → actual work receipt → verified milestone.
 
 * [Beginner quick start](BEGINNER_QUICK_START.md): chat → Dot → connect computer → Computer Use or Codex → test first result.
 
@@ -214,7 +214,7 @@ Start with [a guide link and goal in your AI chat](AI_GUIDE_BOOTSTRAP.md), then 
 
 ## Model and agent routing
 
-[Choose models and work together with agents](MODEL_ROUTING.md): goal → available model and effort → independent tasks → exact source and native tests → observed usage and receipt.
+[Choose models and work together with agents](MODEL_ROUTING.md): goal → saved category preference → available model and effort → independent tasks → exact source and native tests → observed usage and receipt.
 
 ## Contributors and verification
 

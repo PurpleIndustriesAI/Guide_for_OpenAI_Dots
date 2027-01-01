@@ -28,6 +28,25 @@ Start with the lightest setting that gets a good result. Increase effort when a 
 
 An Ultra setting can use multiple agents, while Persistent mode keeps a supported goal moving across successive steps. These are distinct choices; reasoning effort is fixed while Persistent mode is active. A separate independent reviewer is also useful even when the primary worker is not in Ultra.
 
+## Save your preferred model for each kind of work
+
+You can give your Dot a reusable list of model preferences instead of requesting the same model each time. For example, you may want a careful resume writer and a faster assistant for routine job searches. A preference tells the Dot which available model to try for each job. You can verify its choice in the picker or worker receipt.
+
+Paste a profile like this into your Dot chat and ask it to save the preferences for the named project:
+
+> For my job search, prefer GPT 6.3 Astra for resumes tailored from my confirmed facts and for difficult employer questions. Prefer GPT 6.2 Sol at Low effort when offered for routine searches, permitted application preparation, and straightforward computer use on my selected account. Use direct Dot work where it can complete the task well. Keep application submissions and account creation within the specific permissions I have given. If a preferred model or effort is unavailable, tell me the actual alternative and keep suitable independent work moving. Save this project preference and report the actual model and result in each receipt.
+
+You can use the same pattern for documents, research or software. Name the project, kind of task, model, effort, intended account or target, authorized actions, review requirements, budget and expiry. Select a different model for a difficult task when useful. Check the model and access actually available in the picker or worker receipt. Keep sensitive profile answers in your authorized private record.
+
+| Category | Preference | What to verify |
+| --- | --- | --- |
+| Tailored resume | GPT 6.3 Astra if available | Confirm each factual claim against the resume and supplied records; inspect the document. |
+| Routine job search | GPT 6.2 Sol Low if offered, or direct Dot | Current posting, fit, existing application history and scope. |
+| Application preparation or supported computer use | GPT 6.2 Sol Low if offered for routine work | Correct account, fields and intended action; separate preparation from submitted status. |
+| Application submission | Only separately authorized scope and supported route | Exact employer receipt; no duplicate after an uncertain action. |
+
+See [instruction packs](PROJECT_INSTRUCTION_PACKS.md), [career intake](CAREER_INTAKE_BY_VOICE.md) and [application workflows](AUTONOMOUS_JOB_APPLICATIONS.md).
+
 ## A simple job does not need a large team
 
 Imagine you have your own collection of meme images and want to find them by subject later. Start with direct Dot tools or a qualified small local model. Select only the files you want it to inspect. Ask for a private index with filename, visible subject, category, tags and exact file identity. Review a few known images, then compare their labels with the actual originals. Keep the originals intact. Use a separate creative or research worker only if you need a complex interpretation, new design or difficult source verification.
@@ -84,6 +103,8 @@ Direct supported Dot work currently uses its separate Dot allowance rather than 
 Review Settings, Usage and any separate provider budget before and after a matched task. A rounded meter may not reveal the actual charge of a small job. Find the plan rules and example measurements in [costs](COST_MINIMIZATION.md) and [usage benchmark](USAGE_BENCHMARK.md). The [official shared allowance guide](https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-shared-usage-limits) describes the distinction. The coordinator records the actual route, model, observed meter and unknowns for each worker. It does not assume separate workers are free.
 
 ## Instructions for the coordinating AI
+
+A saved instruction is not a model selector. Read the saved project preference before dispatching. Record both the requested and actual available model and effort. If selection is unavailable, report it and use the owner-approved alternative.
 
 For Qwen 4 35B and other agents, use a small ordered record: job ID, intended result, actual selected model and effort, surface, owner, source revision, target, permitted effects, expected check, budget and stop condition. Verify availability through the supported selector or provider receipt. If a model or effort is not observed, record unknown.
 

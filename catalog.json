@@ -1,5 +1,5 @@
 {
-  "edition": "1.4.3",
+  "edition": "1.4.4",
   "checked": "2027-01-01",
   "topics": [
     {
@@ -100,7 +100,10 @@
         "receipts",
         "deduplication",
         "budget",
-        "Qwen4"
+        "Qwen4",
+        "task_message",
+        "matched_comparison",
+        "checkpoint_identity"
       ],
       "document": "docs/SCHEDULING.md"
     },
@@ -479,7 +482,10 @@
         "plugin",
         "local_simulation",
         "receipts",
-        "Qwen4"
+        "Qwen4",
+        "task_message",
+        "owner_observation",
+        "matched_comparison"
       ],
       "document": "docs/EXTERNAL_REMINDERS.md"
     },
@@ -605,7 +611,10 @@
         "swarm",
         "persistent",
         "usage",
-        "acceptance"
+        "acceptance",
+        "category_preferences",
+        "actual_model",
+        "employment"
       ],
       "document": "docs/MODEL_ROUTING.md"
     }

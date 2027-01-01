@@ -87,6 +87,14 @@
         {
           "section": "Choose the right AI model and team",
           "writer": "OpenAI source assistant; exact served model unavailable"
+        },
+        {
+          "section": "Keep active work moving with an explicit task message",
+          "writer": "OpenAI source assistant; exact served model unavailable"
+        },
+        {
+          "section": "Choose the right AI model and team: category preferences",
+          "writer": "OpenAI source assistant; exact served model unavailable"
         }
       ],
       "verification": "Documentation and local fixture checks; no live action implied."
@@ -269,6 +277,10 @@
         {
           "section": "When an AI writes instructions to itself instead of the reader",
           "writer": "Orion, OpenAI assistant; exact served model unavailable"
+        },
+        {
+          "section": "Positive outcome wording for contrast cues",
+          "writer": "OpenAI source assistant; exact served model unavailable"
         }
       ],
       "verification": "Documentation and local fixture checks; no live action implied."
@@ -905,6 +917,18 @@
         {
           "section": "For Qwen 4 35B and developers",
           "writer": "Astra source worker; exact served model unavailable"
+        },
+        {
+          "section": "Choose between a check and a task message",
+          "writer": "OpenAI source assistant and Orion final plain English edit; exact served model versions unavailable"
+        },
+        {
+          "section": "A small fair comparison",
+          "writer": "OpenAI source assistant; exact served model unavailable"
+        },
+        {
+          "section": "What has been observed",
+          "writer": "OpenAI source assistant and Orion final plain English edit; exact served model versions unavailable"
         }
       ],
       "verification": "Documentation and local fixture checks; no live action implied.",
@@ -1049,6 +1073,10 @@
         {
           "section": "Prose cues for scope drift",
           "writer": "Orion, OpenAI assistant; exact served model unavailable"
+        },
+        {
+          "section": "Review cue CUE004: Contrast with a hypothetical claim",
+          "writer": "OpenAI source assistant; exact served model unavailable"
         }
       ],
       "verification": "Documentation and local fixture checks; no live action implied."
@@ -1141,6 +1169,10 @@
         {
           "section": "Writing and advocacy",
           "writer": "Original model and exact section author not recorded"
+        },
+        {
+          "section": "Updated routing and reminder tags",
+          "writer": "OpenAI source assistant; exact served model unavailable"
         }
       ],
       "verification": "Documentation and local fixture checks; no live action implied."
@@ -1233,6 +1265,10 @@
         {
           "section": "Teach the Dot to work independently",
           "writer": "Orion, OpenAI assistant; exact served model unavailable"
+        },
+        {
+          "section": "Checkpoint and preference routing map",
+          "writer": "OpenAI source assistant; exact served model unavailable"
         }
       ],
       "verification": "Documentation and local fixture checks; no live action implied."
@@ -1436,6 +1472,10 @@
         {
           "section": "Qwen 4 35B instructions",
           "writer": "Astra source worker; exact served model unavailable"
+        },
+        {
+          "section": "When a check does not advance the project",
+          "writer": "OpenAI source assistant; exact served model unavailable"
         }
       ],
       "verification": "Documentation and local fixture checks; no live action implied."
@@ -1948,7 +1988,11 @@
         },
         {
           "section": "Instructions for the coordinating AI",
-          "writer": "OpenAI source assistant; Orion reader prose edits; exact served model versions unavailable"
+          "writer": "OpenAI source assistant and Orion final plain English edit; exact served model versions unavailable"
+        },
+        {
+          "section": "Save your preferred model for each kind of work",
+          "writer": "OpenAI source assistant and Orion final plain English edit; exact served model versions unavailable"
         }
       ],
       "verification": "Official product source retrieval and 120 local documentation checks, independently rerun by Orion.",

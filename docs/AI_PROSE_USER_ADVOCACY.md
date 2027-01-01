@@ -51,6 +51,8 @@ An AI sometimes writes a useful explanation, then appends a sentence meant to co
 | This is not a guarantee of unlimited usage, free compute, local computer control, or availability on every plan. | Each plan has its own limits and available features. |
 | Source checks are documentation checks, not native deployment. | Documentation checks passed. (For a documentation project, there is no reason to mention deploying software.) |
 
+A contrast such as “Rather than claiming...” can make a useful update sound like an unsolicited warning. Review the actual outcome, not an imagined bad result. For example: “The patch passed the source tests. Next, test the installed app.” State any material uncertainty plainly beside the evidence it affects. The wording cue does not establish an unwanted product limitation; check the actual behavior.
+
 Reader instructions explain how a person can achieve a result. Agent instructions define how the AI should behave. Keep the second kind in a clearly named section after the explanation, or in a linked technical page. A necessary limitation can be explained once in natural language beside the relevant feature.
 
 ## AI instructions and verification

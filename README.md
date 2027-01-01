@@ -71,7 +71,7 @@ Download the [official desktop app](https://chatgpt.com/download/). Sign in to t
 
 ## Choose the right AI model and team
 
-Ask for an available model, reasoning effort or independent workers for your goal. [Choose models, reasoning levels and swarms](docs/MODEL_ROUTING.md) shows how to use Astra, Sol, Persistent mode and local Qwen, and when a simple chat or your Dot is enough.
+Ask for an available model, reasoning effort or independent workers for your goal. Save a reusable category preference for tasks like resume writing and routine job searches, then check what actually runs. [Choose models, reasoning levels and swarms](docs/MODEL_ROUTING.md) shows how to use Astra, Sol, Persistent mode and local Qwen, and when a simple chat or your Dot is enough.
 
 ## Make your AI and software better through repeated tests (Recursive Harness Improvement)
 
@@ -97,6 +97,10 @@ This walkthrough covers a brand new account, connecting GitHub, using Computer U
 ![How Dots, Codex and Astra work together while you guide live tests](docs/Orchestration.svg)
 
 A Dot doing the work itself does not currently use the shared ChatGPT and Codex allowance. Separate ChatGPT Work or Codex tasks do. This method may help your allowance last longer. The [usage comparison](docs/USAGE_BENCHMARK.md) explains the measurements and what is still unknown. 
+
+## Keep active work moving with an explicit task message
+
+If a scheduled check repeatedly reports status without advancing a ready job, try a clearer instruction. An [external reminder or task message](docs/EXTERNAL_REMINDERS.md) can help when a supported authorized route is available. A manual reminder works too. Keep one trigger per job checkpoint, verify delivery and check the actual new result. The guide includes a fair comparison plan; external delivery is not guaranteed.
 
 ## Manual approvals or autonomous work?
 

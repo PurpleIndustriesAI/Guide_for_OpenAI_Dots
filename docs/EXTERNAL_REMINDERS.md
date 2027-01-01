@@ -10,6 +10,40 @@ If your assistant is waiting while a project is still open, a simple reminder ca
 
 Choose the simplest supported route first. A reminder is a request to check work, not permission to send messages on your behalf, install software or retry an uncertain action.
 
+## Choose between a check and a task message
+
+For an active project, it helps to distinguish a reminder that asks your Dot to check its work from a fresh, explicit task message that names the next action. In owner reported use, some internal scheduled checks returned status without moving an unfinished job forward. A fresh message from the owner sometimes made the intended action clearer. The owner suspects the difference may be how the instruction arrives or how it is interpreted. The exact cause remains unknown.
+
+For a long active project, try an external scheduled task message when an authorized delivery route actually supports it. Otherwise, use a reminder to paste the task message yourself. Keep one active trigger per logical checkpoint. Do not leave two timers advancing the same work.
+
+| Internal schedule | External scheduled task message |
+| --- | --- |
+| Saved within the Dot and checked through Activity or Scheduled. | A separate authorized scheduler prepares or delivers the explicit task to the intended Dot. |
+| Can monitor a condition, check status or advance an authorized action. | Can carry the exact action, project ID, completion condition and expected receipt. |
+| Confirm the actual run and new evidence. | Confirm the original send, exact destination receipt and new evidence. |
+
+Try this fictional task message:
+
+> Project EXAMPLE01, occurrence CHECK01. Read the current job record and the last verified receipt. If the original attempt is still uncertain, reconcile it first. Otherwise advance the highest priority ready authorized step now. Verify the changed record or actual result, report the evidence and the next action, and stop at the agreed completion or budget.
+
+A supported internal schedule can use exactly the same words. If you want to compare them, hold wording and project state constant. The external route is not automatically more powerful and does not change the scope, account or product permissions.
+
+### What has been observed
+
+Three sanitized reports illustrate why both the delivery and the action matter.
+
+* In an owner reported external 30 minute audit, the complete task message was delivered exactly once. The composer was read back empty and the checkpoint was read back. The delivery and checkpoint were verified. The work done afterward has its own receipt.
+* In another owner reported hourly run, the interface stalled during typing or zoom and needed fresh inspection. An expected scheduled message therefore requires an actual delivery receipt and reconciliation before any repeat.
+* An internal scheduled 15 minute review in the current workflow was reported to produce verified ledger commits. An internal check can therefore advance work when its execution and evidence are present.
+
+These observations came from different tasks. A fair comparison would use the same request and project state. The recommendation is to use an explicit task message paired with the existing job ledger and receipt when genuine progress is missing and the authorized route is supported. The source writer did not reproduce these historical reports.
+
+### A small fair comparison
+
+Use two equivalent fictional job records with one ready reversible local step, the same task text and one occurrence per route. Keep model, effort, relevant context, time window and budget matched where observable. Run the built in check first against one record; run a supported external task message or manual paste against the other. Do not execute the same real effect twice or set overlapping live timers. Record route, scheduled time, actual run or delivery receipt, observed model, before and after state, one verified new milestone, elapsed time, cost or meter delta if visible and any failures. Repeat only within an agreed test budget with fresh isolated records. If no supported external delivery exists, record that and compare a manual request separately. No paid trial or actual comparison is reported here.
+
+The existing local scheduler tests establish simulated receipt identity and replay prevention only. They cannot establish that a Dot received or acted on a message.
+
 ## 1. Use the built in Dot schedule
 
 Open your Dot and ask: “Every hour, check the current project. Verify the original attempt before taking the next authorized step. Tell me only when there is a new verified result or a blocker. Stop when the project is complete.”
@@ -26,7 +60,7 @@ A meaningful progress board tells you what changed, what is still open, who owns
 
 Use a reminder facility that the other assistant actually supports. Set the exact reminder text and preferred interval, read back saved settings, then start with one test. It can remind you to open the existing Dot conversation and paste the check request yourself. If both assistants support an officially documented and authorized message route, test one exact sender, recipient and receipt first. A calendar or inbox reminder does not prove a Dot received a request.
 
-Do not assume another model can post into a private Dot chat, create a task, or use your account identity. See [Dot channels](https://learn.chatgpt.com/docs/dots/channels) and [Dot email](https://help.openai.com/en/articles/20001732-set-up-and-use-your-dots-email) for supported contact routes. Email availability and authorized sender controls depend on account and workspace. The human email workflow is not blanket permission for automated or arbitrary senders.
+Do not assume another model can post into a private Dot chat, create a task, or use your account identity. See [Dot channels](https://learn.chatgpt.com/docs/dots/channels) and [Dot email](https://help.openai.com/en/articles/20001732-set-up-and-use-your-dots-email) for supported contact routes. Email availability and authorized sender controls depend on account and workspace. The human email workflow is not blanket permission for automated or arbitrary senders. For email tasks, the official route requires the address that owns the Dot. Replies from others are not fresh task authority. In Slack, use the connected contact method and its authorized sender and channel. A timer may prepare a draft or reminder for the owner; it may deliver only if the provider explicitly supports that authorized sending operation. Verify the exact recipient and resulting receipt once before enabling repetition.
 
 ## 3. Use a deterministic local reminder
 
@@ -79,7 +113,8 @@ An hourly schedule has 24 occurrences per day or 720 in 30 days. These are arith
 2. Reserve one occurrence before effects. The local fixture consumes a card within a SQLite transaction. Compare the canonical receipt hash with readback.
 3. A real sender requires protected authorization and an independent destination receipt. Reconcile the original identity after interruption; unknown never means absent.
 4. Verify the original regression and prior controls. Test real authorized registration, one send, cancellation and restart separately before claiming external delivery.
-5. Return version, test input, actual result, model, timing basis, exact receipt, uncertainty and next action. Never invent registration, cost or authority.
+5. Give an external message one stable occurrence ID. Bind it to the same job and logical checkpoint as any internal route. Keep just one active effect trigger. Confirm delivery and actual work receipts separately, then acknowledge once.
+6. Return version, test input, actual result, model, timing basis, exact receipt, uncertainty and next action. Never invent registration, cost or authority.
 
 Source: Astra source worker, exact served model unavailable. Local simulation source only; no actual provider connection, plugin registration, scheduled external delivery or native GUI test.
 

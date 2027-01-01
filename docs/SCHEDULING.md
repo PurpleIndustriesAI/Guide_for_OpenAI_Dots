@@ -39,6 +39,14 @@ Official product references (reviewed December 31, 2026):
 5. Notify on a newly verified milestone, actionable blocker, material regression or requested digest. An unchanged check is not a progress milestone.
 6. Stop at verified completion, expiry, budget or attempt limit. Pause or cancel only the intended schedule and independently confirm its current state. Review any independent tasks separately.
 
+## When a check does not advance the project
+
+An internal scheduled check can finish without a new milestone. In owner reported experience this sometimes happened even while an independent step was ready. Rather than adding more timers, first make the intended next action explicit and inspect the original attempt. Ask the assistant to advance one ready authorized step and verify its result.
+
+For longer active projects, an external scheduler may prepare or deliver the same explicit task message, when the destination and sender have a supported authorized route. Test a single occurrence before enabling it. If direct delivery is unavailable, use a manual reminder and paste the task yourself. See the [external reminder comparison](EXTERNAL_REMINDERS.md#a-small-fair-comparison). The observation does not establish an internal parser difference or universal superiority of external messages.
+
+Keep one logical checkpoint identity across routes and do not run two effect triggers against the same job. Record scheduled time, actual delivery, actual work receipt and independently verified change separately. Stop or pause the unused trigger and verify its state before switching. Maintain the same scope, budget and normal permissions. The comparison is a proposed controlled test, not measured product performance.
+
 ## Keep the ledger distinct from notifications
 
 Maintain one authoritative job record. At least store a stable job ID, objective, authorized scope, dependency status, accountable worker, source revision or record identity, current stage, last evidence, next action and deadline if known. Keep accepted, started, tested, published, installed and verified timestamps distinct, where applicable.

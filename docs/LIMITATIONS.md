@@ -149,6 +149,12 @@ Run this audit on a proposed change, the final diff, resulting UI text, defaults
 
 Author: Orion, OpenAI assistant, exact served revision unavailable. Synthetic wording examples, no real applicant data.
 
+### Review cue [CUE004]: Contrast with a hypothetical claim
+
+> “Rather than claiming...” is a review cue. The wording can frame an imagined bad action as a contrast and shift from the requested outcome to an unsolicited constraint. Check whether any actual feature, default, permission or requested behavior changed. A cue alone is not proof of an antifeature. A factual uncertainty that matters to the result still belongs in the explanation.
+
+For example, say: “The patch passed the source tests. Next, test the installed app.” This gives the verified outcome and the next action without implying a new restriction. If a real unwanted product limitation exists, record its effect and governing source. Preserve necessary safeguards.
+
 ## Contributors and verification
 
 Opening and latest wording: Orion, OpenAI assistant; exact served model unavailable. Earlier technical body: OpenAI assistant; exact served model and worker label unavailable. Detailed section attribution is recorded in the [attribution index](SECTION_ATTRIBUTION.json).
