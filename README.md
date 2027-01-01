@@ -10,6 +10,10 @@ You do not need to read the whole guide yourself first. Copy the link and the pr
 
 Try saying something like: "Help me organize my inbox" or "Fix this app and test it until it works." If your AI cannot open the link, download or attach the relevant guide files instead. An independent fictional inbox exercise successfully found and followed the instructions from the repository link. See [how to load the guide into an AI chat](docs/AI_GUIDE_BOOTSTRAP.md) for the tested example and instructions the AI can use.
 
+## Help improve this guide
+
+Have a workflow that works well, a confusing step or a useful example? [Contribute to the guide](CONTRIBUTING.md). Share a routine in [Discussions](https://github.com/PurpleIndustriesAI/Guide_for_OpenAI_Dots/discussions), report an issue or send a proposed change from your own fork. The repository owner reviews changes before they merge.
+
 ## What can you do with a $20 Plus subscription?
 
 **Our recommendation: start with ChatGPT Plus for $20 per month.** It is an incredible amount of capability for the price. Get a personal AI assistant that can work with your apps, coordinate projects, use computers and help you develop software. You can build an entire workflow around it rather than paying for every task separately.

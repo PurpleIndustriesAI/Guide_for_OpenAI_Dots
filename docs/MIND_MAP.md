@@ -208,6 +208,10 @@ See [external reminder walkthrough](EXTERNAL_REMINDERS.md).
 
 Start with [a guide link and goal in your AI chat](AI_GUIDE_BOOTSTRAP.md), then choose the appropriate routine and actual tool.
 
+## Community contributions
+
+[Contribute to the guide](../CONTRIBUTING.md): issue or fork → fictional reproduction → evidence and privacy review → owner approval → merge.
+
 ## Contributors and verification
 
 Opening and latest wording: Orion, OpenAI assistant; exact served model unavailable. Earlier technical body: Original model and exact section author not recorded. Earlier exact authorship could not be established from the available original record. Detailed section attribution is recorded in the [attribution index](SECTION_ATTRIBUTION.json).

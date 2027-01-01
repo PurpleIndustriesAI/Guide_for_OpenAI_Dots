@@ -79,6 +79,10 @@
         {
           "section": "Use this guide directly in your AI chat",
           "writer": "Orion, OpenAI assistant; exact served model unavailable"
+        },
+        {
+          "section": "Help improve this guide",
+          "writer": "OpenAI source assistant; exact served model unavailable"
         }
       ],
       "verification": "Documentation and local fixture checks; no live action implied."
@@ -1865,6 +1869,46 @@
         {
           "scope": "Independent contextual welcome, no-context menu, explicit goal exercise",
           "worker": "Separate Astra style worker",
+          "model": "Exact served model unavailable"
+        }
+      ]
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "opening_writer": "OpenAI source assistant; exact served model unavailable",
+      "body_writer": "OpenAI source assistant; exact served model unavailable",
+      "sections": [
+        {
+          "section": "Choose how to contribute",
+          "writer": "OpenAI source assistant and Orion discussion link revision; exact served model versions unavailable"
+        },
+        {
+          "section": "Make a contribution",
+          "writer": "OpenAI source assistant; exact served model unavailable"
+        },
+        {
+          "section": "Keep public contributions safe",
+          "writer": "OpenAI source assistant; exact served model unavailable"
+        },
+        {
+          "section": "Tell us what actually worked",
+          "writer": "OpenAI source assistant; exact served model unavailable"
+        },
+        {
+          "section": "Instructions for AI contributors",
+          "writer": "OpenAI source assistant; exact served model unavailable"
+        }
+      ],
+      "verification": "Independent source review and Orion final documentation checks, 115 tests; discussions setting verified; owner-controlled branch protection checked separately.",
+      "actual_workers": [
+        {
+          "scope": "Source test suite and changed bytes privacy review",
+          "worker": "Separate independent Astra style reviewer",
+          "model": "Exact served model unavailable"
+        },
+        {
+          "scope": "Discussion configuration and final documentation checks",
+          "worker": "Orion",
           "model": "Exact served model unavailable"
         }
       ]

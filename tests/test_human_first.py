@@ -10,7 +10,7 @@ class HumanFirst(unittest.TestCase):
         rows = {r["path"]: r["status"] for r in audit["pages"]}
         actual = {str(p.relative_to(ROOT)) for p in (ROOT / "docs").glob("*.md")}
         actual |= {str(p.relative_to(ROOT)) for p in (ROOT / "apps").rglob("*.md")}
-        actual |= {"README.md", "SECURITY.md"}
+        actual |= {"README.md", "SECURITY.md", "CONTRIBUTING.md"}
         self.assertEqual(set(rows), actual)
         self.assertEqual(len(rows), len(audit["pages"]))
         self.assertEqual(rows["docs/LIMITATIONS.md"], "human_intro_improved")

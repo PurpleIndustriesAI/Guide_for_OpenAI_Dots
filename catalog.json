@@ -577,6 +577,21 @@
         "contextual_recommendations"
       ],
       "document": "docs/AI_GUIDE_BOOTSTRAP.md"
+    },
+    {
+      "id": "GUIDE44",
+      "category": "Community",
+      "tags": [
+        "contributions",
+        "forks",
+        "pull_requests",
+        "issues",
+        "owner_review",
+        "privacy",
+        "model_attribution",
+        "Qwen4"
+      ],
+      "document": "CONTRIBUTING.md"
     }
   ],
   "scheduling_checked": "2026-12-31",

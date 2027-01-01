@@ -9,7 +9,7 @@ class Attribution(unittest.TestCase):
         entries={x["path"]:x for x in data["pages"]}
         expected={str(p.relative_to(ROOT)) for p in (ROOT/"docs").glob("*.md")}
         expected|={str(p.relative_to(ROOT)) for p in (ROOT/"apps").rglob("*.md")}
-        expected|={"README.md","SECURITY.md"}
+        expected|={"README.md","SECURITY.md","CONTRIBUTING.md"}
         self.assertEqual(set(entries),expected)
         self.assertEqual(len(entries),len(data["pages"]))
         for item in entries.values():
