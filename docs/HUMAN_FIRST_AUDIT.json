@@ -1,5 +1,5 @@
 {
-  "checked_utc": "2027-01-01T06:16:00Z",
+  "checked_utc": "2027-01-01T06:21:00Z",
   "author": "Orion, OpenAI assistant, exact served variant unavailable",
   "purpose": "Human explanation before procedural instructions. Deliberately technical reference files preserve their audience and published release integrity.",
   "pages": [
@@ -61,6 +61,10 @@
     },
     {
       "path": "docs/AUTONOMOUS_APP_REFINEMENT.md",
+      "status": "human_intro_improved"
+    },
+    {
+      "path": "docs/AUTONOMY_AND_APPROVALS.md",
       "status": "human_intro_improved"
     },
     {

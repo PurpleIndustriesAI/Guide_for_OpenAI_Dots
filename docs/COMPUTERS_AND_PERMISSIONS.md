@@ -62,3 +62,5 @@ Phone texting is a limited beta for eligible Pro accounts in the United States, 
 Next: [security](../SECURITY.md), [troubleshooting](TROUBLESHOOTING.md).
 
 For the separate independent companion, read [Dots Access compatibility](DOTS_ACCESS.md). The normal OpenAI Dots computer connection does not require it.
+
+See [manual approval and autonomous work](AUTONOMY_AND_APPROVALS.md) for the difference between asking for task permission, app access, required confirmation and an unwanted restriction.

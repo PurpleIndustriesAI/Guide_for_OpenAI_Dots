@@ -51,6 +51,8 @@ Open the Dot profile or sidebar. On mobile, Customize may contain Behavior and P
 
 For action approvals on desktop or web, check Settings, Personalization, Permissions and Custom rules. On mobile, check Customize and Custom rules where available. These settings change how the Dot handles the actions you describe. App and computer access still need their own permissions. See [Dot controls](https://learn.chatgpt.com/docs/dots/controls).
 
+Read [manual approval and autonomous work](AUTONOMY_AND_APPROVALS.md) to decide which actions you want to review and which routine tasks can run independently.
+
 ## Try these useful Codex projects
 
 Open the desktop app, select Codex, choose a folder for your project and choose This computer for local work. For cloud work, select Cloud and the appropriate environment if available. Describe the job in normal English. Ask for a small working example before expanding it.

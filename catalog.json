@@ -1,6 +1,6 @@
 {
   "edition": "1.3.0",
-  "checked": "2026-12-31",
+  "checked": "2027-01-01",
   "topics": [
     {
       "id": "GUIDE01",
@@ -494,6 +494,21 @@
         "simple_english"
       ],
       "document": "docs/BEGINNER_QUICK_START.md"
+    },
+    {
+      "id": "GUIDE39",
+      "category": "Access",
+      "tags": [
+        "autonomy",
+        "approvals",
+        "guardrails",
+        "beginner",
+        "permissions",
+        "safety",
+        "automation",
+        "antifeatures"
+      ],
+      "document": "docs/AUTONOMY_AND_APPROVALS.md"
     }
   ],
   "scheduling_checked": "2026-12-31",

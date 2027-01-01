@@ -69,3 +69,128 @@ See [candid product evaluation](Product_Evaluation.md) for the owner reported ex
 * [External reminders](EXTERNAL_REMINDERS.md): GUIDE37, human routes, deterministic simulation, provider authority and separate destination receipt.
 
 * [Beginner quick start](BEGINNER_QUICK_START.md): plain explanations, actual desktop and Computer Use setup, Codex examples and connected computer access.
+
+* [Manual approval and autonomous work](AUTONOMY_AND_APPROVALS.md): compare review, scoped autonomy, real guardrails and unwanted behavior.
+
+## Complete categorized guide index
+
+Each row has its stable ID and tags. The [machine catalog](../catalog.json) contains the same records.
+
+### Access
+
+| ID | Guide | Tags |
+| --- | --- | --- |
+| GUIDE16 | [Computers, apps and permissions](COMPUTERS_AND_PERMISSIONS.md) | computer, plugins, auth, privacy, desktop_app, website, mobile, device_acceptance |
+| GUIDE39 | [Manual approval and autonomous work](AUTONOMY_AND_APPROVALS.md) | autonomy, approvals, guardrails, beginner, permissions, safety, automation, antifeatures |
+
+### Applications
+
+| ID | Guide | Tags |
+| --- | --- | --- |
+| GUIDE11 | [Local scheduled task manager](../apps/local_schedule_manager/README.md) | schedule, receipts, privacy, standalone |
+| GUIDE20 | [Dots Access compatibility and updates](DOTS_ACCESS.md) | access, compatibility, distribution, release, verification |
+
+### Automation
+
+| ID | Guide | Tags |
+| --- | --- | --- |
+| GUIDE34 | [Dot cloud browser and local desktop automation](CLOUD_BROWSER_LOCAL_AUTOMATION.md) | cloud_browser, local_desktop, passwords, authentication, permissions, route, verification |
+
+### Costs
+
+| ID | Guide | Tags |
+| --- | --- | --- |
+| GUIDE01 | [Cost minimization and current usage](COST_MINIMIZATION.md) | dots, pricing, usage, skydive |
+
+### Delivery
+
+| ID | Guide | Tags |
+| --- | --- | --- |
+| GUIDE02 | [The Dot developer workflow and recursive improvement](WORKFLOW.md) | github, astra, codex, review, onboarding, github_plugin, computer_use, native_install, local_model, savings, recursive_improvement, receipt, agent_instructions, worked_example, qa_fixture, handoff, recovery, terminal_receipt, analytics, desktop_app, website, mobile, device_acceptance |
+
+### Development
+
+| ID | Guide | Tags |
+| --- | --- | --- |
+| GUIDE17 | [Developer playbook](DEVELOPER_PLAYBOOK.md) | github, codex, review, Qwen4 |
+| GUIDE22 | [Avoid unrequested restrictions and disclose material limitations](LIMITATIONS.md) | limitations, antifeatures, accessibility, acceptance, privacy, Qwen4, unrequested_addition, scope_review, provenance, approval, source_locator, development_impact |
+| GUIDE28 | [Voice guided live app refinement](VOICE_GUIDED_APP_REFINEMENT.md) | voice, live_feedback, recursive_harness_improvement, cost, acceptance |
+| GUIDE29 | [Autonomous app refinement](AUTONOMOUS_APP_REFINEMENT.md) | autonomy, deterministic_oracle, qwen, recursive_harness_improvement, cost, acceptance |
+| GUIDE31 | [Email composition field placement repair](EMAIL_COMPOSITION_FIELD_REPAIR.md) | email, field_placement, draft_only, computer_use, recursive_harness_improvement, acceptance, cost |
+| GUIDE33 | [Git management and a versioned knowledge store](GIT_KNOWLEDGE_STORE.md) | git, github, origin, privacy, knowledge_store, wiki, pstack, verification |
+| GUIDE36 | [Project instruction packs and agent scaffolding](PROJECT_INSTRUCTION_PACKS.md) | instructions, agent_scaffolding, pstack, git, qwen, context, maintenance |
+
+### Everyday
+
+| ID | Guide | Tags |
+| --- | --- | --- |
+| GUIDE15 | [Everyday workflows](EVERYDAY_WORKFLOWS.md) | calendar, email, documents, reminders |
+
+### Getting started
+
+| ID | Guide | Tags |
+| --- | --- | --- |
+| GUIDE14 | [Getting started](GETTING_STARTED.md) | setup, availability, activity, desktop_app, website, mobile, device_acceptance |
+| GUIDE21 | [Offline setup companion](SETUP_RELEASE.md) | offline, setup, cross_platform, human, agent, release |
+| GUIDE38 | [Start with ChatGPT, Dots and Codex](BEGINNER_QUICK_START.md) | beginner, desktop, computer_use, codex, automation, email, discord, simple_english |
+
+### Knowledge
+
+| ID | Guide | Tags |
+| --- | --- | --- |
+| GUIDE09 | [Knowledge index](LLM_WIKI.md) | wiki, index, source |
+| GUIDE10 | [Delivery and scheduling map](MIND_MAP.md) | map, workflow, acceptance |
+| GUIDE19 | [Source register](SOURCES.md) | primary_sources, dates, verification |
+
+### Measurement
+
+| ID | Guide | Tags |
+| --- | --- | --- |
+| GUIDE06 | [Measure cost per verified outcome](MEASUREMENT.md) | benchmarks, cost, worksheet |
+| GUIDE26 | [Measured Dot, Codex and Classic ChatGPT usage](USAGE_BENCHMARK.md) | usage, benchmark, dots, codex, classic_chatgpt, astra, recursive_improvement, cost, timing |
+| GUIDE27 | [Recursive Harness Improvement with the Automation Bot Program](AUTOMATION_BOT_CASE_STUDY.md) | recursive_harness_improvement, automation_bot, qwen, qualification, actual_receipts, recursive_improvement, native_acceptance, measurement |
+| GUIDE30 | [YouTube playback acceptance battery](YOUTUBE_ACCEPTANCE_BATTERY.md) | youtube, computer_use, fixture, native_acceptance, cost |
+
+### Operations
+
+| ID | Guide | Tags |
+| --- | --- | --- |
+| GUIDE05 | [Job board and ledger](JOB_BOARD.md) | job_board, ledger |
+| GUIDE08 | [Productive scheduled work and receipts](SCHEDULING.md) | scheduling, receipts, deduplication, budget, Qwen4 |
+| GUIDE12 | [Private project calendar view](PROJECT_CALENDAR.md) | calendar, agenda, privacy, receipts |
+| GUIDE13 | [Long request continuity and recurring reconciliation](REQUEST_CONTINUITY.md) | intake, continuity, job_board, attribution, receipts, Qwen4 |
+| GUIDE23 | [Context continuity and blocker first reporting](CONTEXT_CONTINUITY.md) | context, compaction, job_board, receipts, blockers, memory, Qwen4 |
+| GUIDE37 | [External reminders and a local reminder plugin skeleton](EXTERNAL_REMINDERS.md) | reminders, scheduling, plugin, local_simulation, receipts, Qwen4 |
+
+### Prompts
+
+| ID | Guide | Tags |
+| --- | --- | --- |
+| GUIDE04 | [Copyable prompts](PROMPTS.md) | instructions, coordination |
+
+### Reliability
+
+| ID | Guide | Tags |
+| --- | --- | --- |
+| GUIDE03 | [Reliable handoffs and acceptance](RELIABILITY.md) | acceptance, rollback, receipts |
+| GUIDE25 | [A candid evaluation of Dots](Product_Evaluation.md) | product_evaluation, orchestration, context, receipts, Qwen4, security |
+
+### Security
+
+| ID | Guide | Tags |
+| --- | --- | --- |
+| GUIDE07 | [Security and privacy](../SECURITY.md) | privacy, permissions |
+| GUIDE24 | [Central verified private profile](VERIFIED_PROFILE.md) | profile, private_records, provenance, verification, conflict, privacy, Qwen4 |
+| GUIDE32 | [OpenAI Daybreak Trusted Access for defensive cybersecurity](DAYBREAK_TRUSTED_ACCESS.md) | daybreak, cybersecurity, trusted_access, blue, red, defensive_review, security_keys, model_access, costs |
+
+### Support
+
+| ID | Guide | Tags |
+| --- | --- | --- |
+| GUIDE18 | [Troubleshooting](TROUBLESHOOTING.md) | troubleshooting, receipt, recovery |
+
+### Writing and advocacy
+
+| ID | Guide | Tags |
+| --- | --- | --- |
+| GUIDE35 | [AI prose and user advocacy](AI_PROSE_USER_ADVOCACY.md) | ai_prose, user_advocacy, privacy, punctuation, cost, acceptance |

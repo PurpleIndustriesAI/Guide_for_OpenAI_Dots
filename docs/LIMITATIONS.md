@@ -18,6 +18,8 @@ If your app behaves differently than you requested, ask your Dot:
 
 You should get a clear comparison of what you asked for and what the current app actually does, with prominent labels beside any significant unexpected behavior.
 
+See [manual approvals and autonomous work](AUTONOMY_AND_APPROVALS.md) for everyday examples of repeated approval questions, actual safety requirements and unwanted product restrictions.
+
 ## Instructions for the agent
 
 Use the requested outcome and agreed acceptance criteria as the design target. Do not quietly add restrictions, disabled controls, forced workflows or hidden prerequisites that the user did not request. A legitimate boundary for safety, privacy, security, authorization or real compatibility is not itself a defect and must not be removed to improve a completion score.

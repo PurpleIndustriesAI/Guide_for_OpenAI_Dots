@@ -78,3 +78,7 @@ January 1, 2027 UTC: [tasks and memory](https://learn.chatgpt.com/docs/dots/task
 ## Beginner and plain language references
 
 January 1, 2027 UTC: [ASD Simplified Technical English](https://www.asd-ste100.org/), [Computer Use](https://learn.chatgpt.com/docs/computer-use), [Dot computer setup](https://learn.chatgpt.com/docs/dots/computers-and-apps), [Dot controls](https://learn.chatgpt.com/docs/dots/controls), [Codex environments](https://learn.chatgpt.com/docs/environments/modes) and [cloud environments](https://learn.chatgpt.com/docs/environments/cloud-environments). The guide uses plain language inspired by the standard; formal conformity was not audited.
+
+## Approval and autonomy references
+
+January 1, 2027 UTC: [Dot controls](https://learn.chatgpt.com/docs/dots/controls), [Computer Use](https://learn.chatgpt.com/docs/computer-use) and [Dot connections](https://learn.chatgpt.com/docs/dots/computers-and-apps). The guide compares actual documented control types, owner reported interruption examples and scoped autonomous workflows; no measured approval frequency.

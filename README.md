@@ -10,6 +10,19 @@ Review the saved task and the first result. Once it works, add another responsib
 
 Most guides begin with an explanation for people and practical examples. Detailed instructions for Dots, coding agents and smaller models follow. See the [reading order audit](docs/HUMAN_FIRST_AUDIT.json) for the guide maintenance standard.
 
+## Table of contents
+
+| Topic | Start here |
+| --- | --- |
+| New to AI | [Website or desktop app](#website-or-desktop-app), [beginner quick start](docs/BEGINNER_QUICK_START.md), [connect computers and apps](docs/COMPUTERS_AND_PERMISSIONS.md) |
+| Give AI more independence | [Manual approval versus autonomy](docs/AUTONOMY_AND_APPROVALS.md), [reminders and scheduling](docs/EXTERNAL_REMINDERS.md), [job board](docs/JOB_BOARD.md) |
+| Build and improve software | [Repeated tests and improvement](#make-your-ai-and-software-better-through-repeated-tests-recursive-harness-improvement), [full workflow](docs/WORKFLOW.md), [Git management](docs/GIT_KNOWLEDGE_STORE.md) |
+| Practical examples | [Voice and autonomous development](#voice-guided-and-autonomous-development-use-cases), [everyday tasks](docs/EVERYDAY_WORKFLOWS.md) |
+| Cost and usage | [Save usage](#save-usage-and-improve-your-software-recursively), [measured comparison](docs/USAGE_BENCHMARK.md) |
+| Problems and security | [Unrequested restrictions](docs/LIMITATIONS.md), [honest product evaluation](#an-honest-view-of-dots), [troubleshooting](docs/TROUBLESHOOTING.md), [Daybreak](docs/DAYBREAK_TRUSTED_ACCESS.md) |
+| Writing and instructions | [AI prose](docs/AI_PROSE_USER_ADVOCACY.md), [project instruction packs](docs/PROJECT_INSTRUCTION_PACKS.md), [copyable prompts](docs/PROMPTS.md) |
+| All guide pages | [Full categorized index](docs/LLM_WIKI.md), [mind map](docs/MIND_MAP.md), [machine readable tags and catalog](catalog.json) |
+
 ## Website or desktop app?
 
 **Install the ChatGPT desktop app if you want the AI to use apps on your computer, edit files on it, write programs or test and repair software on that computer.** The website alone cannot control your computer's screen.
@@ -58,6 +71,10 @@ This walkthrough covers a brand new account, connecting GitHub, using Computer U
 | Test actual behavior, retain failure evidence and repeat | The Dot with supported computer use |
 
 Direct Dot work does not currently reduce the shared ChatGPT and Codex allowance. Separate ChatGPT or Codex tasks initiated by the Dot do count. Local models and other services have their own resources and costs. Track the actual route and compare equivalent completed work rather than assuming every swarm is free. This is why the method can conserve shared usage and reduce rework; the amount must be measured rather than promised. [Actual paired usage and recursive improvement benchmark](docs/USAGE_BENCHMARK.md) records correct outputs, visible meter changes, elapsed times and limitations. [Official usage terms](https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-shared-usage-limits).
+
+## Manual approvals or autonomous work?
+
+You can start by reviewing everything, then let the Dot handle routine work independently within a clear task you authorize. Some app, account or system actions still need your approval. [Manual approval and autonomous work](docs/AUTONOMY_AND_APPROVALS.md) explains the settings, common interruptions, possible mistakes and how to make a routine reliable without giving it unlimited access.
 
 ## Audit unrequested additions and material limits
 
