@@ -29,6 +29,14 @@ Original guide: independent reference, not an affiliated product or installer. R
 
 Model attribution: retain verified actual model/revision per reported job, mark unknown if missing. Public examples remain fictional. A source guide or local test is not a live scheduler, installed app or verified operation.
 
+## Table of contents
+
+* [Start and verify](#start-and-verify)
+* [Offline setup companion](#offline-setup-companion)
+* [App refinement use cases](#app-refinement-use-cases)
+* [Complete categorized guide index](#complete-categorized-guide-index)
+* [Contributors and verification](#contributors-and-verification)
+
 ## Start and verify
 
 * [Getting started](GETTING_STARTED.md): account eligibility, website or desktop app choice, target setup, Android and iOS coordination and first harmless read.
@@ -48,7 +56,7 @@ Model attribution: retain verified actual model/revision per reported job, mark 
 
 * [Verified private profile](VERIFIED_PROFILE.md): local owner controlled source of truth, field evidence and dates, conflict custody, narrow authorized lookup, data separation and public source audit.
 
-See [candid product evaluation](Product_Evaluation.md) for the owner reported experience, documented product constraints, evidence based improvement and [orchestration diagram](Orchestration.svg).
+See [candid product evaluation](Product_Evaluation.md) for my experience using Dots, documented product constraints, evidence based improvement and [orchestration diagram](Orchestration.svg).
 
 ## App refinement use cases
 

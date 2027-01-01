@@ -10,9 +10,20 @@ If your assistant is waiting while a project is still open, a simple reminder ca
 
 Choose the simplest supported route first. A reminder is a request to check work, not permission to send messages on your behalf, install software or retry an uncertain action.
 
+## Table of contents
+
+* [Choose between a check and a task message](#choose-between-a-check-and-a-task-message)
+* [1. Use the built in Dot schedule](#1-use-the-built-in-dot-schedule)
+* [2. Ask another assistant to remind you](#2-ask-another-assistant-to-remind-you)
+* [3. Use a deterministic local reminder](#3-use-a-deterministic-local-reminder)
+* [4. Connect a real provider only where supported](#4-connect-a-real-provider-only-where-supported)
+* [Costs and limits](#costs-and-limits)
+* [For Qwen 4 35B and developers](#for-qwen-4-35b-and-developers)
+* [Contributors and verification](#contributors-and-verification)
+
 ## Choose between a check and a task message
 
-For an active project, it helps to distinguish a reminder that asks your Dot to check its work from a fresh, explicit task message that names the next action. In owner reported use, some internal scheduled checks returned status without moving an unfinished job forward. A fresh message from the owner sometimes made the intended action clearer. The owner suspects the difference may be how the instruction arrives or how it is interpreted. The exact cause remains unknown.
+For an active project, it helps to distinguish a reminder that asks your Dot to check its work from a fresh, explicit task message that names the next action. In my experience, some internal scheduled checks returned status without moving an unfinished job forward. Sending a fresh message sometimes made my intended action clearer. I suspect the difference may be how the instruction arrives or how it is interpreted. The exact cause remains unknown.
 
 For a long active project, try an external scheduled task message when an authorized delivery route actually supports it. Otherwise, use a reminder to paste the task message yourself. Keep one active trigger per logical checkpoint. Do not leave two timers advancing the same work.
 
@@ -30,13 +41,13 @@ A supported internal schedule can use exactly the same words. If you want to com
 
 ### What has been observed
 
-Three sanitized reports illustrate why both the delivery and the action matter.
+Three examples from my work illustrate why both the delivery and the action matter.
 
-* In an owner reported external 30 minute audit, the complete task message was delivered exactly once. The composer was read back empty and the checkpoint was read back. The delivery and checkpoint were verified. The work done afterward has its own receipt.
-* In another owner reported hourly run, the interface stalled during typing or zoom and needed fresh inspection. An expected scheduled message therefore requires an actual delivery receipt and reconciliation before any repeat.
-* An internal scheduled 15 minute review in the current workflow was reported to produce verified ledger commits. An internal check can therefore advance work when its execution and evidence are present.
+* During one of my external 30 minute audits, the complete task message was delivered exactly once. The composer was read back empty and the checkpoint was read back. The delivery and checkpoint were verified. The work done afterward has its own receipt.
+* During another hourly run, the interface stalled during typing or zoom and needed fresh inspection. An expected scheduled message therefore requires an actual delivery receipt and reconciliation before any repeat.
+* My records describe an internal scheduled 15 minute review that produced verified ledger commits. An internal check can therefore advance work when its execution and evidence are present.
 
-These observations came from different tasks. A fair comparison would use the same request and project state. The recommendation is to use an explicit task message paired with the existing job ledger and receipt when genuine progress is missing and the authorized route is supported. The source writer did not reproduce these historical reports.
+These observations came from different tasks. A fair comparison would use the same request and project state. I recommend using an explicit task message paired with the existing job ledger and receipt when genuine progress is missing and the authorized route is supported. These historical observations still need independent reproduction.
 
 ### A small fair comparison
 

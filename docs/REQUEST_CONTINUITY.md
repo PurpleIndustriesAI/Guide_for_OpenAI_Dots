@@ -8,7 +8,15 @@ status: documentation
 
 A long message can contain several jobs and decisions. If the Dot works on only the last sentence, important requests may get lost. This workflow turns what you said into a checklist that the Dot can review again whenever it returns to the project.
 
-Author: Astra, OpenAI assistant; exact served model revision unavailable. Written and checked 2026-12-31 UTC. Documentation pattern only.
+Written and checked 2026-12-31 UTC. Documentation pattern only.
+
+## Table of contents
+
+* [Intake and continuity](#intake-and-continuity)
+* [Reconcile during active work](#reconcile-during-active-work)
+* [Agent first index](#agent-first-index)
+* [Qwen 4 35B implementation guidance](#qwen-4-35b-implementation-guidance)
+* [Contributors and verification](#contributors-and-verification)
 
 ## Intake and continuity
 
@@ -69,3 +77,5 @@ Validate fields before using them. Resolve stable job and attempt identity, requ
 ## Contributors and verification
 
 Opening and latest wording: Orion, OpenAI assistant; exact served model unavailable. Earlier technical body: Astra source worker; exact served model unavailable. Detailed section attribution is recorded in the [attribution index](SECTION_ATTRIBUTION.json).
+
+Writing credit: Astra, OpenAI assistant; exact served model revision unavailable. See [the section attribution record](SECTION_ATTRIBUTION.json).

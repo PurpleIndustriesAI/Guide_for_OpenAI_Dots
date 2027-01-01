@@ -8,7 +8,18 @@ status: documentation
 
 A reminder helps you return to an unfinished project at the right time. For example, ask your Dot to check one active job each hour and tell you when there is a new result. Start with the built in schedule, or follow the [external reminder walkthrough](EXTERNAL_REMINDERS.md) for another assistant or a small local program.
 
-Author: Astra style source contributor, exact served model unavailable. Source and documentation review only. No actual schedule, worker dispatch, account setting, device control or usage measurement is created by this guide.
+Source and documentation review only. No actual schedule, worker dispatch, account setting, device control or usage measurement is created by this guide.
+
+## Table of contents
+
+* [What the product supports](#what-the-product-supports)
+* [Configure and verify one schedule](#configure-and-verify-one-schedule)
+* [When a check does not advance the project](#when-a-check-does-not-advance-the-project)
+* [Keep the ledger distinct from notifications](#keep-the-ledger-distinct-from-notifications)
+* [Bounded recursive improvement](#bounded-recursive-improvement)
+* [Optional standalone scheduling interface](#optional-standalone-scheduling-interface)
+* [Qwen 4 35B instructions](#qwen-4-35b-instructions)
+* [Contributors and verification](#contributors-and-verification)
 
 ## What the product supports
 
@@ -41,7 +52,7 @@ Official product references (reviewed December 31, 2026):
 
 ## When a check does not advance the project
 
-An internal scheduled check can finish without a new milestone. In owner reported experience this sometimes happened even while an independent step was ready. Rather than adding more timers, first make the intended next action explicit and inspect the original attempt. Ask the assistant to advance one ready authorized step and verify its result.
+An internal scheduled check can finish without a new milestone. I have seen this happen even while an independent step was ready. First make the intended next action explicit and inspect the original attempt before adding timers. Ask the assistant to advance one ready authorized step and verify its result.
 
 For longer active projects, an external scheduler may prepare or deliver the same explicit task message, when the destination and sender have a supported authorized route. Test a single occurrence before enabling it. If direct delivery is unavailable, use a manual reminder and paste the task yourself. See the [external reminder comparison](EXTERNAL_REMINDERS.md#a-small-fair-comparison). The observation does not establish an internal parser difference or universal superiority of external messages.
 
@@ -92,3 +103,5 @@ Use [request continuity](REQUEST_CONTINUITY.md) for incoming request reconciliat
 ## Contributors and verification
 
 Opening and latest wording: Orion, OpenAI assistant; exact served model unavailable. Earlier technical body: Astra source worker; exact served model unavailable. Detailed section attribution is recorded in the [attribution index](SECTION_ATTRIBUTION.json).
+
+Writing credit: Astra style source contributor, exact served model unavailable. See [the section attribution record](SECTION_ATTRIBUTION.json).

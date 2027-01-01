@@ -22,6 +22,14 @@ A dispatch receipt, scheduled check or worker message is not proof of completion
 | Repeated unchanged status | Track check time separately from meaningful progress; escalate once with evidence and a next decision. |
 | Regression detected | Preserve evidence and restore the approved prior version using the agreed rollback, then retest. |
 
+## Table of contents
+
+* [Acceptance ladder](#acceptance-ladder)
+* [Verification checklist](#verification-checklist)
+* [Synthetic regression cases](#synthetic-regression-cases)
+* [Publication, installation and verification](#publication-installation-and-verification)
+* [Contributors and verification](#contributors-and-verification)
+
 ## Acceptance ladder
 
 Ready → Dispatched → Acknowledged → Running → Candidate → Reviewed → Published → Installed where applicable → Verified. For local or unpublished deliverables, record which stages do not apply rather than inventing them. A job may also be Held, Failed or Unknown. Track notification delivery independently of job state. Claim only stages supported by fresh evidence.

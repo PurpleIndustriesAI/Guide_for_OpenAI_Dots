@@ -11,6 +11,14 @@ You do not need to know what job title to search for before talking to your Dot.
 
 This can be an easier starting point than repeatedly filling out online forms. The goal is a confirmed profile you can reuse and improve as you learn more about your options.
 
+## Table of contents
+
+* [Start the conversation](#start-the-conversation)
+* [Turn the conversation into something useful](#turn-the-conversation-into-something-useful)
+* [Why this method is worth trying](#why-this-method-is-worth-trying)
+* [Instructions for the AI](#instructions-for-the-ai)
+* [Contributors and verification](#contributors-and-verification)
+
 ## Start the conversation
 
 Ask your Dot to work through one question at a time. For example:

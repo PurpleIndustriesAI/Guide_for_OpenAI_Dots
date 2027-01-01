@@ -12,6 +12,22 @@ When a question matters, ask your AI to show where its answer comes from and how
 
 Topic GUIDE47. Category: research and decision making. Tags: deep_research, primary_sources, github, evidence, model_routing, independent_review, validation. Public guide source author: OpenAI source assistant, exact served model revision unavailable. References checked January 1, 2027 UTC. The workflow is an independent recommendation; the product features are described by their official documentation.
 
+## Table of contents
+
+* [Start with a question you can answer](#start-with-a-question-you-can-answer)
+* [Choose the right research route](#choose-the-right-research-route)
+* [Find authoritative sources](#find-authoritative-sources)
+* [Search GitHub effectively](#search-github-effectively)
+* [Use the GitHub CLI when it is available](#use-the-github-cli-when-it-is-available)
+* [Verify a small real result before adopting a dependency](#verify-a-small-real-result-before-adopting-a-dependency)
+* [Evaluate dates, conflicting evidence and confidence](#evaluate-dates-conflicting-evidence-and-confidence)
+* [Choose a model and ask for help when needed](#choose-a-model-and-ask-for-help-when-needed)
+* [Use several researchers when it saves time](#use-several-researchers-when-it-saves-time)
+* [Copyable research brief for a person](#copyable-research-brief-for-a-person)
+* [Machine instructions for a research worker](#machine-instructions-for-a-research-worker)
+* [Acceptance checklist](#acceptance-checklist)
+* [Contributors and verification](#contributors-and-verification)
+
 ## Start with a question you can answer
 
 1. State the decision in one sentence. For example, can an existing Python library enforce the data format your project needs?

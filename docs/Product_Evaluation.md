@@ -12,9 +12,17 @@ Dots can help you look after projects rather than just answer one question at a 
 
 ![The Dot coordinates the improvement loop: user goal, live tests, Codex source diagnosis, Astra GitHub patch, Codex installation, live retest and repeat](Orchestration.svg)
 
+## Table of contents
+
+* [Where Dots works well, and where it needs work](#where-dots-works-well-and-where-it-needs-work)
+* [Context and usage](#context-and-usage)
+* [A repeatable improvement loop](#a-repeatable-improvement-loop)
+* [Instructions for AI agents](#instructions-for-ai-agents)
+* [Contributors and verification](#contributors-and-verification)
+
 ## Where Dots works well, and where it needs work
 
-Dots is useful because it can take responsibility for research, preparation and follow through, including work that continues between messages. In repeated owner reported use, however, long conversations have lost important context, task coordination has been uneven, and replies have sometimes sounded mechanical. These are experience reports, not measured product wide failure rates or a published context capacity.
+Dots is useful because it can take responsibility for research, preparation and follow through, including work that continues between messages. In my experience, long conversations have lost important context, task coordination has been uneven, and replies have sometimes sounded mechanical. These are my observations. Product wide failure rates and context capacity remain unmeasured here.
 
 The best replies tell you what happened and what you need to do next. Generic warnings and repeated explanations can make a simple task feel much harder than it is. Some actions need your permission, especially when they involve account security or another person. Necessary approval steps should be easy to understand.
 

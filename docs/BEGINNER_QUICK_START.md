@@ -9,6 +9,18 @@ status: documented_workflow
 
 You do not need to know how to program to use these tools. Start with a task you do often. You can ask for help with a document, a spreadsheet, a website or a small app. Once the basic task works, ask the AI to improve it.
 
+## Table of contents
+
+* [Which tool do I use?](#which-tool-do-i-use)
+* [Connect your computer to your Dot](#connect-your-computer-to-your-dot)
+* [Enable Computer Use on the desktop](#enable-computer-use-on-the-desktop)
+* [Adjust how your Dot works](#adjust-how-your-dot-works)
+* [Try these useful Codex projects](#try-these-useful-codex-projects)
+* [Ask the Dot to manage the improvement loop](#ask-the-dot-to-manage-the-improvement-loop)
+* [Words you may see later in the guide](#words-you-may-see-later-in-the-guide)
+* [For the AI helping a beginner](#for-the-ai-helping-a-beginner)
+* [Contributors and verification](#contributors-and-verification)
+
 ## Which tool do I use?
 
 | Tool | What it means | Example |

@@ -12,6 +12,15 @@ If you are paying for ChatGPT, you want to know which kinds of AI work consume y
 
 Verified against the official documentation on December 31, 2026. Product terms can change.
 
+## Table of contents
+
+* [Direct Dot work and the shared allowance](#direct-dot-work-and-the-shared-allowance)
+* [Current plan prices (USD)](#current-plan-prices-usd)
+* [GPT 6.3 Astra Persistent mode](#gpt-63-astra-persistent-mode)
+* [Skydive and speed scaling](#skydive-and-speed-scaling)
+* [Official references](#official-references)
+* [Contributors and verification](#contributors-and-verification)
+
 ## Direct Dot work and the shared allowance
 
 For the documented shared allowance on Plus, Pro and Business, OpenAI currently excludes work a Dot performs itself. A separate ChatGPT or Codex task initiated by a Dot does count. Direct supported computer use belongs in the first category only when the Dot itself completes the work. The official setup guide explains that local computer work may run in separate Work or Codex tasks; classify those tasks separately. If a session launches another product or service, classify the actual execution route rather than assuming it is exempt.

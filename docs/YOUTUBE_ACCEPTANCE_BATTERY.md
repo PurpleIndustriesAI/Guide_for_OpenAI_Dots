@@ -12,11 +12,21 @@ You can test whether your AI understands a media player by comparing what it see
 
 Official product sources and player documentation checked January 1, 2027 at 05:41 UTC. Recheck availability, account, app version, selected target and permissions before execution.
 
+## Table of contents
+
+* [Immediate user prompt](#immediate-user-prompt)
+* [Setup and route](#setup-and-route)
+* [Artist video identity and human validation](#artist-video-identity-and-human-validation)
+* [Exact test sequence](#exact-test-sequence)
+* [Qwen instructions](#qwen-instructions)
+* [Products, models and cost](#products-models-and-cost)
+* [Contributors and verification](#contributors-and-verification)
+
 ## Immediate user prompt
 
 > Qualify the automation bot for player read, Play and Pause using a fictional local fixture first. Test the approved browser tab only when I authorize it. Report exact expected and observed player states and do not replay an uncertain effect.
 
-Owner role: choose the harmless fixture, authorized player and allowed actions. Expected result: every requested test has a state receipt, wrong targets remain unchanged and unsupported effects are held.
+Your role: choose the harmless fixture, authorized player and allowed actions. Expected result: every requested test has a state receipt, wrong targets remain unchanged and unsupported effects are held.
 
 ## Setup and route
 

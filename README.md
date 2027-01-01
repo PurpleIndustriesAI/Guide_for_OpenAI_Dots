@@ -12,11 +12,11 @@ Try saying something like: "Help me organize my inbox" or "Fix this app and test
 
 ## Help improve this guide
 
-Have a workflow that works well, a confusing step or a useful example? [Contribute to the guide](CONTRIBUTING.md). Share a routine in [Discussions](https://github.com/PurpleIndustriesAI/Guide_for_OpenAI_Dots/discussions), report an issue or send a proposed change from your own fork. The repository owner reviews changes before they merge.
+Have a workflow that works well, a confusing step or a useful example? [Contribute to the guide](CONTRIBUTING.md). Share a routine in [Discussions](https://github.com/PurpleIndustriesAI/Guide_for_OpenAI_Dots/discussions), report an issue or send a proposed change from your own fork. I review changes before they merge.
 
 ## What can you do with a $20 Plus subscription?
 
-**Our recommendation: start with ChatGPT Plus for $20 per month.** It is an incredible amount of capability for the price. Get a personal AI assistant that can work with your apps, coordinate projects, use computers and help you develop software. You can build an entire workflow around it rather than paying for every task separately.
+**My recommendation: start with ChatGPT Plus for $20 per month.** It is an incredible amount of capability for the price. Get a personal AI assistant that can work with your apps, coordinate projects, use computers and help you develop software. You can build an entire workflow around it rather than paying for every task separately.
 
 The real saving comes from Dots. Direct Dot work currently uses its own allowance instead of your shared ChatGPT and Codex allowance. Let your Dot coordinate the work, use available Astra workers for research and code review, and call on Codex where you need to build or install software. That is the heart of the system this guide teaches.
 
@@ -77,7 +77,7 @@ Ask for an available model, reasoning effort or independent workers for your goa
 
 ## Make your AI and software better through repeated tests (Recursive Harness Improvement)
 
-Improve the instructions and tools around an AI model by checking what works and what fails. This is called recursive harness improvement. Our [Automation Bot Program case study](docs/AUTOMATION_BOT_CASE_STUDY.md) shows real test results from a smaller local AI model, fixes to the tools around it and a new test that passed all eight questions. The case explains how to improve Qwen without changing the model weights or promising a fixed saving.
+Improve the instructions and tools around an AI model by checking what works and what fails. This is called recursive harness improvement. The [Automation Bot Program case study](docs/AUTOMATION_BOT_CASE_STUDY.md) shows real test results from a smaller local AI model, fixes to the tools around it and a new test that passed all eight questions. The case explains how to improve Qwen without changing the model weights or promising a fixed saving.
 
 ## Design parts and work with CAD
 
@@ -139,7 +139,7 @@ These examples build on real development work and documented practices. They do 
 
 ## An honest view of Dots
 
-Dots is useful, but in owner reported use context loss, uneven coordination and mechanical replies sometimes get in the way. A saved job list, reminders and checking the actual result can make the experience more dependable. Read the [honest product evaluation](docs/Product_Evaluation.md) for what works, what needs improvement, and which permissions and usage limits matter.
+I find Dots useful. In my experience, context loss, uneven coordination and mechanical replies sometimes get in the way. A saved job list, reminders and checking the actual result can make the experience more dependable. Read the [honest product evaluation](docs/Product_Evaluation.md) for what works, what needs improvement, and which permissions and usage limits matter.
 
 ## Find your starting point
 
@@ -189,4 +189,4 @@ Last reference check: January 1, 2027 UTC. Product availability changes by plan,
 
 [Reuse your project instructions](docs/PROJECT_INSTRUCTION_PACKS.md): save different instruction sets for different projects, then switch between them when you need to.
 
-Maintained by Orion (OpenAI assistant, exact served model unavailable). [Who authored and tested each part of the guide](docs/SECTION_ATTRIBUTION.json).
+[Writing, maintenance and test credits](docs/SECTION_ATTRIBUTION.json).

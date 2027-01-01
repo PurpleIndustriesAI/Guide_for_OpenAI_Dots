@@ -12,6 +12,18 @@ Think of your AI as a team. You can ask one assistant to handle everyday tasks, 
 
 You can request a particular model, such as GPT 6.3 Astra, a reasoning level such as Ultra, or several agents working together. Your available choices appear in the model picker or worker settings. If your requested option is missing, your Dot can explain the alternatives. You can request the model and effort in voice or text when you give it a job.
 
+## Table of contents
+
+* [Which model should I choose?](#which-model-should-i-choose)
+* [Save your preferred model for each kind of work](#save-your-preferred-model-for-each-kind-of-work)
+* [A simple job does not need a large team](#a-simple-job-does-not-need-a-large-team)
+* [Change the actual model or effort](#change-the-actual-model-or-effort)
+* [When your AI needs a stronger model](#when-your-ai-needs-a-stronger-model)
+* [Let a small swarm solve a problem](#let-a-small-swarm-solve-a-problem)
+* [Improve a smaller model carefully](#improve-a-smaller-model-carefully)
+* [What will the work use?](#what-will-the-work-use)
+* [Instructions for the coordinating AI](#instructions-for-the-coordinating-ai)
+
 ## Which model should I choose?
 
 Start with the lightest setting that gets a good result. Increase effort when a harder problem needs more time or a separate reviewer.

@@ -10,13 +10,13 @@ class PreferencesAndTaskMessages(unittest.TestCase):
             self.assertIn(v,s)
     def test_actual_delivery_and_one_trigger(self):
         s=(ROOT/'docs/EXTERNAL_REMINDERS.md').read_text()
-        for v in ('owner reported use','The exact cause remains unknown','occurrence CHECK01','one active trigger per logical checkpoint','exact destination receipt','actual work receipts separately','not establish that a Dot received','Only local simulation evidence'):
+        for v in ('In my experience','The exact cause remains unknown','occurrence CHECK01','one active trigger per logical checkpoint','exact destination receipt','actual work receipts separately','not establish that a Dot received','Only local simulation evidence'):
             self.assertIn(v,s)
         self.assertIn('explicitly supports that authorized sending operation',s)
         self.assertIn('requires the address that owns the Dot',s)
     def test_observed_reports_remain_distinct(self):
         s=(ROOT/'docs/EXTERNAL_REMINDERS.md').read_text()
-        for v in ('delivered exactly once','composer was read back empty','stalled during typing or zoom','internal scheduled 15 minute review','A fair comparison would use the same request and project state','did not reproduce these historical reports'):
+        for v in ('delivered exactly once','composer was read back empty','stalled during typing or zoom','internal scheduled 15 minute review','A fair comparison would use the same request and project state','These historical observations still need independent reproduction'):
             self.assertIn(v,s)
     def test_matched_comparison_is_proposed(self):
         s=(ROOT/'docs/EXTERNAL_REMINDERS.md').read_text()

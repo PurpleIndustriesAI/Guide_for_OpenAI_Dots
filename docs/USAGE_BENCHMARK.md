@@ -12,6 +12,17 @@ First paired observation: January 1, 2027 UTC. No private account identifiers, a
 
 The purpose is to measure the actual work rather than promise a fixed saving. The account allowance interface displayed rounded percentage points, not a per task bill. The same meter was sampled before and after each run. Other account activity could not be excluded completely, and there was no independent token or per task cost reading. A zero visible change is therefore **not** a finding of zero consumption, unlimited usage, or identical underlying costs.
 
+## Table of contents
+
+* [Actual results](#actual-results)
+* [Numeric comparison without synthetic savings](#numeric-comparison-without-synthetic-savings)
+* [Reproduce the benchmark](#reproduce-the-benchmark)
+* [Plan prices and cost categories](#plan-prices-and-cost-categories)
+* [Detailed desktop measurement route](#detailed-desktop-measurement-route)
+* [Next measurement: complete comparable delivery cycles](#next-measurement-complete-comparable-delivery-cycles)
+* [App refinement use case budgets](#app-refinement-use-case-budgets)
+* [Contributors and verification](#contributors-and-verification)
+
 ## Actual results
 
 | Route and task | Verified result | Visible shared allowance change | Observed elapsed time |

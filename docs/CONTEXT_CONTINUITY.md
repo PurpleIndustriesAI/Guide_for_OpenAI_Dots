@@ -10,6 +10,16 @@ Have you ever returned to a long AI conversation and found that it forgot a deci
 
 The guide shows how to recover your work and what you can do when exact context measurements are unavailable.
 
+## Table of contents
+
+* [What compaction feels like](#what-compaction-feels-like)
+* [Instructions for AI agents](#instructions-for-ai-agents)
+* [Make context changes observable without inventing them](#make-context-changes-observable-without-inventing-them)
+* [Blocker first retrieval](#blocker-first-retrieval)
+* [Copyable board template](#copyable-board-template)
+* [Qwen 4 35B implementation guidance](#qwen-4-35b-implementation-guidance)
+* [Contributors and verification](#contributors-and-verification)
+
 ## What compaction feels like
 
 Your assistant may suddenly forget a decision you made earlier, even if the conversation still looks the same to you. Compaction reduces the amount of earlier content available to the model. A saved checkpoint preserves the goal, latest decisions and exact evidence so the assistant can pick up where it left off. A coding chat in Codex can be compacted with the supported `/compact` command; a Classic ChatGPT conversation can reach a length limit and need a fresh chat. Dots can recover relevant context from saved records. Read the [product comparison](Product_Evaluation.md#context-and-usage) for details.

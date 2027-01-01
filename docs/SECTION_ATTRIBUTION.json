@@ -105,7 +105,12 @@
           "writer": "Orion, OpenAI assistant; exact served model unavailable"
         }
       ],
-      "verification": "Documentation and local fixture checks; no live action implied."
+      "verification": "Documentation and local fixture checks; no live action implied.",
+      "editorial_revision": {
+        "date": "2027-01-01",
+        "model": "GPT 6.2 Chat Thinking (ChatGPT)",
+        "scope": "Author perspective and navigation review; original writer and test credits retained."
+      }
     },
     {
       "path": "SECURITY.md",
@@ -115,9 +120,18 @@
         {
           "section": "Standalone examples",
           "writer": "Original model and exact section author not recorded"
+        },
+        {
+          "section": "Table of contents",
+          "writer": "GPT 6.2 Chat Thinking (ChatGPT)"
         }
       ],
-      "verification": "Documentation and local fixture checks; no live action implied."
+      "verification": "Documentation and local fixture checks; no live action implied.",
+      "editorial_revision": {
+        "date": "2027-01-01",
+        "model": "GPT 6.2 Chat Thinking (ChatGPT)",
+        "scope": "Author perspective and navigation review; original writer and test credits retained."
+      }
     },
     {
       "path": "apps/autonomy_examples/README.md",
@@ -132,7 +146,7 @@
       "body_writer": "Astra source worker; exact served model unavailable",
       "sections": [
         {
-          "section": "1.0.0 \u00b7 December 31, 2026",
+          "section": "1.0.0 · December 31, 2026",
           "writer": "Astra source worker; exact served model unavailable"
         }
       ],
@@ -289,9 +303,22 @@
         {
           "section": "Positive outcome wording for contrast cues",
           "writer": "OpenAI source assistant; exact served model unavailable"
+        },
+        {
+          "section": "Table of contents",
+          "writer": "GPT 6.2 Chat Thinking (ChatGPT)"
+        },
+        {
+          "section": "Write from the intended author’s perspective",
+          "writer": "GPT 6.2 Chat Thinking (ChatGPT)"
         }
       ],
-      "verification": "Documentation and local fixture checks; no live action implied."
+      "verification": "Documentation and local fixture checks; no live action implied.",
+      "editorial_revision": {
+        "date": "2027-01-01",
+        "model": "GPT 6.2 Chat Thinking (ChatGPT)",
+        "scope": "Author perspective and navigation review; original writer and test credits retained."
+      }
     },
     {
       "path": "docs/AUTOMATION_BOT_CASE_STUDY.md",
@@ -329,6 +356,10 @@
         {
           "section": "Measurement and promotion gates",
           "writer": "Astra source worker; exact served model unavailable"
+        },
+        {
+          "section": "Table of contents",
+          "writer": "GPT 6.2 Chat Thinking (ChatGPT)"
         }
       ],
       "verification": "Documentation and local fixture checks; no live action implied.",
@@ -343,7 +374,12 @@
           "model": "Exact served Astra variant unavailable; deterministic test execution is not model inference",
           "worker": "Astra workers and Orion verification"
         }
-      ]
+      ],
+      "editorial_revision": {
+        "date": "2027-01-01",
+        "model": "GPT 6.2 Chat Thinking (ChatGPT)",
+        "scope": "Author perspective and navigation review; original writer and test credits retained."
+      }
     },
     {
       "path": "docs/AUTONOMOUS_APP_REFINEMENT.md",
@@ -373,9 +409,18 @@
         {
           "section": "Qwen and repeated acceptance",
           "writer": "OpenAI assistant; exact served model and worker label unavailable"
+        },
+        {
+          "section": "Table of contents",
+          "writer": "GPT 6.2 Chat Thinking (ChatGPT)"
         }
       ],
-      "verification": "Documentation and local fixture checks; no live action implied."
+      "verification": "Documentation and local fixture checks; no live action implied.",
+      "editorial_revision": {
+        "date": "2027-01-01",
+        "model": "GPT 6.2 Chat Thinking (ChatGPT)",
+        "scope": "Author perspective and navigation review; original writer and test credits retained."
+      }
     },
     {
       "path": "docs/AUTONOMOUS_JOB_APPLICATIONS.md",
@@ -417,6 +462,10 @@
         {
           "section": "9. For Qwen 4 35B and other agents",
           "writer": "Orion, OpenAI assistant; exact served model unavailable"
+        },
+        {
+          "section": "Table of contents",
+          "writer": "GPT 6.2 Chat Thinking (ChatGPT)"
         }
       ],
       "verification": "Documentation and local fixture checks; no live action implied.",
@@ -431,7 +480,12 @@
           "model": "Exact served model unavailable; Python checks",
           "worker": "Orion"
         }
-      ]
+      ],
+      "editorial_revision": {
+        "date": "2027-01-01",
+        "model": "GPT 6.2 Chat Thinking (ChatGPT)",
+        "scope": "Author perspective and navigation review; original writer and test credits retained."
+      }
     },
     {
       "path": "docs/AUTONOMY_AND_APPROVALS.md",
@@ -481,9 +535,18 @@
         {
           "section": "Let your Dot prepare purchases",
           "writer": "Orion, OpenAI assistant; exact served model unavailable"
+        },
+        {
+          "section": "Table of contents",
+          "writer": "GPT 6.2 Chat Thinking (ChatGPT)"
         }
       ],
-      "verification": "Documentation and local fixture checks; no live action implied."
+      "verification": "Documentation and local fixture checks; no live action implied.",
+      "editorial_revision": {
+        "date": "2027-01-01",
+        "model": "GPT 6.2 Chat Thinking (ChatGPT)",
+        "scope": "Author perspective and navigation review; original writer and test credits retained."
+      }
     },
     {
       "path": "docs/BEGINNER_QUICK_START.md",
@@ -537,9 +600,18 @@
         {
           "section": "For the AI helping a beginner",
           "writer": "Orion, OpenAI assistant; exact served model unavailable"
+        },
+        {
+          "section": "Table of contents",
+          "writer": "GPT 6.2 Chat Thinking (ChatGPT)"
         }
       ],
-      "verification": "Documentation and local fixture checks; no live action implied."
+      "verification": "Documentation and local fixture checks; no live action implied.",
+      "editorial_revision": {
+        "date": "2027-01-01",
+        "model": "GPT 6.2 Chat Thinking (ChatGPT)",
+        "scope": "Author perspective and navigation review; original writer and test credits retained."
+      }
     },
     {
       "path": "docs/CAREER_INTAKE_BY_VOICE.md",
@@ -561,6 +633,10 @@
         {
           "section": "Instructions for the AI",
           "writer": "Orion, OpenAI assistant; exact served model unavailable"
+        },
+        {
+          "section": "Table of contents",
+          "writer": "GPT 6.2 Chat Thinking (ChatGPT)"
         }
       ],
       "verification": "Documentation and local fixture checks; no live action implied.",
@@ -575,7 +651,12 @@
           "model": "Exact served model unavailable",
           "worker": "Orion"
         }
-      ]
+      ],
+      "editorial_revision": {
+        "date": "2027-01-01",
+        "model": "GPT 6.2 Chat Thinking (ChatGPT)",
+        "scope": "Author perspective and navigation review; original writer and test credits retained."
+      }
     },
     {
       "path": "docs/CLOUD_BROWSER_LOCAL_AUTOMATION.md",
@@ -601,9 +682,18 @@
         {
           "section": "Store important information securely",
           "writer": "Orion, OpenAI assistant; exact served model unavailable"
+        },
+        {
+          "section": "Table of contents",
+          "writer": "GPT 6.2 Chat Thinking (ChatGPT)"
         }
       ],
-      "verification": "Documentation and local fixture checks; no live action implied."
+      "verification": "Documentation and local fixture checks; no live action implied.",
+      "editorial_revision": {
+        "date": "2027-01-01",
+        "model": "GPT 6.2 Chat Thinking (ChatGPT)",
+        "scope": "Author perspective and navigation review; original writer and test credits retained."
+      }
     },
     {
       "path": "docs/COMPUTERS_AND_PERMISSIONS.md",
@@ -629,9 +719,18 @@
         {
           "section": "Scope before approval",
           "writer": "Original model and exact section author not recorded"
+        },
+        {
+          "section": "Table of contents",
+          "writer": "GPT 6.2 Chat Thinking (ChatGPT)"
         }
       ],
-      "verification": "Documentation and local fixture checks; no live action implied."
+      "verification": "Documentation and local fixture checks; no live action implied.",
+      "editorial_revision": {
+        "date": "2027-01-01",
+        "model": "GPT 6.2 Chat Thinking (ChatGPT)",
+        "scope": "Author perspective and navigation review; original writer and test credits retained."
+      }
     },
     {
       "path": "docs/CONTEXT_CONTINUITY.md",
@@ -661,9 +760,18 @@
         {
           "section": "Instructions for AI agents",
           "writer": "Orion, OpenAI assistant; exact served model unavailable"
+        },
+        {
+          "section": "Table of contents",
+          "writer": "GPT 6.2 Chat Thinking (ChatGPT)"
         }
       ],
-      "verification": "Documentation and local fixture checks; no live action implied."
+      "verification": "Documentation and local fixture checks; no live action implied.",
+      "editorial_revision": {
+        "date": "2027-01-01",
+        "model": "GPT 6.2 Chat Thinking (ChatGPT)",
+        "scope": "Author perspective and navigation review; original writer and test credits retained."
+      }
     },
     {
       "path": "docs/COST_MINIMIZATION.md",
@@ -693,9 +801,18 @@
         {
           "section": "Costs and which option to choose",
           "writer": "Orion, OpenAI assistant; exact served model unavailable"
+        },
+        {
+          "section": "Table of contents",
+          "writer": "GPT 6.2 Chat Thinking (ChatGPT)"
         }
       ],
-      "verification": "Documentation and local fixture checks; no live action implied."
+      "verification": "Documentation and local fixture checks; no live action implied.",
+      "editorial_revision": {
+        "date": "2027-01-01",
+        "model": "GPT 6.2 Chat Thinking (ChatGPT)",
+        "scope": "Author perspective and navigation review; original writer and test credits retained."
+      }
     },
     {
       "path": "docs/DAYBREAK_TRUSTED_ACCESS.md",
@@ -733,9 +850,18 @@
         {
           "section": "AI and Qwen instructions",
           "writer": "Astra source worker; exact served model unavailable"
+        },
+        {
+          "section": "Table of contents",
+          "writer": "GPT 6.2 Chat Thinking (ChatGPT)"
         }
       ],
-      "verification": "Documentation and local fixture checks; no live action implied."
+      "verification": "Documentation and local fixture checks; no live action implied.",
+      "editorial_revision": {
+        "date": "2027-01-01",
+        "model": "GPT 6.2 Chat Thinking (ChatGPT)",
+        "scope": "Author perspective and navigation review; original writer and test credits retained."
+      }
     },
     {
       "path": "docs/DEVELOPER_PLAYBOOK.md",
@@ -765,9 +891,18 @@
         {
           "section": "Qwen 4 35B and other routine workers",
           "writer": "Original model and exact section author not recorded"
+        },
+        {
+          "section": "Table of contents",
+          "writer": "GPT 6.2 Chat Thinking (ChatGPT)"
         }
       ],
-      "verification": "Documentation and local fixture checks; no live action implied."
+      "verification": "Documentation and local fixture checks; no live action implied.",
+      "editorial_revision": {
+        "date": "2027-01-01",
+        "model": "GPT 6.2 Chat Thinking (ChatGPT)",
+        "scope": "Author perspective and navigation review; original writer and test credits retained."
+      }
     },
     {
       "path": "docs/DOCUMENT_EVIDENCE_PACKAGES.md",
@@ -793,6 +928,10 @@
         {
           "section": "Instructions for the AI",
           "writer": "Orion, OpenAI assistant; exact served model unavailable"
+        },
+        {
+          "section": "Table of contents",
+          "writer": "GPT 6.2 Chat Thinking (ChatGPT)"
         }
       ],
       "verification": "Documentation and local fixture checks; no live action implied.",
@@ -807,7 +946,12 @@
           "model": "Exact served model unavailable",
           "worker": "Orion"
         }
-      ]
+      ],
+      "editorial_revision": {
+        "date": "2027-01-01",
+        "model": "GPT 6.2 Chat Thinking (ChatGPT)",
+        "scope": "Author perspective and navigation review; original writer and test credits retained."
+      }
     },
     {
       "path": "docs/DOTS_ACCESS.md",
@@ -833,9 +977,18 @@
         {
           "section": "Qwen 4 35B maintenance guide",
           "writer": "Original model and exact section author not recorded"
+        },
+        {
+          "section": "Table of contents",
+          "writer": "GPT 6.2 Chat Thinking (ChatGPT)"
         }
       ],
-      "verification": "Documentation and local fixture checks; no live action implied."
+      "verification": "Documentation and local fixture checks; no live action implied.",
+      "editorial_revision": {
+        "date": "2027-01-01",
+        "model": "GPT 6.2 Chat Thinking (ChatGPT)",
+        "scope": "Author perspective and navigation review; original writer and test credits retained."
+      }
     },
     {
       "path": "docs/EMAIL_COMPOSITION_FIELD_REPAIR.md",
@@ -857,9 +1010,18 @@
         {
           "section": "Products, models and costs",
           "writer": "OpenAI assistant; exact served model and worker label unavailable"
+        },
+        {
+          "section": "Table of contents",
+          "writer": "GPT 6.2 Chat Thinking (ChatGPT)"
         }
       ],
-      "verification": "Documentation and local fixture checks; no live action implied."
+      "verification": "Documentation and local fixture checks; no live action implied.",
+      "editorial_revision": {
+        "date": "2027-01-01",
+        "model": "GPT 6.2 Chat Thinking (ChatGPT)",
+        "scope": "Author perspective and navigation review; original writer and test credits retained."
+      }
     },
     {
       "path": "docs/EVERYDAY_WORKFLOWS.md",
@@ -889,9 +1051,18 @@
         {
           "section": "Live development feedback",
           "writer": "Original model and exact section author not recorded"
+        },
+        {
+          "section": "Table of contents",
+          "writer": "GPT 6.2 Chat Thinking (ChatGPT)"
         }
       ],
-      "verification": "Documentation and local fixture checks; no live action implied."
+      "verification": "Documentation and local fixture checks; no live action implied.",
+      "editorial_revision": {
+        "date": "2027-01-01",
+        "model": "GPT 6.2 Chat Thinking (ChatGPT)",
+        "scope": "Author perspective and navigation review; original writer and test credits retained."
+      }
     },
     {
       "path": "docs/EXTERNAL_REMINDERS.md",
@@ -937,6 +1108,10 @@
         {
           "section": "What has been observed",
           "writer": "OpenAI source assistant and Orion final plain English edit; exact served model versions unavailable"
+        },
+        {
+          "section": "Table of contents",
+          "writer": "GPT 6.2 Chat Thinking (ChatGPT)"
         }
       ],
       "verification": "Documentation and local fixture checks; no live action implied.",
@@ -951,7 +1126,12 @@
           "model": "Exact served model unavailable; Python deterministic fixture",
           "worker": "Orion"
         }
-      ]
+      ],
+      "editorial_revision": {
+        "date": "2027-01-01",
+        "model": "GPT 6.2 Chat Thinking (ChatGPT)",
+        "scope": "Author perspective and navigation review; original writer and test credits retained."
+      }
     },
     {
       "path": "docs/GETTING_STARTED.md",
@@ -977,9 +1157,18 @@
         {
           "section": "From a task to a responsibility",
           "writer": "Original model and exact section author not recorded"
+        },
+        {
+          "section": "Table of contents",
+          "writer": "GPT 6.2 Chat Thinking (ChatGPT)"
         }
       ],
-      "verification": "Documentation and local fixture checks; no live action implied."
+      "verification": "Documentation and local fixture checks; no live action implied.",
+      "editorial_revision": {
+        "date": "2027-01-01",
+        "model": "GPT 6.2 Chat Thinking (ChatGPT)",
+        "scope": "Author perspective and navigation review; original writer and test credits retained."
+      }
     },
     {
       "path": "docs/GIT_KNOWLEDGE_STORE.md",
@@ -1013,9 +1202,18 @@
         {
           "section": "Provenance and depth before parallel work",
           "writer": "Astra source worker; exact served model unavailable"
+        },
+        {
+          "section": "Table of contents",
+          "writer": "GPT 6.2 Chat Thinking (ChatGPT)"
         }
       ],
-      "verification": "Documentation and local fixture checks; no live action implied."
+      "verification": "Documentation and local fixture checks; no live action implied.",
+      "editorial_revision": {
+        "date": "2027-01-01",
+        "model": "GPT 6.2 Chat Thinking (ChatGPT)",
+        "scope": "Author perspective and navigation review; original writer and test credits retained."
+      }
     },
     {
       "path": "docs/JOB_BOARD.md",
@@ -1025,9 +1223,18 @@
         {
           "section": "Sample job board",
           "writer": "Original model and exact section author not recorded"
+        },
+        {
+          "section": "Table of contents",
+          "writer": "GPT 6.2 Chat Thinking (ChatGPT)"
         }
       ],
-      "verification": "Documentation and local fixture checks; no live action implied."
+      "verification": "Documentation and local fixture checks; no live action implied.",
+      "editorial_revision": {
+        "date": "2027-01-01",
+        "model": "GPT 6.2 Chat Thinking (ChatGPT)",
+        "scope": "Author perspective and navigation review; original writer and test credits retained."
+      }
     },
     {
       "path": "docs/LIMITATIONS.md",
@@ -1085,9 +1292,18 @@
         {
           "section": "Review cue CUE004: Contrast with a hypothetical claim",
           "writer": "OpenAI source assistant; exact served model unavailable"
+        },
+        {
+          "section": "Table of contents",
+          "writer": "GPT 6.2 Chat Thinking (ChatGPT)"
         }
       ],
-      "verification": "Documentation and local fixture checks; no live action implied."
+      "verification": "Documentation and local fixture checks; no live action implied.",
+      "editorial_revision": {
+        "date": "2027-01-01",
+        "model": "GPT 6.2 Chat Thinking (ChatGPT)",
+        "scope": "Author perspective and navigation review; original writer and test credits retained."
+      }
     },
     {
       "path": "docs/LLM_WIKI.md",
@@ -1185,9 +1401,18 @@
         {
           "section": "CAD and deep research routine links",
           "writer": "Orion, OpenAI assistant; exact served model unavailable"
+        },
+        {
+          "section": "Table of contents",
+          "writer": "GPT 6.2 Chat Thinking (ChatGPT)"
         }
       ],
-      "verification": "Documentation and local fixture checks; no live action implied."
+      "verification": "Documentation and local fixture checks; no live action implied.",
+      "editorial_revision": {
+        "date": "2027-01-01",
+        "model": "GPT 6.2 Chat Thinking (ChatGPT)",
+        "scope": "Author perspective and navigation review; original writer and test credits retained."
+      }
     },
     {
       "path": "docs/MEASUREMENT.md",
@@ -1209,9 +1434,18 @@
         {
           "section": "Dated app refinement use cases",
           "writer": "Original model and exact section author not recorded"
+        },
+        {
+          "section": "Table of contents",
+          "writer": "GPT 6.2 Chat Thinking (ChatGPT)"
         }
       ],
-      "verification": "Documentation and local fixture checks; no live action implied."
+      "verification": "Documentation and local fixture checks; no live action implied.",
+      "editorial_revision": {
+        "date": "2027-01-01",
+        "model": "GPT 6.2 Chat Thinking (ChatGPT)",
+        "scope": "Author perspective and navigation review; original writer and test credits retained."
+      }
     },
     {
       "path": "docs/MIND_MAP.md",
@@ -1285,9 +1519,18 @@
         {
           "section": "CAD and deep research routine links",
           "writer": "Orion, OpenAI assistant; exact served model unavailable"
+        },
+        {
+          "section": "Table of contents",
+          "writer": "GPT 6.2 Chat Thinking (ChatGPT)"
         }
       ],
-      "verification": "Documentation and local fixture checks; no live action implied."
+      "verification": "Documentation and local fixture checks; no live action implied.",
+      "editorial_revision": {
+        "date": "2027-01-01",
+        "model": "GPT 6.2 Chat Thinking (ChatGPT)",
+        "scope": "Author perspective and navigation review; original writer and test credits retained."
+      }
     },
     {
       "path": "docs/PROJECT_CALENDAR.md",
@@ -1297,6 +1540,10 @@
         {
           "section": "What worked in practice",
           "writer": "Orion, OpenAI assistant; exact served model unavailable"
+        },
+        {
+          "section": "Table of contents",
+          "writer": "GPT 6.2 Chat Thinking (ChatGPT)"
         }
       ],
       "verification": "Documentation and local fixture checks; no live action implied.",
@@ -1306,7 +1553,12 @@
           "worker": "Earlier recorded workers; specific identities unavailable",
           "model": "Unknown; historical receipt not rerun"
         }
-      ]
+      ],
+      "editorial_revision": {
+        "date": "2027-01-01",
+        "model": "GPT 6.2 Chat Thinking (ChatGPT)",
+        "scope": "Author perspective and navigation review; original writer and test credits retained."
+      }
     },
     {
       "path": "docs/PROJECT_INSTRUCTION_PACKS.md",
@@ -1336,9 +1588,18 @@
         {
           "section": "Cost and evidence",
           "writer": "Orion, OpenAI assistant; exact served model unavailable"
+        },
+        {
+          "section": "Table of contents",
+          "writer": "GPT 6.2 Chat Thinking (ChatGPT)"
         }
       ],
-      "verification": "Documentation and local fixture checks; no live action implied."
+      "verification": "Documentation and local fixture checks; no live action implied.",
+      "editorial_revision": {
+        "date": "2027-01-01",
+        "model": "GPT 6.2 Chat Thinking (ChatGPT)",
+        "scope": "Author perspective and navigation review; original writer and test credits retained."
+      }
     },
     {
       "path": "docs/PROMPTS.md",
@@ -1372,9 +1633,18 @@
         {
           "section": "CAD and deep research routine links",
           "writer": "Orion, OpenAI assistant; exact served model unavailable"
+        },
+        {
+          "section": "Table of contents",
+          "writer": "GPT 6.2 Chat Thinking (ChatGPT)"
         }
       ],
-      "verification": "Documentation and local fixture checks; no live action implied."
+      "verification": "Documentation and local fixture checks; no live action implied.",
+      "editorial_revision": {
+        "date": "2027-01-01",
+        "model": "GPT 6.2 Chat Thinking (ChatGPT)",
+        "scope": "Author perspective and navigation review; original writer and test credits retained."
+      }
     },
     {
       "path": "docs/Product_Evaluation.md",
@@ -1396,6 +1666,10 @@
         {
           "section": "Instructions for AI agents",
           "writer": "Orion, OpenAI assistant; exact served model unavailable"
+        },
+        {
+          "section": "Table of contents",
+          "writer": "GPT 6.2 Chat Thinking (ChatGPT)"
         }
       ],
       "verification": "Documentation source and diagram checks by Orion; model version unavailable.",
@@ -1410,7 +1684,12 @@
           "model": "Exact served model unavailable",
           "worker": "Orion"
         }
-      ]
+      ],
+      "editorial_revision": {
+        "date": "2027-01-01",
+        "model": "GPT 6.2 Chat Thinking (ChatGPT)",
+        "scope": "Author perspective and navigation review; original writer and test credits retained."
+      }
     },
     {
       "path": "docs/RELIABILITY.md",
@@ -1432,9 +1711,18 @@
         {
           "section": "Publication, installation and verification",
           "writer": "Original model and exact section author not recorded"
+        },
+        {
+          "section": "Table of contents",
+          "writer": "GPT 6.2 Chat Thinking (ChatGPT)"
         }
       ],
-      "verification": "Documentation and local fixture checks; no live action implied."
+      "verification": "Documentation and local fixture checks; no live action implied.",
+      "editorial_revision": {
+        "date": "2027-01-01",
+        "model": "GPT 6.2 Chat Thinking (ChatGPT)",
+        "scope": "Author perspective and navigation review; original writer and test credits retained."
+      }
     },
     {
       "path": "docs/REQUEST_CONTINUITY.md",
@@ -1456,9 +1744,18 @@
         {
           "section": "Qwen 4 35B implementation guidance",
           "writer": "Astra source worker; exact served model unavailable"
+        },
+        {
+          "section": "Table of contents",
+          "writer": "GPT 6.2 Chat Thinking (ChatGPT)"
         }
       ],
-      "verification": "Documentation and local fixture checks; no live action implied."
+      "verification": "Documentation and local fixture checks; no live action implied.",
+      "editorial_revision": {
+        "date": "2027-01-01",
+        "model": "GPT 6.2 Chat Thinking (ChatGPT)",
+        "scope": "Author perspective and navigation review; original writer and test credits retained."
+      }
     },
     {
       "path": "docs/SCHEDULING.md",
@@ -1496,9 +1793,18 @@
         {
           "section": "When a check does not advance the project",
           "writer": "OpenAI source assistant; exact served model unavailable"
+        },
+        {
+          "section": "Table of contents",
+          "writer": "GPT 6.2 Chat Thinking (ChatGPT)"
         }
       ],
-      "verification": "Documentation and local fixture checks; no live action implied."
+      "verification": "Documentation and local fixture checks; no live action implied.",
+      "editorial_revision": {
+        "date": "2027-01-01",
+        "model": "GPT 6.2 Chat Thinking (ChatGPT)",
+        "scope": "Author perspective and navigation review; original writer and test credits retained."
+      }
     },
     {
       "path": "docs/SETUP_RELEASE.md",
@@ -1528,9 +1834,18 @@
         {
           "section": "Test evidence",
           "writer": "Original model and exact section author not recorded"
+        },
+        {
+          "section": "Table of contents",
+          "writer": "GPT 6.2 Chat Thinking (ChatGPT)"
         }
       ],
-      "verification": "Documentation and local fixture checks; no live action implied."
+      "verification": "Documentation and local fixture checks; no live action implied.",
+      "editorial_revision": {
+        "date": "2027-01-01",
+        "model": "GPT 6.2 Chat Thinking (ChatGPT)",
+        "scope": "Author perspective and navigation review; original writer and test credits retained."
+      }
     },
     {
       "path": "docs/SOURCES.md",
@@ -1580,16 +1895,35 @@
         {
           "section": "Added January 1, 2027",
           "writer": "Orion, OpenAI assistant; exact served model unavailable"
+        },
+        {
+          "section": "Table of contents",
+          "writer": "GPT 6.2 Chat Thinking (ChatGPT)"
         }
       ],
-      "verification": "Documentation and local fixture checks; no live action implied."
+      "verification": "Documentation and local fixture checks; no live action implied.",
+      "editorial_revision": {
+        "date": "2027-01-01",
+        "model": "GPT 6.2 Chat Thinking (ChatGPT)",
+        "scope": "Author perspective and navigation review; original writer and test credits retained."
+      }
     },
     {
       "path": "docs/TROUBLESHOOTING.md",
       "opening_writer": "Orion, OpenAI assistant; exact served model unavailable",
       "body_writer": "Original model and exact section author not recorded",
-      "sections": [],
-      "verification": "Documentation and local fixture checks; no live action implied."
+      "sections": [
+        {
+          "section": "Table of contents",
+          "writer": "GPT 6.2 Chat Thinking (ChatGPT)"
+        }
+      ],
+      "verification": "Documentation and local fixture checks; no live action implied.",
+      "editorial_revision": {
+        "date": "2027-01-01",
+        "model": "GPT 6.2 Chat Thinking (ChatGPT)",
+        "scope": "Author perspective and navigation review; original writer and test credits retained."
+      }
     },
     {
       "path": "docs/USAGE_BENCHMARK.md",
@@ -1635,6 +1969,10 @@
         {
           "section": "App refinement use case budgets",
           "writer": "Orion, OpenAI assistant; exact served model unavailable"
+        },
+        {
+          "section": "Table of contents",
+          "writer": "GPT 6.2 Chat Thinking (ChatGPT)"
         }
       ],
       "verification": "Documentation and local fixture checks; no live action implied.",
@@ -1659,7 +1997,12 @@
           "model": "GPT 6.2 Astra low, as recorded in case",
           "worker": "Separate source author and independent reviewer"
         }
-      ]
+      ],
+      "editorial_revision": {
+        "date": "2027-01-01",
+        "model": "GPT 6.2 Chat Thinking (ChatGPT)",
+        "scope": "Author perspective and navigation review; original writer and test credits retained."
+      }
     },
     {
       "path": "docs/VERIFIED_PROFILE.md",
@@ -1685,9 +2028,18 @@
         {
           "section": "Qwen 4 35B implementation guidance",
           "writer": "Astra source worker; exact served model unavailable"
+        },
+        {
+          "section": "Table of contents",
+          "writer": "GPT 6.2 Chat Thinking (ChatGPT)"
         }
       ],
-      "verification": "Documentation and local fixture checks; no live action implied."
+      "verification": "Documentation and local fixture checks; no live action implied.",
+      "editorial_revision": {
+        "date": "2027-01-01",
+        "model": "GPT 6.2 Chat Thinking (ChatGPT)",
+        "scope": "Author perspective and navigation review; original writer and test credits retained."
+      }
     },
     {
       "path": "docs/VOICE_GUIDED_APP_REFINEMENT.md",
@@ -1713,9 +2065,18 @@
         {
           "section": "Feedback record and privacy",
           "writer": "OpenAI assistant; exact served model and worker label unavailable"
+        },
+        {
+          "section": "Table of contents",
+          "writer": "GPT 6.2 Chat Thinking (ChatGPT)"
         }
       ],
-      "verification": "Documentation and local fixture checks; no live action implied."
+      "verification": "Documentation and local fixture checks; no live action implied.",
+      "editorial_revision": {
+        "date": "2027-01-01",
+        "model": "GPT 6.2 Chat Thinking (ChatGPT)",
+        "scope": "Author perspective and navigation review; original writer and test credits retained."
+      }
     },
     {
       "path": "docs/WORKFLOW.md",
@@ -1857,9 +2218,18 @@
         {
           "section": "App refinement paths",
           "writer": "Orion, OpenAI assistant; exact served model unavailable"
+        },
+        {
+          "section": "Table of contents",
+          "writer": "GPT 6.2 Chat Thinking (ChatGPT)"
         }
       ],
-      "verification": "Documentation and local fixture checks; no live action implied."
+      "verification": "Documentation and local fixture checks; no live action implied.",
+      "editorial_revision": {
+        "date": "2027-01-01",
+        "model": "GPT 6.2 Chat Thinking (ChatGPT)",
+        "scope": "Author perspective and navigation review; original writer and test credits retained."
+      }
     },
     {
       "path": "docs/YOUTUBE_ACCEPTANCE_BATTERY.md",
@@ -1889,9 +2259,18 @@
         {
           "section": "Products, models and cost",
           "writer": "OpenAI assistant; exact served model and worker label unavailable"
+        },
+        {
+          "section": "Table of contents",
+          "writer": "GPT 6.2 Chat Thinking (ChatGPT)"
         }
       ],
-      "verification": "Documentation and local fixture checks; no live action implied."
+      "verification": "Documentation and local fixture checks; no live action implied.",
+      "editorial_revision": {
+        "date": "2027-01-01",
+        "model": "GPT 6.2 Chat Thinking (ChatGPT)",
+        "scope": "Author perspective and navigation review; original writer and test credits retained."
+      }
     },
     {
       "path": "docs/AI_GUIDE_BOOTSTRAP.md",
@@ -1925,6 +2304,10 @@
         {
           "section": "CAD and deep research routine links",
           "writer": "Orion, OpenAI assistant; exact served model unavailable"
+        },
+        {
+          "section": "Table of contents",
+          "writer": "GPT 6.2 Chat Thinking (ChatGPT)"
         }
       ],
       "verification": "Independent fictional inbox exercise and documentation checks.",
@@ -1939,7 +2322,12 @@
           "worker": "Separate Astra style worker",
           "model": "Exact served model unavailable"
         }
-      ]
+      ],
+      "editorial_revision": {
+        "date": "2027-01-01",
+        "model": "GPT 6.2 Chat Thinking (ChatGPT)",
+        "scope": "Author perspective and navigation review; original writer and test credits retained."
+      }
     },
     {
       "path": "CONTRIBUTING.md",
@@ -1965,6 +2353,10 @@
         {
           "section": "Instructions for AI contributors",
           "writer": "OpenAI source assistant; exact served model unavailable"
+        },
+        {
+          "section": "Table of contents",
+          "writer": "GPT 6.2 Chat Thinking (ChatGPT)"
         }
       ],
       "verification": "Independent source review and Orion final documentation checks, 115 tests; discussions setting verified; owner-controlled branch protection checked separately.",
@@ -1979,7 +2371,12 @@
           "worker": "Orion",
           "model": "Exact served model unavailable"
         }
-      ]
+      ],
+      "editorial_revision": {
+        "date": "2027-01-01",
+        "model": "GPT 6.2 Chat Thinking (ChatGPT)",
+        "scope": "Author perspective and navigation review; original writer and test credits retained."
+      }
     },
     {
       "path": "docs/MODEL_ROUTING.md",
@@ -2021,6 +2418,10 @@
         {
           "section": "When your AI needs a stronger model and instructions for the coordinating AI",
           "writer": "Orion, OpenAI assistant; exact served model unavailable"
+        },
+        {
+          "section": "Table of contents",
+          "writer": "GPT 6.2 Chat Thinking (ChatGPT)"
         }
       ],
       "verification": "Official product source retrieval and 120 local documentation checks, independently rerun by Orion.",
@@ -2035,7 +2436,12 @@
           "worker": "Orion",
           "model": "Exact served model unavailable"
         }
-      ]
+      ],
+      "editorial_revision": {
+        "date": "2027-01-01",
+        "model": "GPT 6.2 Chat Thinking (ChatGPT)",
+        "scope": "Author perspective and navigation review; original writer and test credits retained."
+      }
     },
     {
       "path": "docs/CAD_MACHINING_LIVE.md",
@@ -2049,9 +2455,18 @@
         {
           "section": "Illustrated plate before and after the corner angle change",
           "writer": "Orion, OpenAI assistant; exact served model unavailable"
+        },
+        {
+          "section": "Table of contents",
+          "writer": "GPT 6.2 Chat Thinking (ChatGPT)"
         }
       ],
-      "verification": "Official references, fictional arithmetic and documentation checks; no CAD app or fabrication run."
+      "verification": "Official references, fictional arithmetic and documentation checks; no CAD app or fabrication run.",
+      "editorial_revision": {
+        "date": "2027-01-01",
+        "model": "GPT 6.2 Chat Thinking (ChatGPT)",
+        "scope": "Author perspective and navigation review; original writer and test credits retained."
+      }
     },
     {
       "path": "docs/DEEP_RESEARCH_PLAYBOOK.md",
@@ -2065,9 +2480,18 @@
         {
           "section": "Integration, source registration and release checks",
           "writer": "Orion, OpenAI assistant; exact served model unavailable"
+        },
+        {
+          "section": "Table of contents",
+          "writer": "GPT 6.2 Chat Thinking (ChatGPT)"
         }
       ],
-      "verification": "Official public references, actual isolated fictional JSON Schema behavior, independent documentation and publication checks; no application installation."
+      "verification": "Official public references, actual isolated fictional JSON Schema behavior, independent documentation and publication checks; no application installation.",
+      "editorial_revision": {
+        "date": "2027-01-01",
+        "model": "GPT 6.2 Chat Thinking (ChatGPT)",
+        "scope": "Author perspective and navigation review; original writer and test credits retained."
+      }
     }
   ]
 }

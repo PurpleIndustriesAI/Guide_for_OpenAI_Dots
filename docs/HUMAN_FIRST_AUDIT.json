@@ -5,236 +5,596 @@
   "pages": [
     {
       "path": "CONTRIBUTING.md",
-      "status": "human_intro_improved"
+      "status": "human_intro_improved",
+      "perspective_review": {
+        "date": "2027-01-01",
+        "model": "GPT 6.2 Chat Thinking (ChatGPT)",
+        "status": "revised"
+      },
+      "navigation": "linked_page_contents"
     },
     {
       "path": "README.md",
-      "status": "existing_human_intro_retained"
+      "status": "existing_human_intro_retained",
+      "perspective_review": {
+        "date": "2027-01-01",
+        "model": "GPT 6.2 Chat Thinking (ChatGPT)",
+        "status": "revised"
+      },
+      "navigation": "linked_page_contents"
     },
     {
       "path": "SECURITY.md",
-      "status": "human_intro_improved"
+      "status": "human_intro_improved",
+      "perspective_review": {
+        "date": "2027-01-01",
+        "model": "GPT 6.2 Chat Thinking (ChatGPT)",
+        "status": "revised"
+      },
+      "navigation": "linked_page_contents"
     },
     {
       "path": "apps/autonomy_examples/README.md",
-      "status": "human_intro_improved"
+      "status": "human_intro_improved",
+      "perspective_review": {
+        "date": "2027-01-01",
+        "model": "GPT 6.2 Chat Thinking (ChatGPT)",
+        "status": "reviewed_source_retained"
+      },
+      "navigation": "existing_reference_or_companion"
     },
     {
       "path": "apps/dots_setup_guide/CHANGELOG.md",
-      "status": "technical_reference_by_design"
+      "status": "technical_reference_by_design",
+      "perspective_review": {
+        "date": "2027-01-01",
+        "model": "GPT 6.2 Chat Thinking (ChatGPT)",
+        "status": "reviewed_source_retained"
+      },
+      "navigation": "existing_reference_or_companion"
     },
     {
       "path": "apps/dots_setup_guide/QWEN.md",
-      "status": "technical_reference_by_design"
+      "status": "technical_reference_by_design",
+      "perspective_review": {
+        "date": "2027-01-01",
+        "model": "GPT 6.2 Chat Thinking (ChatGPT)",
+        "status": "reviewed_source_retained"
+      },
+      "navigation": "existing_reference_or_companion"
     },
     {
       "path": "apps/dots_setup_guide/README.md",
-      "status": "existing_human_intro_retained"
+      "status": "existing_human_intro_retained",
+      "perspective_review": {
+        "date": "2027-01-01",
+        "model": "GPT 6.2 Chat Thinking (ChatGPT)",
+        "status": "reviewed_source_retained"
+      },
+      "navigation": "existing_reference_or_companion"
     },
     {
       "path": "apps/local_schedule_manager/README.md",
-      "status": "human_intro_improved"
+      "status": "human_intro_improved",
+      "perspective_review": {
+        "date": "2027-01-01",
+        "model": "GPT 6.2 Chat Thinking (ChatGPT)",
+        "status": "reviewed_source_retained"
+      },
+      "navigation": "existing_reference_or_companion"
     },
     {
       "path": "apps/local_schedule_manager/WINDOWS_ACCEPTANCE.md",
-      "status": "technical_reference_by_design"
+      "status": "technical_reference_by_design",
+      "perspective_review": {
+        "date": "2027-01-01",
+        "model": "GPT 6.2 Chat Thinking (ChatGPT)",
+        "status": "reviewed_source_retained"
+      },
+      "navigation": "existing_reference_or_companion"
     },
     {
       "path": "apps/local_schedule_manager/docs/INDEX.md",
-      "status": "technical_reference_by_design"
+      "status": "technical_reference_by_design",
+      "perspective_review": {
+        "date": "2027-01-01",
+        "model": "GPT 6.2 Chat Thinking (ChatGPT)",
+        "status": "reviewed_source_retained"
+      },
+      "navigation": "existing_reference_or_companion"
     },
     {
       "path": "apps/local_schedule_manager/docs/MIND_MAP.md",
-      "status": "technical_reference_by_design"
+      "status": "technical_reference_by_design",
+      "perspective_review": {
+        "date": "2027-01-01",
+        "model": "GPT 6.2 Chat Thinking (ChatGPT)",
+        "status": "reviewed_source_retained"
+      },
+      "navigation": "existing_reference_or_companion"
     },
     {
       "path": "apps/local_schedule_manager/docs/Provider_Adapter.md",
-      "status": "technical_reference_by_design"
+      "status": "technical_reference_by_design",
+      "perspective_review": {
+        "date": "2027-01-01",
+        "model": "GPT 6.2 Chat Thinking (ChatGPT)",
+        "status": "reviewed_source_retained"
+      },
+      "navigation": "existing_reference_or_companion"
     },
     {
       "path": "apps/local_schedule_manager/docs/QWEN.md",
-      "status": "technical_reference_by_design"
+      "status": "technical_reference_by_design",
+      "perspective_review": {
+        "date": "2027-01-01",
+        "model": "GPT 6.2 Chat Thinking (ChatGPT)",
+        "status": "reviewed_source_retained"
+      },
+      "navigation": "existing_reference_or_companion"
     },
     {
       "path": "apps/local_schedule_manager/docs/WIKI.md",
-      "status": "technical_reference_by_design"
+      "status": "technical_reference_by_design",
+      "perspective_review": {
+        "date": "2027-01-01",
+        "model": "GPT 6.2 Chat Thinking (ChatGPT)",
+        "status": "reviewed_source_retained"
+      },
+      "navigation": "existing_reference_or_companion"
     },
     {
       "path": "docs/AI_GUIDE_BOOTSTRAP.md",
-      "status": "existing_human_intro_retained"
+      "status": "existing_human_intro_retained",
+      "perspective_review": {
+        "date": "2027-01-01",
+        "model": "GPT 6.2 Chat Thinking (ChatGPT)",
+        "status": "revised"
+      },
+      "navigation": "linked_page_contents"
     },
     {
       "path": "docs/AI_PROSE_USER_ADVOCACY.md",
-      "status": "human_intro_improved"
+      "status": "human_intro_improved",
+      "perspective_review": {
+        "date": "2027-01-01",
+        "model": "GPT 6.2 Chat Thinking (ChatGPT)",
+        "status": "revised"
+      },
+      "navigation": "linked_page_contents"
     },
     {
       "path": "docs/AUTOMATION_BOT_CASE_STUDY.md",
-      "status": "human_intro_improved"
+      "status": "human_intro_improved",
+      "perspective_review": {
+        "date": "2027-01-01",
+        "model": "GPT 6.2 Chat Thinking (ChatGPT)",
+        "status": "revised"
+      },
+      "navigation": "linked_page_contents"
     },
     {
       "path": "docs/AUTONOMOUS_APP_REFINEMENT.md",
-      "status": "human_intro_improved"
+      "status": "human_intro_improved",
+      "perspective_review": {
+        "date": "2027-01-01",
+        "model": "GPT 6.2 Chat Thinking (ChatGPT)",
+        "status": "revised"
+      },
+      "navigation": "linked_page_contents"
     },
     {
       "path": "docs/AUTONOMOUS_JOB_APPLICATIONS.md",
-      "status": "human_intro_improved"
+      "status": "human_intro_improved",
+      "perspective_review": {
+        "date": "2027-01-01",
+        "model": "GPT 6.2 Chat Thinking (ChatGPT)",
+        "status": "revised"
+      },
+      "navigation": "linked_page_contents"
     },
     {
       "path": "docs/AUTONOMY_AND_APPROVALS.md",
-      "status": "human_intro_improved"
+      "status": "human_intro_improved",
+      "perspective_review": {
+        "date": "2027-01-01",
+        "model": "GPT 6.2 Chat Thinking (ChatGPT)",
+        "status": "revised"
+      },
+      "navigation": "linked_page_contents"
     },
     {
       "path": "docs/BEGINNER_QUICK_START.md",
-      "status": "human_intro_improved"
+      "status": "human_intro_improved",
+      "perspective_review": {
+        "date": "2027-01-01",
+        "model": "GPT 6.2 Chat Thinking (ChatGPT)",
+        "status": "revised"
+      },
+      "navigation": "linked_page_contents"
     },
     {
       "path": "docs/CAD_MACHINING_LIVE.md",
-      "status": "human_intro_improved"
+      "status": "human_intro_improved",
+      "perspective_review": {
+        "date": "2027-01-01",
+        "model": "GPT 6.2 Chat Thinking (ChatGPT)",
+        "status": "revised"
+      },
+      "navigation": "linked_page_contents"
     },
     {
       "path": "docs/CAREER_INTAKE_BY_VOICE.md",
-      "status": "human_intro_improved"
+      "status": "human_intro_improved",
+      "perspective_review": {
+        "date": "2027-01-01",
+        "model": "GPT 6.2 Chat Thinking (ChatGPT)",
+        "status": "revised"
+      },
+      "navigation": "linked_page_contents"
     },
     {
       "path": "docs/CLOUD_BROWSER_LOCAL_AUTOMATION.md",
-      "status": "human_intro_improved"
+      "status": "human_intro_improved",
+      "perspective_review": {
+        "date": "2027-01-01",
+        "model": "GPT 6.2 Chat Thinking (ChatGPT)",
+        "status": "revised"
+      },
+      "navigation": "linked_page_contents"
     },
     {
       "path": "docs/COMPUTERS_AND_PERMISSIONS.md",
-      "status": "human_intro_improved"
+      "status": "human_intro_improved",
+      "perspective_review": {
+        "date": "2027-01-01",
+        "model": "GPT 6.2 Chat Thinking (ChatGPT)",
+        "status": "revised"
+      },
+      "navigation": "linked_page_contents"
     },
     {
       "path": "docs/CONTEXT_CONTINUITY.md",
-      "status": "human_intro_improved"
+      "status": "human_intro_improved",
+      "perspective_review": {
+        "date": "2027-01-01",
+        "model": "GPT 6.2 Chat Thinking (ChatGPT)",
+        "status": "revised"
+      },
+      "navigation": "linked_page_contents"
     },
     {
       "path": "docs/COST_MINIMIZATION.md",
-      "status": "human_intro_improved"
+      "status": "human_intro_improved",
+      "perspective_review": {
+        "date": "2027-01-01",
+        "model": "GPT 6.2 Chat Thinking (ChatGPT)",
+        "status": "revised"
+      },
+      "navigation": "linked_page_contents"
     },
     {
       "path": "docs/DAYBREAK_TRUSTED_ACCESS.md",
-      "status": "human_intro_improved"
+      "status": "human_intro_improved",
+      "perspective_review": {
+        "date": "2027-01-01",
+        "model": "GPT 6.2 Chat Thinking (ChatGPT)",
+        "status": "revised"
+      },
+      "navigation": "linked_page_contents"
     },
     {
       "path": "docs/DEEP_RESEARCH_PLAYBOOK.md",
-      "status": "human_intro_improved"
+      "status": "human_intro_improved",
+      "perspective_review": {
+        "date": "2027-01-01",
+        "model": "GPT 6.2 Chat Thinking (ChatGPT)",
+        "status": "revised"
+      },
+      "navigation": "linked_page_contents"
     },
     {
       "path": "docs/DEVELOPER_PLAYBOOK.md",
-      "status": "human_intro_improved"
+      "status": "human_intro_improved",
+      "perspective_review": {
+        "date": "2027-01-01",
+        "model": "GPT 6.2 Chat Thinking (ChatGPT)",
+        "status": "revised"
+      },
+      "navigation": "linked_page_contents"
     },
     {
       "path": "docs/DOCUMENT_EVIDENCE_PACKAGES.md",
-      "status": "human_intro_improved"
+      "status": "human_intro_improved",
+      "perspective_review": {
+        "date": "2027-01-01",
+        "model": "GPT 6.2 Chat Thinking (ChatGPT)",
+        "status": "revised"
+      },
+      "navigation": "linked_page_contents"
     },
     {
       "path": "docs/DOTS_ACCESS.md",
-      "status": "existing_human_intro_retained"
+      "status": "existing_human_intro_retained",
+      "perspective_review": {
+        "date": "2027-01-01",
+        "model": "GPT 6.2 Chat Thinking (ChatGPT)",
+        "status": "revised"
+      },
+      "navigation": "linked_page_contents"
     },
     {
       "path": "docs/EMAIL_COMPOSITION_FIELD_REPAIR.md",
-      "status": "human_intro_improved"
+      "status": "human_intro_improved",
+      "perspective_review": {
+        "date": "2027-01-01",
+        "model": "GPT 6.2 Chat Thinking (ChatGPT)",
+        "status": "revised"
+      },
+      "navigation": "linked_page_contents"
     },
     {
       "path": "docs/EVERYDAY_WORKFLOWS.md",
-      "status": "existing_human_intro_retained"
+      "status": "existing_human_intro_retained",
+      "perspective_review": {
+        "date": "2027-01-01",
+        "model": "GPT 6.2 Chat Thinking (ChatGPT)",
+        "status": "revised"
+      },
+      "navigation": "linked_page_contents"
     },
     {
       "path": "docs/EXTERNAL_REMINDERS.md",
-      "status": "human_intro_improved"
+      "status": "human_intro_improved",
+      "perspective_review": {
+        "date": "2027-01-01",
+        "model": "GPT 6.2 Chat Thinking (ChatGPT)",
+        "status": "revised"
+      },
+      "navigation": "linked_page_contents"
     },
     {
       "path": "docs/GETTING_STARTED.md",
-      "status": "existing_human_intro_retained"
+      "status": "existing_human_intro_retained",
+      "perspective_review": {
+        "date": "2027-01-01",
+        "model": "GPT 6.2 Chat Thinking (ChatGPT)",
+        "status": "revised"
+      },
+      "navigation": "linked_page_contents"
     },
     {
       "path": "docs/GIT_KNOWLEDGE_STORE.md",
-      "status": "human_intro_improved"
+      "status": "human_intro_improved",
+      "perspective_review": {
+        "date": "2027-01-01",
+        "model": "GPT 6.2 Chat Thinking (ChatGPT)",
+        "status": "revised"
+      },
+      "navigation": "linked_page_contents"
     },
     {
       "path": "docs/JOB_BOARD.md",
-      "status": "human_intro_improved"
+      "status": "human_intro_improved",
+      "perspective_review": {
+        "date": "2027-01-01",
+        "model": "GPT 6.2 Chat Thinking (ChatGPT)",
+        "status": "revised"
+      },
+      "navigation": "linked_page_contents"
     },
     {
       "path": "docs/LIMITATIONS.md",
-      "status": "human_intro_improved"
+      "status": "human_intro_improved",
+      "perspective_review": {
+        "date": "2027-01-01",
+        "model": "GPT 6.2 Chat Thinking (ChatGPT)",
+        "status": "revised"
+      },
+      "navigation": "linked_page_contents"
     },
     {
       "path": "docs/LLM_WIKI.md",
-      "status": "human_intro_improved"
+      "status": "human_intro_improved",
+      "perspective_review": {
+        "date": "2027-01-01",
+        "model": "GPT 6.2 Chat Thinking (ChatGPT)",
+        "status": "revised"
+      },
+      "navigation": "linked_page_contents"
     },
     {
       "path": "docs/MEASUREMENT.md",
-      "status": "human_intro_improved"
+      "status": "human_intro_improved",
+      "perspective_review": {
+        "date": "2027-01-01",
+        "model": "GPT 6.2 Chat Thinking (ChatGPT)",
+        "status": "revised"
+      },
+      "navigation": "linked_page_contents"
     },
     {
       "path": "docs/MIND_MAP.md",
-      "status": "human_intro_improved"
+      "status": "human_intro_improved",
+      "perspective_review": {
+        "date": "2027-01-01",
+        "model": "GPT 6.2 Chat Thinking (ChatGPT)",
+        "status": "revised"
+      },
+      "navigation": "linked_page_contents"
     },
     {
       "path": "docs/MODEL_ROUTING.md",
-      "status": "human_intro_improved"
+      "status": "human_intro_improved",
+      "perspective_review": {
+        "date": "2027-01-01",
+        "model": "GPT 6.2 Chat Thinking (ChatGPT)",
+        "status": "revised"
+      },
+      "navigation": "linked_page_contents"
     },
     {
       "path": "docs/PROJECT_CALENDAR.md",
-      "status": "human_intro_improved"
+      "status": "human_intro_improved",
+      "perspective_review": {
+        "date": "2027-01-01",
+        "model": "GPT 6.2 Chat Thinking (ChatGPT)",
+        "status": "revised"
+      },
+      "navigation": "linked_page_contents"
     },
     {
       "path": "docs/PROJECT_INSTRUCTION_PACKS.md",
-      "status": "human_intro_improved"
+      "status": "human_intro_improved",
+      "perspective_review": {
+        "date": "2027-01-01",
+        "model": "GPT 6.2 Chat Thinking (ChatGPT)",
+        "status": "revised"
+      },
+      "navigation": "linked_page_contents"
     },
     {
       "path": "docs/PROMPTS.md",
-      "status": "human_intro_improved"
+      "status": "human_intro_improved",
+      "perspective_review": {
+        "date": "2027-01-01",
+        "model": "GPT 6.2 Chat Thinking (ChatGPT)",
+        "status": "revised"
+      },
+      "navigation": "linked_page_contents"
     },
     {
       "path": "docs/Product_Evaluation.md",
-      "status": "human_intro_improved"
+      "status": "human_intro_improved",
+      "perspective_review": {
+        "date": "2027-01-01",
+        "model": "GPT 6.2 Chat Thinking (ChatGPT)",
+        "status": "revised"
+      },
+      "navigation": "linked_page_contents"
     },
     {
       "path": "docs/RELIABILITY.md",
-      "status": "human_intro_improved"
+      "status": "human_intro_improved",
+      "perspective_review": {
+        "date": "2027-01-01",
+        "model": "GPT 6.2 Chat Thinking (ChatGPT)",
+        "status": "revised"
+      },
+      "navigation": "linked_page_contents"
     },
     {
       "path": "docs/REQUEST_CONTINUITY.md",
-      "status": "human_intro_improved"
+      "status": "human_intro_improved",
+      "perspective_review": {
+        "date": "2027-01-01",
+        "model": "GPT 6.2 Chat Thinking (ChatGPT)",
+        "status": "revised"
+      },
+      "navigation": "linked_page_contents"
     },
     {
       "path": "docs/SCHEDULING.md",
-      "status": "human_intro_improved"
+      "status": "human_intro_improved",
+      "perspective_review": {
+        "date": "2027-01-01",
+        "model": "GPT 6.2 Chat Thinking (ChatGPT)",
+        "status": "revised"
+      },
+      "navigation": "linked_page_contents"
     },
     {
       "path": "docs/SETUP_RELEASE.md",
-      "status": "existing_human_intro_retained"
+      "status": "existing_human_intro_retained",
+      "perspective_review": {
+        "date": "2027-01-01",
+        "model": "GPT 6.2 Chat Thinking (ChatGPT)",
+        "status": "revised"
+      },
+      "navigation": "linked_page_contents"
     },
     {
       "path": "docs/SOURCES.md",
-      "status": "human_intro_improved"
+      "status": "human_intro_improved",
+      "perspective_review": {
+        "date": "2027-01-01",
+        "model": "GPT 6.2 Chat Thinking (ChatGPT)",
+        "status": "revised"
+      },
+      "navigation": "linked_page_contents"
     },
     {
       "path": "docs/TROUBLESHOOTING.md",
-      "status": "human_intro_improved"
+      "status": "human_intro_improved",
+      "perspective_review": {
+        "date": "2027-01-01",
+        "model": "GPT 6.2 Chat Thinking (ChatGPT)",
+        "status": "revised"
+      },
+      "navigation": "linked_page_contents"
     },
     {
       "path": "docs/USAGE_BENCHMARK.md",
-      "status": "human_intro_improved"
+      "status": "human_intro_improved",
+      "perspective_review": {
+        "date": "2027-01-01",
+        "model": "GPT 6.2 Chat Thinking (ChatGPT)",
+        "status": "revised"
+      },
+      "navigation": "linked_page_contents"
     },
     {
       "path": "docs/VERIFIED_PROFILE.md",
-      "status": "human_intro_improved"
+      "status": "human_intro_improved",
+      "perspective_review": {
+        "date": "2027-01-01",
+        "model": "GPT 6.2 Chat Thinking (ChatGPT)",
+        "status": "revised"
+      },
+      "navigation": "linked_page_contents"
     },
     {
       "path": "docs/VOICE_GUIDED_APP_REFINEMENT.md",
-      "status": "human_intro_improved"
+      "status": "human_intro_improved",
+      "perspective_review": {
+        "date": "2027-01-01",
+        "model": "GPT 6.2 Chat Thinking (ChatGPT)",
+        "status": "revised"
+      },
+      "navigation": "linked_page_contents"
     },
     {
       "path": "docs/WORKFLOW.md",
-      "status": "existing_human_intro_retained"
+      "status": "existing_human_intro_retained",
+      "perspective_review": {
+        "date": "2027-01-01",
+        "model": "GPT 6.2 Chat Thinking (ChatGPT)",
+        "status": "revised"
+      },
+      "navigation": "linked_page_contents"
     },
     {
       "path": "docs/YOUTUBE_ACCEPTANCE_BATTERY.md",
-      "status": "human_intro_improved"
+      "status": "human_intro_improved",
+      "perspective_review": {
+        "date": "2027-01-01",
+        "model": "GPT 6.2 Chat Thinking (ChatGPT)",
+        "status": "revised"
+      },
+      "navigation": "linked_page_contents"
     }
   ],
-  "plain_language_suggestion": "Use ASD Simplified Technical English inspired wording, define tools before instructions and replace unexplained jargon in human sections. Technical references remain precise."
+  "plain_language_suggestion": "Use ASD Simplified Technical English inspired wording, define tools before instructions and replace unexplained jargon in human sections. Technical references remain precise.",
+  "editorial_review": {
+    "id": "GUIDE-PROSE-20270101",
+    "category": "Author perspective and navigation",
+    "tags": [
+      "author_voice",
+      "reader_perspective",
+      "table_of_contents",
+      "provenance"
+    ],
+    "scope": "All listed public guide pages; package and historical records retained; source checks only.",
+    "model": "GPT 6.2 Chat Thinking (ChatGPT)"
+  }
 }

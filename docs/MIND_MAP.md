@@ -29,6 +29,28 @@ See [private project calendar](PROJECT_CALENDAR.md) for owner scoped read only p
 
 See [request continuity](REQUEST_CONTINUITY.md) for deduplication and illustrative recurring job reviews.
 
+## Table of contents
+
+* [Choose a route](#choose-a-route)
+* [Website or desktop app](#website-or-desktop-app)
+* [Authorized cybersecurity workflow](#authorized-cybersecurity-workflow)
+* [Material behavior and limitations](#material-behavior-and-limitations)
+* [Offline setup companion](#offline-setup-companion)
+* [Companion release evidence](#companion-release-evidence)
+* [Context continuity](#context-continuity)
+* [Private profile continuity](#private-profile-continuity)
+* [Recursive Harness Improvement](#recursive-harness-improvement)
+* [New account to verified software delivery](#new-account-to-verified-software-delivery)
+* [Live feedback and autonomous development](#live-feedback-and-autonomous-development)
+* [User advocacy and writing](#user-advocacy-and-writing)
+* [Git and browser routes](#git-and-browser-routes)
+* [Reminder routes](#reminder-routes)
+* [Community contributions](#community-contributions)
+* [Model and agent routing](#model-and-agent-routing)
+* [Design and engineering](#design-and-engineering)
+* [Deep research and model choice](#deep-research-and-model-choice)
+* [Contributors and verification](#contributors-and-verification)
+
 ## Choose a route
 
 ```mermaid
@@ -123,7 +145,7 @@ flowchart TD
 
 See [verified private profile](VERIFIED_PROFILE.md). This is a documentation pattern, not a profile service.
 
-See [candid product evaluation](Product_Evaluation.md) for the owner reported experience, documented product constraints, evidence based improvement and [orchestration diagram](Orchestration.svg).
+See [candid product evaluation](Product_Evaluation.md) for my experience using Dots, documented product constraints, evidence based improvement and [orchestration diagram](Orchestration.svg).
 
 ## Recursive Harness Improvement
 

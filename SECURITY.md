@@ -15,6 +15,11 @@ This is a documentation toolkit. It contains no live credentials, installer, hos
 
 * Do not publish actual task, schedule, device, account or notification identifiers, raw Activity exports, private repository links or private evidence receipts. Use fictional IDs and aggregate or redacted results in public documentation.
 
+## Table of contents
+
+* [Standalone examples](#standalone-examples)
+* [Contributors and verification](#contributors-and-verification)
+
 ## Standalone examples
 
 The local schedule manager is example software that handles local records and draft handoffs. Its source tests do not establish a hosted Dot provider or live scheduled delivery. Never put real task histories, login data, private account identifiers or actual clipboard contents in this public repository.

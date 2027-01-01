@@ -11,6 +11,19 @@ Imagine asking a Dot to look for jobs while you are at work. It finds a good ope
 
 You can often reduce these interruptions by giving the Dot a clear task and permission to handle routine actions within that task. Some actions still need your involvement. This guide explains the difference, what you can change, and what you can do when the Dot gets stuck.
 
+## Table of contents
+
+* [Start with an interview](#start-with-an-interview)
+* [Choose how much you want to review](#choose-how-much-you-want-to-review)
+* [Why does Dots keep asking me to approve things?](#why-does-dots-keep-asking-me-to-approve-things)
+* [Where to review the controls](#where-to-review-the-controls)
+* [Let your Dot prepare purchases](#let-your-dot-prepare-purchases)
+* [What can go wrong with autonomous work?](#what-can-go-wrong-with-autonomous-work)
+* [Unrequested restrictions and real guardrails](#unrequested-restrictions-and-real-guardrails)
+* [Give the Dot a clear autonomy instruction](#give-the-dot-a-clear-autonomy-instruction)
+* [Instructions for the AI](#instructions-for-the-ai)
+* [Contributors and verification](#contributors-and-verification)
+
 ## Start with an interview
 
 Think of this as training a new assistant. Have a conversation about what you want done, the information it needs, the goal and the decisions it should make on your behalf. You can talk by voice, attach documents or give it useful links. It can read those materials first and ask about what is missing.
@@ -64,7 +77,7 @@ The aim is useful autonomy, not unlimited access. A well tested routine can run 
 
 ## Why does Dots keep asking me to approve things?
 
-In owner reported use, Dots can interrupt a workflow with repeated questions or approvals, even when the person wants routine work to continue. A request for approval can also leave a task waiting until the person returns. The frequency has not been measured across accounts; it depends on the task, model, app, account and settings.
+In my experience, Dots can interrupt a workflow with repeated questions or approvals, even when I want routine work to continue. A request for approval can also leave a task waiting until the person returns. The frequency has not been measured across accounts; it depends on the task, model, app, account and settings.
 
 One anonymized observed example from January 1, 2027 UTC: two existing local coding tasks remained waiting for approval across repeated checks. Independent cloud source fixes could still move forward, but the actual computer changes could not be verified. These are two real waiting states, not an approval frequency benchmark or proof that every action needs approval. This is why a job board should show which task needs the person and which tasks can continue.
 

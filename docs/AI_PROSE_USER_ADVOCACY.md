@@ -11,6 +11,17 @@ You want an AI to write something that sounds appropriate for you and helps you 
 
 **Use case PR01.** Write for the actual user and reader, rather than allowing private deliberation or generic model wording to become part of an outgoing document or product. This guide incorporates the public [AI Prose standard](https://github.com/PurpleIndustriesAI/AI_Prose) and [client advocacy guidance](https://github.com/PurpleIndustriesAI/AI_Prose/blob/main/docs/CLIENT_ADVOCACY.md). Sources and examples checked January 1, 2027 UTC. The examples are anonymous paraphrases of recurring editorial corrections, not private records or claims about a particular person.
 
+## Table of contents
+
+* [Make technical writing easy to read](#make-technical-writing-easy-to-read)
+* [Immediate user prompt](#immediate-user-prompt)
+* [Typical failures and better wording](#typical-failures-and-better-wording)
+* [When an AI writes instructions to itself instead of the reader](#when-an-ai-writes-instructions-to-itself-instead-of-the-reader)
+* [Write from the intended author’s perspective](#write-from-the-intended-authors-perspective)
+* [AI instructions and verification](#ai-instructions-and-verification)
+* [Products, models, cost and evidence](#products-models-cost-and-evidence)
+* [Contributors and verification](#contributors-and-verification)
+
 ## Make technical writing easy to read
 
 Use plain language as a suggested writing style. The official [ASD Simplified Technical English site](https://www.asd-ste100.org/) describes a controlled language designed for technical documentation. Take inspiration from its focus on understandable wording. This guide does not claim formal conformity with ASD-STE100 or reproduce the standard.
@@ -54,6 +65,12 @@ An AI sometimes writes a useful explanation, then appends a sentence meant to co
 A contrast such as “Rather than claiming...” can make a useful update sound like an unsolicited warning. Review the actual outcome, not an imagined bad result. For example: “The patch passed the source tests. Next, test the installed app.” State any material uncertainty plainly beside the evidence it affects. The wording cue does not establish an unwanted product limitation; check the actual behavior.
 
 Reader instructions explain how a person can achieve a result. Agent instructions define how the AI should behave. Keep the second kind in a clearly named section after the explanation, or in a linked technical page. A necessary limitation can be explained once in natural language beside the relevant feature.
+
+## Write from the intended author’s perspective
+
+If I am publishing a guide under my name, write it in my voice. Use first person for experiences and recommendations I actually shared, and address the reader as you when explaining a task. For example, if I experienced a stall, write “I experienced a stall in the app.” If another person performed a test, describe what the test showed and keep their credit in the evidence record.
+
+Keep the original evidence, unknowns, measurements and permissions accurate. Maintain the writer, executor and reviewer credits in the attribution record. Use a linked table of contents near the beginning of every guide so readers can find sections without scrolling.
 
 ## AI instructions and verification
 

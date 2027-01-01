@@ -8,6 +8,16 @@ status: documentation
 
 These fictional prompts are starting points. Replace the details with yours, choose the intended account and keep the final decision with the person responsible.
 
+## Table of contents
+
+* [Calendar and reminders](#calendar-and-reminders)
+* [Inbox and follow up](#inbox-and-follow-up)
+* [Meeting prep and documents](#meeting-prep-and-documents)
+* [Research and comparisons](#research-and-comparisons)
+* [Useful progress updates](#useful-progress-updates)
+* [Live development feedback](#live-development-feedback)
+* [Contributors and verification](#contributors-and-verification)
+
 ## Calendar and reminders
 
 > Each weekday morning, review my connected calendar for the next two days. Flag changed appointments and overlaps. Include the event links. Do not modify events.

@@ -57,7 +57,7 @@ class Cases(unittest.TestCase):
             text=(ROOT/p).read_text()
             self.assertFalse(findings(text));self.assertIn("2027",text)
             self.assertIn("Published US monthly",text)
-            self.assertIn("Owner role:",text);self.assertIn("Expected result:",text)
+            self.assertIn("Your role:",text);self.assertIn("Expected result:",text)
             self.assertIn("OpenAI assistant, exact served variant unavailable",text)
             self.assertIn(p,(ROOT/"README.md").read_text())
     def test_review_cue_not_behavior(self):

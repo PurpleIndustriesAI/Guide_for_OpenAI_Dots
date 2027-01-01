@@ -8,7 +8,16 @@ status: documentation
 
 If your Dot keeps asking you for information you already gave it, a private profile can help. Keep important facts and source documents in one place, then let the Dot use the relevant confirmed information for a new job rather than asking you to repeat it. You decide what is stored and where it can be used.
 
-Author: Astra, OpenAI assistant; exact served model revision unavailable. This is a generic documentation pattern, not a service that collects or synchronizes personal information.
+This is a generic documentation pattern, not a service that collects or synchronizes personal information.
+
+## Table of contents
+
+* [Keep one private source of truth](#keep-one-private-source-of-truth)
+* [Field level evidence and timestamps](#field-level-evidence-and-timestamps)
+* [Use the profile narrowly before work](#use-the-profile-narrowly-before-work)
+* [Fictional example and audit practice](#fictional-example-and-audit-practice)
+* [Qwen 4 35B implementation guidance](#qwen-4-35b-implementation-guidance)
+* [Contributors and verification](#contributors-and-verification)
 
 ## Keep one private source of truth
 
@@ -23,7 +32,7 @@ Give every fact a stable ID, category, state, value only when appropriate, preci
 | State | Interpretation and action |
 | --- | --- |
 | Verified | Exact compatible evidence was inspected, and the fact was observed or explicitly confirmed by the owner within its scope. Record the source, date and next review requirement. |
-| Pending | A plausible detail or owner report needs the relevant additional source. Keep only what is necessary; do not promote it merely because it appears repeatedly. |
+| Pending | A plausible detail or personal account needs the relevant additional source. Keep only what is necessary; do not promote it merely because it appears repeatedly. |
 | Conflicted | Two relevant sources disagree. Preserve both private references and dates, state the unresolved difference, and hold uses that depend on a single answer. |
 | Superseded | A newer applicable verified correction explicitly replaces an older fact. Preserve the prior record only for a legitimate retention need and link the new stable record. |
 
@@ -54,3 +63,5 @@ For a practical job search application, see [autonomous job applications and acc
 ## Contributors and verification
 
 Opening and latest wording: Orion, OpenAI assistant; exact served model unavailable. Earlier technical body: Astra source worker; exact served model unavailable. Detailed section attribution is recorded in the [attribution index](SECTION_ATTRIBUTION.json).
+
+Writing credit: Astra, OpenAI assistant; exact served model revision unavailable. See [the section attribution record](SECTION_ATTRIBUTION.json).

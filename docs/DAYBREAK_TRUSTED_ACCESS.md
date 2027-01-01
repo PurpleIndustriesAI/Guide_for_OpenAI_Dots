@@ -10,6 +10,16 @@ If you work in cybersecurity, some legitimate defensive tasks need more speciali
 
 Official public references checked January 1, 2027 UTC. This independent guide explains eligibility, actual approved model access and a secure defensive workflow. It is not an application, proof of individual enrollment, a credential, an unrestricted security tool or a promise of reduced refusals. Always check the current program controls and your actual eligible account.
 
+## Table of contents
+
+* [Which route fits your work?](#which-route-fits-your-work)
+* [Blue for individuals: human setup](#blue-for-individuals-human-setup)
+* [Blue and Red for organizations](#blue-and-red-for-organizations)
+* [Which model is actually supported?](#which-model-is-actually-supported)
+* [Costs and budget](#costs-and-budget)
+* [Bounded defensive workflow: fictional repository review](#bounded-defensive-workflow-fictional-repository-review)
+* [Contributors and verification](#contributors-and-verification)
+
 ## Which route fits your work?
 
 | Route | Appropriate scope | Availability |

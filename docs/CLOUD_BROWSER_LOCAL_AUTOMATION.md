@@ -4,6 +4,15 @@ Your Dot can sometimes open a website on its own cloud computer or use an app yo
 
 Topic GUIDE34. Source author: Astra, exact served model revision unavailable. Official references checked January 1, 2027 UTC. This guide helps you choose where the AI works and how to check its result.
 
+## Table of contents
+
+* [Which route should I use?](#which-route-should-i-use)
+* [Website sign in without exposing credentials](#website-sign-in-without-exposing-credentials)
+* [Store important information securely](#store-important-information-securely)
+* [Named workflow: website to desktop](#named-workflow-website-to-desktop)
+* [Evidence and limits](#evidence-and-limits)
+* [Contributors and verification](#contributors-and-verification)
+
 ## Which route should I use?
 
 | Route | Appropriate use | Important boundary |

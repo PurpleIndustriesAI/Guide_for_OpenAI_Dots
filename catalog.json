@@ -11,7 +11,9 @@
         "usage",
         "skydive",
         "persistent_astra",
-        "cost"
+        "cost",
+        "author_voice",
+        "table_of_contents"
       ],
       "document": "docs/COST_MINIMIZATION.md"
     },
@@ -41,7 +43,9 @@
         "desktop_app",
         "website",
         "mobile",
-        "device_acceptance"
+        "device_acceptance",
+        "author_voice",
+        "table_of_contents"
       ],
       "document": "docs/WORKFLOW.md"
     },
@@ -51,7 +55,9 @@
       "tags": [
         "acceptance",
         "rollback",
-        "receipts"
+        "receipts",
+        "author_voice",
+        "table_of_contents"
       ],
       "document": "docs/RELIABILITY.md"
     },
@@ -60,7 +66,9 @@
       "category": "Prompts",
       "tags": [
         "instructions",
-        "coordination"
+        "coordination",
+        "author_voice",
+        "table_of_contents"
       ],
       "document": "docs/PROMPTS.md"
     },
@@ -69,7 +77,9 @@
       "category": "Operations",
       "tags": [
         "job_board",
-        "ledger"
+        "ledger",
+        "author_voice",
+        "table_of_contents"
       ],
       "document": "docs/JOB_BOARD.md"
     },
@@ -79,7 +89,9 @@
       "tags": [
         "benchmarks",
         "cost",
-        "worksheet"
+        "worksheet",
+        "author_voice",
+        "table_of_contents"
       ],
       "document": "docs/MEASUREMENT.md"
     },
@@ -88,7 +100,9 @@
       "category": "Security",
       "tags": [
         "privacy",
-        "permissions"
+        "permissions",
+        "author_voice",
+        "table_of_contents"
       ],
       "document": "SECURITY.md"
     },
@@ -103,7 +117,9 @@
         "Qwen4",
         "task_message",
         "matched_comparison",
-        "checkpoint_identity"
+        "checkpoint_identity",
+        "author_voice",
+        "table_of_contents"
       ],
       "document": "docs/SCHEDULING.md"
     },
@@ -113,7 +129,9 @@
       "tags": [
         "wiki",
         "index",
-        "source"
+        "source",
+        "author_voice",
+        "table_of_contents"
       ],
       "document": "docs/LLM_WIKI.md"
     },
@@ -123,7 +141,9 @@
       "tags": [
         "map",
         "workflow",
-        "acceptance"
+        "acceptance",
+        "author_voice",
+        "table_of_contents"
       ],
       "document": "docs/MIND_MAP.md"
     },
@@ -145,7 +165,9 @@
         "calendar",
         "agenda",
         "privacy",
-        "receipts"
+        "receipts",
+        "author_voice",
+        "table_of_contents"
       ],
       "document": "docs/PROJECT_CALENDAR.md"
     },
@@ -158,7 +180,9 @@
         "job_board",
         "attribution",
         "receipts",
-        "Qwen4"
+        "Qwen4",
+        "author_voice",
+        "table_of_contents"
       ],
       "document": "docs/REQUEST_CONTINUITY.md"
     },
@@ -172,7 +196,9 @@
         "desktop_app",
         "website",
         "mobile",
-        "device_acceptance"
+        "device_acceptance",
+        "author_voice",
+        "table_of_contents"
       ],
       "document": "docs/GETTING_STARTED.md"
     },
@@ -183,7 +209,9 @@
         "calendar",
         "email",
         "documents",
-        "reminders"
+        "reminders",
+        "author_voice",
+        "table_of_contents"
       ],
       "document": "docs/EVERYDAY_WORKFLOWS.md"
     },
@@ -198,7 +226,9 @@
         "desktop_app",
         "website",
         "mobile",
-        "device_acceptance"
+        "device_acceptance",
+        "author_voice",
+        "table_of_contents"
       ],
       "document": "docs/COMPUTERS_AND_PERMISSIONS.md"
     },
@@ -209,7 +239,9 @@
         "github",
         "codex",
         "review",
-        "Qwen4"
+        "Qwen4",
+        "author_voice",
+        "table_of_contents"
       ],
       "document": "docs/DEVELOPER_PLAYBOOK.md"
     },
@@ -219,7 +251,9 @@
       "tags": [
         "troubleshooting",
         "receipt",
-        "recovery"
+        "recovery",
+        "author_voice",
+        "table_of_contents"
       ],
       "document": "docs/TROUBLESHOOTING.md"
     },
@@ -229,7 +263,9 @@
       "tags": [
         "primary_sources",
         "dates",
-        "verification"
+        "verification",
+        "author_voice",
+        "table_of_contents"
       ],
       "document": "docs/SOURCES.md"
     },
@@ -241,7 +277,9 @@
         "compatibility",
         "distribution",
         "release",
-        "verification"
+        "verification",
+        "author_voice",
+        "table_of_contents"
       ],
       "document": "docs/DOTS_ACCESS.md"
     },
@@ -254,7 +292,9 @@
         "cross_platform",
         "human",
         "agent",
-        "release"
+        "release",
+        "author_voice",
+        "table_of_contents"
       ],
       "document": "docs/SETUP_RELEASE.md"
     },
@@ -273,7 +313,9 @@
         "provenance",
         "approval",
         "source_locator",
-        "development_impact"
+        "development_impact",
+        "author_voice",
+        "table_of_contents"
       ],
       "document": "docs/LIMITATIONS.md"
     },
@@ -287,7 +329,9 @@
         "receipts",
         "blockers",
         "memory",
-        "Qwen4"
+        "Qwen4",
+        "author_voice",
+        "table_of_contents"
       ],
       "document": "docs/CONTEXT_CONTINUITY.md"
     },
@@ -301,7 +345,9 @@
         "verification",
         "conflict",
         "privacy",
-        "Qwen4"
+        "Qwen4",
+        "author_voice",
+        "table_of_contents"
       ],
       "document": "docs/VERIFIED_PROFILE.md"
     },
@@ -314,7 +360,9 @@
         "context",
         "receipts",
         "Qwen4",
-        "security"
+        "security",
+        "author_voice",
+        "table_of_contents"
       ],
       "document": "docs/Product_Evaluation.md"
     },
@@ -330,7 +378,9 @@
         "astra",
         "recursive_improvement",
         "cost",
-        "timing"
+        "timing",
+        "author_voice",
+        "table_of_contents"
       ],
       "document": "docs/USAGE_BENCHMARK.md"
     },
@@ -345,7 +395,9 @@
         "actual_receipts",
         "recursive_improvement",
         "native_acceptance",
-        "measurement"
+        "measurement",
+        "author_voice",
+        "table_of_contents"
       ],
       "document": "docs/AUTOMATION_BOT_CASE_STUDY.md"
     },
@@ -357,7 +409,9 @@
         "live_feedback",
         "recursive_harness_improvement",
         "cost",
-        "acceptance"
+        "acceptance",
+        "author_voice",
+        "table_of_contents"
       ],
       "document": "docs/VOICE_GUIDED_APP_REFINEMENT.md"
     },
@@ -370,7 +424,9 @@
         "qwen",
         "recursive_harness_improvement",
         "cost",
-        "acceptance"
+        "acceptance",
+        "author_voice",
+        "table_of_contents"
       ],
       "document": "docs/AUTONOMOUS_APP_REFINEMENT.md"
     },
@@ -382,7 +438,9 @@
         "computer_use",
         "fixture",
         "native_acceptance",
-        "cost"
+        "cost",
+        "author_voice",
+        "table_of_contents"
       ],
       "document": "docs/YOUTUBE_ACCEPTANCE_BATTERY.md"
     },
@@ -396,7 +454,9 @@
         "computer_use",
         "recursive_harness_improvement",
         "acceptance",
-        "cost"
+        "cost",
+        "author_voice",
+        "table_of_contents"
       ],
       "document": "docs/EMAIL_COMPOSITION_FIELD_REPAIR.md"
     },
@@ -412,7 +472,9 @@
         "defensive_review",
         "security_keys",
         "model_access",
-        "costs"
+        "costs",
+        "author_voice",
+        "table_of_contents"
       ],
       "document": "docs/DAYBREAK_TRUSTED_ACCESS.md"
     },
@@ -427,7 +489,9 @@
         "knowledge_store",
         "wiki",
         "pstack",
-        "verification"
+        "verification",
+        "author_voice",
+        "table_of_contents"
       ],
       "document": "docs/GIT_KNOWLEDGE_STORE.md"
     },
@@ -442,7 +506,9 @@
         "permissions",
         "route",
         "verification",
-        "secure_storage"
+        "secure_storage",
+        "author_voice",
+        "table_of_contents"
       ],
       "document": "docs/CLOUD_BROWSER_LOCAL_AUTOMATION.md"
     },
@@ -455,7 +521,9 @@
         "privacy",
         "punctuation",
         "cost",
-        "acceptance"
+        "acceptance",
+        "author_voice",
+        "table_of_contents"
       ],
       "document": "docs/AI_PROSE_USER_ADVOCACY.md"
     },
@@ -469,7 +537,9 @@
         "git",
         "qwen",
         "context",
-        "maintenance"
+        "maintenance",
+        "author_voice",
+        "table_of_contents"
       ],
       "document": "docs/PROJECT_INSTRUCTION_PACKS.md"
     },
@@ -485,7 +555,9 @@
         "Qwen4",
         "task_message",
         "owner_observation",
-        "matched_comparison"
+        "matched_comparison",
+        "author_voice",
+        "table_of_contents"
       ],
       "document": "docs/EXTERNAL_REMINDERS.md"
     },
@@ -500,7 +572,9 @@
         "automation",
         "email",
         "discord",
-        "simple_english"
+        "simple_english",
+        "author_voice",
+        "table_of_contents"
       ],
       "document": "docs/BEGINNER_QUICK_START.md"
     },
@@ -518,7 +592,9 @@
         "antifeatures",
         "initial_interview",
         "wallet",
-        "payments"
+        "payments",
+        "author_voice",
+        "table_of_contents"
       ],
       "document": "docs/AUTONOMY_AND_APPROVALS.md"
     },
@@ -534,7 +610,9 @@
         "approval",
         "receipts",
         "qwen",
-        "testing"
+        "testing",
+        "author_voice",
+        "table_of_contents"
       ],
       "document": "docs/AUTONOMOUS_JOB_APPLICATIONS.md"
     },
@@ -549,7 +627,9 @@
         "redaction",
         "zip",
         "review",
-        "organization"
+        "organization",
+        "author_voice",
+        "table_of_contents"
       ],
       "document": "docs/DOCUMENT_EVIDENCE_PACKAGES.md"
     },
@@ -564,7 +644,9 @@
         "resume",
         "beginner",
         "consent",
-        "portable"
+        "portable",
+        "author_voice",
+        "table_of_contents"
       ],
       "document": "docs/CAREER_INTAKE_BY_VOICE.md"
     },
@@ -580,7 +662,9 @@
         "retrieval",
         "agent_instructions",
         "welcome",
-        "contextual_recommendations"
+        "contextual_recommendations",
+        "author_voice",
+        "table_of_contents"
       ],
       "document": "docs/AI_GUIDE_BOOTSTRAP.md"
     },
@@ -595,7 +679,9 @@
         "owner_review",
         "privacy",
         "model_attribution",
-        "Qwen4"
+        "Qwen4",
+        "author_voice",
+        "table_of_contents"
       ],
       "document": "CONTRIBUTING.md"
     },
@@ -616,7 +702,9 @@
         "actual_model",
         "employment",
         "model_escalation",
-        "capability_gap"
+        "capability_gap",
+        "author_voice",
+        "table_of_contents"
       ],
       "document": "docs/MODEL_ROUTING.md"
     },
@@ -636,7 +724,9 @@
         "stl",
         "3mf",
         "qwen",
-        "acceptance"
+        "acceptance",
+        "author_voice",
+        "table_of_contents"
       ],
       "document": "docs/CAD_MACHINING_LIVE.md"
     },
@@ -652,7 +742,9 @@
         "independent_review",
         "validation",
         "cost",
-        "qwen"
+        "qwen",
+        "author_voice",
+        "table_of_contents"
       ],
       "document": "docs/DEEP_RESEARCH_PLAYBOOK.md"
     }

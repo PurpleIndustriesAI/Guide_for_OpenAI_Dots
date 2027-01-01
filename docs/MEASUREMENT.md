@@ -12,6 +12,14 @@ When comparing two ways of using AI, count finished results, not just how many m
 
 The direct Dot shared allowance deduction is currently zero under the published terms. This is a route classification, not an account measurement or a claim about separate charges. A separately launched Astra, ChatGPT or Codex task must be classified by its actual product and meter.
 
+## Table of contents
+
+* [Equal scope example](#equal-scope-example)
+* [Classify a computer task by actual route](#classify-a-computer-task-by-actual-route)
+* [How to measure fairly](#how-to-measure-fairly)
+* [Dated app refinement use cases](#dated-app-refinement-use-cases)
+* [Contributors and verification](#contributors-and-verification)
+
 ## Equal scope example
 
 All four routes must deliver the same feature, regression tests, documentation, independent review and verified release. The following numbers are fictional purchased credit equivalents for comparison only. They are not measured usage or a quote for an included plan.

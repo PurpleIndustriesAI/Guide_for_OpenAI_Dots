@@ -10,6 +10,16 @@ tags: [offline, setup, cross_platform, human, agent, release]
 
 The independent [Dots Setup Guide app](../apps/dots_setup_guide/README.md) helps a person or an agent prepare a supported setup and first task. It is a local guide, not OpenAI software, a Dot installer, or a way to provision an account.
 
+## Table of contents
+
+* [One minute human path](#one-minute-human-path)
+* [Agent path](#agent-path)
+* [Platform and account scope](#platform-and-account-scope)
+* [Material limitations](#material-limitations)
+* [Published offline release](#published-offline-release)
+* [Test evidence](#test-evidence)
+* [Contributors and verification](#contributors-and-verification)
+
 ## One minute human path
 
 1. Obtain the published portable package linked below, verify its SHA256, extract it to a folder you choose and open its `index.html` in a desktop browser. No installation or account credentials are required by the guide.

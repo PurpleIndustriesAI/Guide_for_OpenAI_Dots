@@ -12,6 +12,16 @@ Imagine asking a Dot to repair a broken feature in an app. You want it to figure
 
 Work on one small, clear change at a time. Editing code, turning the code into a program and installing it on your computer are separate steps. Parallel work is useful when the tasks do not compete for the same code, files, credentials, devices or budget.
 
+## Table of contents
+
+* [One change, one accountable owner](#one-change-one-accountable-owner)
+* [Compact job record](#compact-job-record)
+* [Requested behavior and material limitations](#requested-behavior-and-material-limitations)
+* [Repository access and first change](#repository-access-and-first-change)
+* [Safe release](#safe-release)
+* [Qwen 4 35B and other routine workers](#qwen-4-35b-and-other-routine-workers)
+* [Contributors and verification](#contributors-and-verification)
+
 ## One change, one accountable owner
 
 > Fix the fictional dashboard's incorrect empty state. Preserve existing permissions and the public API. Start from the approved revision. Add a regression test, independently review the exact candidate and return the resulting revision, tests and rollback. Do not merge or deploy until authorized.

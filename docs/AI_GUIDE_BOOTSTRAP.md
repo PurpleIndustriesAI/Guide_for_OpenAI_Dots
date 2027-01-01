@@ -10,6 +10,16 @@ status: documented_and_read_only_tested
 
 The easiest way to start is to hand the AI this guide and tell it what you want done. You can ask it to pick the appropriate routine, explain the steps as you go and help you accomplish a goal. You do not need to learn every feature first.
 
+## Table of contents
+
+* [Start in a minute](#start-in-a-minute)
+* [What your AI should show immediately](#what-your-ai-should-show-immediately)
+* [Pick a routine](#pick-a-routine)
+* [A real test of using the guide link](#a-real-test-of-using-the-guide-link)
+* [Testing the immediate welcome](#testing-the-immediate-welcome)
+* [Instructions for the AI](#instructions-for-the-ai)
+* [Contributors and verification](#contributors-and-verification)
+
 ## Start in a minute
 
 1. Open a conversation with your Dot or other AI that can read a public web link.

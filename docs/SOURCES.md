@@ -48,6 +48,21 @@ Checked December 31, 2026. The guide is independent documentation. These officia
 | [Scheduled tasks](https://help.openai.com/en/articles/10291617-scheduled-tasks-in-chatgpt) | Active limits, cadence, eligible events, task copies and permissions |
 | [OpenAI status](https://status.openai.com/) | Service status reference, not an account diagnosis |
 
+## Table of contents
+
+* [App refinement source check](#app-refinement-source-check)
+* [How to maintain this guide](#how-to-maintain-this-guide)
+* [Setup companion references](#setup-companion-references)
+* [Git and browser route references](#git-and-browser-route-references)
+* [Instruction scaffolding](#instruction-scaffolding)
+* [External reminders](#external-reminders)
+* [Beginner and plain language references](#beginner-and-plain-language-references)
+* [Approval and autonomy references](#approval-and-autonomy-references)
+* [Autonomous application workflow](#autonomous-application-workflow)
+* [Plus plan and practical workflow references](#plus-plan-and-practical-workflow-references)
+* [Added January 1, 2027](#added-january-1-2027)
+* [Contributors and verification](#contributors-and-verification)
+
 ## App refinement source check
 
 January 1, 2027, 05:41 UTC.
@@ -94,7 +109,7 @@ January 1, 2027 UTC: [ASD Simplified Technical English](https://www.asd-ste100.o
 
 ## Approval and autonomy references
 
-January 1, 2027 UTC: [Dot controls](https://learn.chatgpt.com/docs/dots/controls), [Computer Use](https://learn.chatgpt.com/docs/computer-use) and [Dot connections](https://learn.chatgpt.com/docs/dots/computers-and-apps). The guide compares actual documented control types, owner reported interruption examples and scoped autonomous workflows; no measured approval frequency.
+January 1, 2027 UTC: [Dot controls](https://learn.chatgpt.com/docs/dots/controls), [Computer Use](https://learn.chatgpt.com/docs/computer-use) and [Dot connections](https://learn.chatgpt.com/docs/dots/computers-and-apps). The guide compares actual documented control types, examples of interruptions I have experienced and scoped autonomous workflows; no measured approval frequency.
 
 ## Autonomous application workflow
 

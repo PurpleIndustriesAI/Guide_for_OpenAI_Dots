@@ -12,11 +12,19 @@ If an automation bot types your email message into the subject line or selects t
 
 Product and rates checked January 1, 2027 at 05:41 UTC. Before the job, confirm account and route availability, actual client and model, permission scope, usage and current price.
 
+## Table of contents
+
+* [Immediate user prompt](#immediate-user-prompt)
+* [AI execution SOP](#ai-execution-sop)
+* [Positive and negative controls](#positive-and-negative-controls)
+* [Products, models and costs](#products-models-and-costs)
+* [Contributors and verification](#contributors-and-verification)
+
 ## Immediate user prompt
 
 > Fix the automation bot so it selects the exact approved sender account, recipient, subject and message body. In a fictional draft, reproduce the original account and body placement failure, repair the smallest cause, then verify all four fields. Do not send the email unless I separately authorize the exact message and destination.
 
-Owner role: provide the intended account and draft scope privately, approve any actual send separately, and review the corrected draft. Expected result: verified exact field placement, correct account context, unchanged unrelated drafts, and no duplicate or unauthorized send.
+Your role: provide the intended account and draft scope privately, approve any actual send separately, and review the corrected draft. Expected result: verified exact field placement, correct account context, unchanged unrelated drafts, and no duplicate or unauthorized send.
 
 ## AI execution SOP
 

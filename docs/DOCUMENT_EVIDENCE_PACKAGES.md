@@ -11,6 +11,15 @@ Imagine having a folder full of receipts, screenshots, letters and other records
 
 This is useful for personal records, customer disputes, business projects and research. The important part is to preserve the original files and make the package appropriate for the person receiving it.
 
+## Table of contents
+
+* [Start with the original files](#start-with-the-original-files)
+* [What you might ask](#what-you-might-ask)
+* [Redaction and accessibility](#redaction-and-accessibility)
+* [A useful quality check](#a-useful-quality-check)
+* [Instructions for the AI](#instructions-for-the-ai)
+* [Contributors and verification](#contributors-and-verification)
+
 ## Start with the original files
 
 1. Give the Dot access to a folder or attach only the relevant files.

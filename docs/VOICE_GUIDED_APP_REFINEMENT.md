@@ -15,6 +15,15 @@ Product sources checked January 1, 2027 at 05:41 UTC. Before each session, check
 
 This is an instructional walkthrough for live app refinement. The specific example below is not a measured deployment.
 
+## Table of contents
+
+* [Human setup](#human-setup)
+* [A complete example](#a-complete-example)
+* [Copyable coordinator and local worker instructions](#copyable-coordinator-and-local-worker-instructions)
+* [Products, models and cost](#products-models-and-cost)
+* [Feedback record and privacy](#feedback-record-and-privacy)
+* [Contributors and verification](#contributors-and-verification)
+
 ## Human setup
 
 1. Open the current ChatGPT mobile app, desktop app or desktop browser with access to Dots. Open your Dot and select the phone button if available. Type links or an image in the conversation while speaking if that is clearer. The [official Dot call guide](https://learn.chatgpt.com/docs/dots/channels) documents calls and text together; assigned work can continue after the conversation ends.
@@ -24,16 +33,16 @@ This is an instructional walkthrough for live app refinement. The specific examp
 
 ## A complete example
 
-Owner role: describe the desired app behavior, authorize the intended target, and retest the actual result. Expected result: a verified correction that preserves existing controls.
+Your role: describe the desired app behavior, authorize the intended target, and retest the actual result. Expected result: a verified correction that preserves existing controls.
 
 Say: “In my test app, clicking Hide details leaves a blank strip at the right. I want the full list to use that space, with the details button still visible. Preserve the other controls and show me the result before changing anything else.”
 
-The coordinator records an actual screenshot or an exact visible state only if it can observe it. When it cannot, label it as owner reported and request the smallest relevant screenshot or reproduction from the authorized app. Do not expose unrelated windows. For each spoken change, capture a stable job ID and confirm the desired behavior in short positive terms:
+The coordinator records an actual screenshot or an exact visible state only if it can observe it. When it cannot, label it as a report awaiting direct verification and request the smallest relevant screenshot or reproduction from the authorized app. Do not expose unrelated windows. For each spoken change, capture a stable job ID and confirm the desired behavior in short positive terms:
 
 | Field | Fictional example |
 | --- | --- |
 | Desired outcome | List expands into the space while the details button remains visible |
-| Current observation | Owner reports blank strip after hiding details |
+| Current observation | You see a blank strip after hiding details; direct verification pending |
 | Expected and negative case | Hide and Show both work; blank strip must disappear |
 | Original source | Exact repository revision and affected component, still to be verified |
 | New evidence | Before and after screenshot or accessibility and layout measurement |

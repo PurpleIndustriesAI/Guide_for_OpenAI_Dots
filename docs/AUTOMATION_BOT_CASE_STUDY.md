@@ -10,6 +10,15 @@ Can a smaller local AI learn to handle a job it previously failed? This case stu
 
 Measured engineering case study, January 1, 2027 UTC. The Automation Bot Program is an anonymous local automation development project. The goal is to make a smaller model reliably carry out routine work and eventually qualify it for selected development jobs. This account uses only approved anonymous aggregate observations; original private inputs, logs, host identity and account records are retained separately. A source fixture score, actual model inference result and a verified computer effect are separate kinds of evidence.
 
+## Table of contents
+
+* [What Recursive Harness Improvement means](#what-recursive-harness-improvement-means)
+* [What actually happened](#what-actually-happened)
+* [What the coordinator did](#what-the-coordinator-did)
+* [Reproduce the qualification loop on your own system](#reproduce-the-qualification-loop-on-your-own-system)
+* [Measurement and promotion gates](#measurement-and-promotion-gates)
+* [Contributors and verification](#contributors-and-verification)
+
 ## What Recursive Harness Improvement means
 
 Recursive Harness Improvement is the repeated improvement of prompts, tool contracts, execution guards, deterministic validators, receipts and recovery procedures around a model. Model training or fine tuning is a separate process that updates model parameters using labeled or unlabeled data. This case study records changes to external instructions and tooling, with no actual model weight change. Models with fewer parameters may benefit from smaller steps, explicit inputs, expected output shapes and concrete error handling, but parameter count alone does not predict capability. Test the actual model, tools and task before changing its responsibilities.

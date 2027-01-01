@@ -25,6 +25,11 @@ Use a stable record for every intended effect. Keep attempts and notifications s
 | Stage timestamps | Separate accepted, started, tested, reviewed, published, installed and verified times |
 | Rollback reference | Restore previously accepted behavior |
 
+## Table of contents
+
+* [Sample job board](#sample-job-board)
+* [Contributors and verification](#contributors-and-verification)
+
 ## Sample job board
 
 Fictional sample; all IDs, counts and receipts are invented for illustration.

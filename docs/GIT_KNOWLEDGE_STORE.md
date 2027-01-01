@@ -4,6 +4,17 @@ Think of Git as a history of changes to your project, and GitHub as one place to
 
 Topic GUIDE33. Public guide source author: Astra, exact served model revision unavailable. References checked January 1, 2027 UTC. This workflow is an independent recommendation, not a built in Dot feature.
 
+## Table of contents
+
+* [Choose the authoritative repository](#choose-the-authoritative-repository)
+* [Organize knowledge for people and agents](#organize-knowledge-for-people-and-agents)
+* [Repo Clean Protocol before publication](#repo-clean-protocol-before-publication)
+* [Check a group of repositories before sharing them](#check-a-group-of-repositories-before-sharing-them)
+* [Named workflow: exact Git delivery](#named-workflow-exact-git-delivery)
+* [Continuous integration and money](#continuous-integration-and-money)
+* [Provenance and depth before parallel work](#provenance-and-depth-before-parallel-work)
+* [Contributors and verification](#contributors-and-verification)
+
 ## Choose the authoritative repository
 
 | Term | Meaning | When to use |

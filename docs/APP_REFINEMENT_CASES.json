@@ -72,7 +72,7 @@
         "owner_role": "Describe goal, authorize target and retest actual result.",
         "expected_result": "The exact app behavior is verified and existing controls remain accessible.",
         "execution_steps": [
-          "Capture observed and owner reported states separately.",
+          "Capture directly observed states and personal reports separately.",
           "Bind exact source and target.",
           "Assign one source writer and independent reviewer.",
           "Verify changed hashes and normal release.",

@@ -10,6 +10,15 @@ Dots Access is an independent companion concept documented here, separate from O
 
 Read the [public compatibility record](dots_access_compatibility.json) for the current publication state. An empty compatibility list means no public combination has been verified. It does not mean any particular installed copy is compatible or incompatible. A source test or an acceptance result from a separate installation cannot establish a public release.
 
+## Table of contents
+
+* [Start with supported OpenAI Dots access](#start-with-supported-openai-dots-access)
+* [Before publishing any companion release](#before-publishing-any-companion-release)
+* [Update and verify](#update-and-verify)
+* [What is public today](#what-is-public-today)
+* [Qwen 4 35B maintenance guide](#qwen-4-35b-maintenance-guide)
+* [Contributors and verification](#contributors-and-verification)
+
 ## Start with supported OpenAI Dots access
 
 1. Follow [Getting started with your Dot](https://help.openai.com/en/articles/20001530-getting-started-with-your-dot) on your eligible account. No third party companion is required for this normal connection.

@@ -18,7 +18,7 @@ class Contributions(unittest.TestCase):
     def test_navigation_and_owner_review(self):
         guide=(ROOT/'CONTRIBUTING.md').read_text();readme=(ROOT/'README.md').read_text()
         self.assertIn('](CONTRIBUTING.md)',readme)
-        self.assertIn('owner reviews and approves',guide)
+        self.assertIn('I review and approve changes before merging to main',guide)
         self.assertIn('before merging to main',guide)
         self.assertIn('fictional',guide);self.assertIn('Qwen 4 35B',guide)
         self.assertEqual(next(x['document'] for x in json.loads((ROOT/'catalog.json').read_text())['topics'] if x['id']=='GUIDE44'),'CONTRIBUTING.md')

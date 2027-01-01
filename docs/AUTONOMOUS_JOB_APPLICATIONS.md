@@ -11,6 +11,19 @@ Suppose you want to find a new job without spending your evenings filling out th
 
 Start with a career interview. Give the Dot your resume and any relevant records, describe the work you want and let it ask the remaining questions. Once you review its private profile, it can use those answers throughout your search rather than asking you to fill out the same information each time.
 
+## Table of contents
+
+* [1. Set the goal and the limits](#1-set-the-goal-and-the-limits)
+* [2. Prepare information once](#2-prepare-information-once)
+* [3. Connect the tools](#3-connect-the-tools)
+* [4. Let the Dot create a needed account](#4-let-the-dot-create-a-needed-account)
+* [5. Run the application loop](#5-run-the-application-loop)
+* [6. Handle repeated approval questions](#6-handle-repeated-approval-questions)
+* [7. Copyable autonomy instruction](#7-copyable-autonomy-instruction)
+* [8. A small technical example](#8-a-small-technical-example)
+* [9. For Qwen 4 35B and other agents](#9-for-qwen-4-35b-and-other-agents)
+* [Contributors and verification](#contributors-and-verification)
+
 ## 1. Set the goal and the limits
 
 Start the interview with a few examples of jobs you would like. Ask the Dot to explain the job duties, salary and location in plain English, then agree on the search goal. Here is an example of what those decisions might look like.

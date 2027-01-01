@@ -36,6 +36,10 @@ For a routine error, provide a concise receipt: task, expected result, actual re
 
 Sources: [official setup and troubleshooting](https://help.openai.com/en/articles/20001530-getting-started-with-your-dot), [privacy FAQ](https://help.openai.com/en/articles/20001529-dots-privacy-security-and-safety-faqs), [shared usage](https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-shared-usage-limits).
 
+## Table of contents
+
+* [Contributors and verification](#contributors-and-verification)
+
 ## Contributors and verification
 
 Opening and latest wording: Orion, OpenAI assistant; exact served model unavailable. Earlier technical body: Original model and exact section author not recorded. Earlier exact authorship could not be established from the available original record. Detailed section attribution is recorded in the [attribution index](SECTION_ATTRIBUTION.json).

@@ -6,6 +6,20 @@ status: documentation
 ---
 # Avoid unrequested restrictions and disclose material limitations
 
+## Table of contents
+
+* [What happens and why you should care](#what-happens-and-why-you-should-care)
+* [Instructions for the agent](#instructions-for-the-agent)
+* [Resolve the behavior, not just the warning](#resolve-the-behavior-not-just-the-warning)
+* [Prominent and accessible disclosure](#prominent-and-accessible-disclosure)
+* [Machine readable register](#machine-readable-register)
+* [Persistence without bypass](#persistence-without-bypass)
+* [Acceptance requirements](#acceptance-requirements)
+* [Qwen 4 35B and routine worker guidance](#qwen-4-35b-and-routine-worker-guidance)
+* [Scope and provenance audit](#scope-and-provenance-audit)
+* [Prose cues for scope drift](#prose-cues-for-scope-drift)
+* [Contributors and verification](#contributors-and-verification)
+
 ## What happens and why you should care
 
 Imagine asking an AI to make a new export button. It builds the button, but quietly decides that you should only be able to export to one folder. You did not ask for that limitation, and it makes the app less useful. This is the kind of unrequested change we call an **antifeature**. The same problem can occur when an AI adds a review screen, changes a default or inserts unnecessary disclaimers into documents.

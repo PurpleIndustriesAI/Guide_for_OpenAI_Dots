@@ -10,6 +10,14 @@ tags: [computer, plugins, auth, privacy, desktop_app, website, mobile, device_ac
 
 If you want your Dot to look something up, it may be able to work in the cloud without touching your laptop. If you want it to install an app or test a window on your computer, connect that actual computer. The table below helps you choose the right place to do the work, before worrying about tools or model names.
 
+## Table of contents
+
+* [Choose the right surface](#choose-the-right-surface)
+* [Connect GitHub and verify the chosen repository](#connect-github-and-verify-the-chosen-repository)
+* [Sign in to a website](#sign-in-to-a-website)
+* [Scope before approval](#scope-before-approval)
+* [Contributors and verification](#contributors-and-verification)
+
 ## Choose the right surface
 
 | Where the AI works | What you can do | What it does not give you |

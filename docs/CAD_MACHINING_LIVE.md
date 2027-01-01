@@ -12,6 +12,17 @@ Imagine drawing a small plate in a CAD program and telling your AI, “Move this
 
 CAD means computer aided design. A parametric model stores the values and relationships that define a part, such as the width, hole diameter and corner angle. You can change one value and let the program recalculate the shape. Keep that editable design, even if you also need a picture or a file for another program.
 
+## Table of contents
+
+* [Choose a tool](#choose-a-tool)
+* [Show the AI exactly what you mean](#show-the-ai-exactly-what-you-mean)
+* [Try a simple plate together](#try-a-simple-plate-together)
+* [Check the solid, not just its appearance](#check-the-solid-not-just-its-appearance)
+* [Save an editable design and exchange files](#save-an-editable-design-and-exchange-files)
+* [Copy this prompt into your AI chat](#copy-this-prompt-into-your-ai-chat)
+* [Models, access and cost](#models-access-and-cost)
+* [Instructions for the AI and Qwen 4 35B](#instructions-for-the-ai-and-qwen-4-35b)
+
 ## Choose a tool
 
 | Your goal | Tool to consider |

@@ -10,6 +10,18 @@ status: documentation
 
 You can copy a prompt from this page, replace the bracketed details with your goal, and send it to your Dot. Begin with a clear description of what you want and how you will know it worked; the later instructions give the AI the details it needs to act reliably.
 
+## Table of contents
+
+* [Load the guide with one link](#load-the-guide-with-one-link)
+* [Single request](#single-request)
+* [Save operating instructions](#save-operating-instructions)
+* [First repository review](#first-repository-review)
+* [Job board](#job-board)
+* [Scheduled follow through](#scheduled-follow-through)
+* [CAD and deep research](#cad-and-deep-research)
+* [A prompt is not a permission](#a-prompt-is-not-a-permission)
+* [Contributors and verification](#contributors-and-verification)
+
 ## Load the guide with one link
 
 See [use the guide in your AI chat](AI_GUIDE_BOOTSTRAP.md). Start with its copyable prompt and a clear goal.

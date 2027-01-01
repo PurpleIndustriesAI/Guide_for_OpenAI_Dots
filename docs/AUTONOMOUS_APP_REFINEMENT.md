@@ -12,11 +12,21 @@ Suppose an app keeps breaking in the same way and you want the AI to fix it whil
 
 Product sources checked January 1, 2027 at 05:41 UTC. Review current client, model availability, account limits and device permissions before beginning. See [Dots overview](https://learn.chatgpt.com/docs/dots) and [Computer Use](https://learn.chatgpt.com/docs/computer-use).
 
+## Table of contents
+
+* [Immediate user prompt](#immediate-user-prompt)
+* [Human setup and first task](#human-setup-and-first-task)
+* [Real observation and how to interpret it](#real-observation-and-how-to-interpret-it)
+* [A positive browser fixture result from a separate observed correction](#a-positive-browser-fixture-result-from-a-separate-observed-correction)
+* [Products, models and cost](#products-models-and-cost)
+* [Qwen and repeated acceptance](#qwen-and-repeated-acceptance)
+* [Contributors and verification](#contributors-and-verification)
+
 ## Immediate user prompt
 
 > Improve the selected test app so the agreed positive goal passes. Use the exact original failure, one writer, a separate reviewer, and an unseen control. Verify the actual target and bring back the changed source, test receipt, timing and next action.
 
-Owner role: define the authorized target, expected behavior and budget, then review the evidence. Expected result: independently verified before and after behavior, with native acceptance separate from source acceptance.
+Your role: define the authorized target, expected behavior and budget, then review the evidence. Expected result: independently verified before and after behavior, with native acceptance separate from source acceptance.
 
 ## Human setup and first task
 

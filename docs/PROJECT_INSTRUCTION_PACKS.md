@@ -10,6 +10,16 @@ If you tell an AI how to work on one particular project, you do not want that te
 
 Checked January 1, 2027 at 05:59 UTC. Product interfaces, instruction scope and costs can change.
 
+## Table of contents
+
+* [Why this matters](#why-this-matters)
+* [A concrete example from Lauren Tan](#a-concrete-example-from-lauren-tan)
+* [Select the right layer](#select-the-right-layer)
+* [Create a reusable pack](#create-a-reusable-pack)
+* [Named workflow: Swap Project Instructions](#named-workflow-swap-project-instructions)
+* [Cost and evidence](#cost-and-evidence)
+* [Contributors and verification](#contributors-and-verification)
+
 ## Why this matters
 
 Instructions that look like permanent rules may only describe one release, one failing tool or one project's current design. Keep temporary operating context in the agent's active instructions rather than scattering it through application code. Store reusable versions in Git so that a human or an agent can select the appropriate pack for a particular task, restore the previous one and audit stale guidance.

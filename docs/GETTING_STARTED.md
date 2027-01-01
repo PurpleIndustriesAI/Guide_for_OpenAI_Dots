@@ -10,6 +10,15 @@ tags: [setup, availability, activity, desktop_app, website, mobile, device_accep
 
 A Dot is a personal assistant that can carry a task forward between conversations. A regular chat is often enough for a single question. Use a Dot when you want it to keep track of a result, source, deadline or decision.
 
+## Table of contents
+
+* [Check access](#check-access)
+* [Choose your device](#choose-your-device)
+* [Connect only what the first job needs](#connect-only-what-the-first-job-needs)
+* [Five minute first task](#five-minute-first-task)
+* [From a task to a responsibility](#from-a-task-to-a-responsibility)
+* [Contributors and verification](#contributors-and-verification)
+
 ## Check access
 
 On an eligible account, open Dots in a desktop browser or the ChatGPT desktop app. On mobile, use the latest ChatGPT app for iOS or Android; mobile web is not supported. The current availability includes adults on eligible Plus and Pro plans in supported regions, Business Standard and Premium seats, and eligible managed Enterprise, Edu and Healthcare workspaces. Rollout and workspace policy matter. Open the [official setup guide](https://help.openai.com/en/articles/20001530-getting-started-with-your-dot) for the current details. An eligible plan does not guarantee an individual account has a feature yet.

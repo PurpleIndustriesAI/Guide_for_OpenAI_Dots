@@ -8,6 +8,24 @@ status: documentation
 
 This guide shows how to get started with a new account and finish a real software project. Your Dot manages the job and checks the result. Other AI workers help write and review the code. A worker with access to your computer installs the change. GitHub saves the code and its history. The Dot keeps testing until the app works.
 
+## Table of contents
+
+* [The improvement loop in plain language](#the-improvement-loop-in-plain-language)
+* [Recursive Harness Improvement in practice](#recursive-harness-improvement-in-practice)
+* [1. Start with a new account](#1-start-with-a-new-account)
+* [2. Test computer use before depending on it](#2-test-computer-use-before-depending-on-it)
+* [3. The savings and routing strategy](#3-the-savings-and-routing-strategy)
+* [4. Build the first real software job](#4-build-the-first-real-software-job)
+* [Scope and antifeature review before integration](#scope-and-antifeature-review-before-integration)
+* [5. The recursive improvement loop](#5-the-recursive-improvement-loop)
+* [6. Instructions for the Dot and smaller models](#6-instructions-for-the-dot-and-smaller-models)
+* [7. Keep the system organized and working over time](#7-keep-the-system-organized-and-working-over-time)
+* [8. First day checklist](#8-first-day-checklist)
+* [9. Detailed operator playbook](#9-detailed-operator-playbook)
+* [10. Record actual desktop usage analytics](#10-record-actual-desktop-usage-analytics)
+* [App refinement paths](#app-refinement-paths)
+* [Contributors and verification](#contributors-and-verification)
+
 ## The improvement loop in plain language
 
 You describe the goal and the Dot opens the running app with Computer Use. The Dot runs a test battery and records exactly what failed. Codex examines the relevant local code and returns source findings to the Dot. The Dot sends the problem and evidence to the Astra swarm, which researches, writes and independently reviews a GitHub patch. The Dot checks the returned revision and hands the reviewed installation to Codex. After Codex installs it and returns an actual receipt, the Dot opens the app again and runs the same battery. If the failure persists or a new regression appears, the Dot repeats the loop using the new evidence. You can give feedback or stop the process at any stage. During live tests, speak or type to the Dot while you look at the app. Discover new needs together, update the goal and expected tests, then send the new evidence through the same improvement loop. See [voice guided app refinement](VOICE_GUIDED_APP_REFINEMENT.md).
@@ -581,7 +599,7 @@ For each measurement, preserve the actual displayed period and last updated time
 
 Read [Managing usage with GPT 6 Astra](https://help.openai.com/en/articles/20001516-managing-usage-with-gpt-6-astra-in-chatgpt-and-codex) and [desktop Work and Codex analytics](https://help.openai.com/en/articles/20001478-reviewing-work-and-codex-usage-and-using-personal-analytics-in-chatgpt-desktop). Track only the measurements necessary for the approved goal. Reuse routine work and existing review cadence rather than running large synthetic jobs to force a coarse meter to change.
 
-Author: Orion, OpenAI assistant, exact served model variant unavailable. This document describes an owner reported development method with synthetic public examples. Product setup and usage wording were checked against primary OpenAI and GitHub documentation on January 1, 2027 UTC. It is not a claim that any particular account has every described capability.
+This guide describes the development method I use, with fictional examples for public use. Writing and test credits are in the section attribution record. Product setup and usage wording were checked against primary OpenAI and GitHub documentation on January 1, 2027 UTC. It is not a claim that any particular account has every described capability.
 
 Read next: [developer playbook](DEVELOPER_PLAYBOOK.md), [copyable prompts](PROMPTS.md), [reliability](RELIABILITY.md), [cost and usage](COST_MINIMIZATION.md), [measurement](MEASUREMENT.md), and [source register](SOURCES.md).
 
