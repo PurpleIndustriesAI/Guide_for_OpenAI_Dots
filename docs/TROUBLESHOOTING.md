@@ -1,8 +1,10 @@
 ---
 type: guide
 title: Troubleshooting
-tags: [access, task, receipt, usage, recovery, support]
 status: documentation
+id: GUIDE18
+category: Support
+tags: [troubleshooting, receipt, recovery]
 ---
 # Troubleshooting
 
@@ -15,12 +17,16 @@ Find the actual problem first. Preserve the original task and check the current 
 | Missing file | Original task and source computer or cloud workspace | Open that location, verify the file or ask for a supported attachment |
 | Local computer offline | Desktop app open and computer online | Reconnect through its existing authorized access; do not assume cloud has local files |
 | Sign in blocked | Correct website, session, private sign in or takeover offered | Complete supported sign in and return control, or report unavailable route |
+| GitHub connected but repository missing | Correct account, selected repositories and organization approval | Check access before reconnecting, then verify a known file |
+| GitHub reads but cannot write | Actual plugin capability and authorized repository operation | Use an authorized write capable route with exact scope and branch readback |
 | Approved but still held | Separate app permissions, workspace rules, owner step | Review the exact pending request rather than granting unrelated permissions |
 | Scheduled result absent | Saved schedule, time zone, pause state, notifications | Correct the existing schedule; avoid duplicate reminders |
 | Shared usage exhausted | Current Usage windows and named feature limit | Wait for reset or use an eligible permitted option; no new charges without informed choice |
 | Write outcome missing | Actual destination record, Sent folder or app status | Verify whether it happened before any repeat |
 
 A fresh chat does not reset a quota or move work to another computer. A disconnected app can stop new access without deleting retained context. If a sensitive action was performed unexpectedly, stop the task, preserve the evidence, avoid repeating the action or granting more access, and contact [OpenAI Support](https://help.openai.com/).
+
+For an unavailable plugin, distinguish installation, provider sign in, repository access, action permission and workspace policy. The [official plugin troubleshooting guide](https://help.openai.com/en/articles/20001497-troubleshooting-plugins-and-apps-in-chatgpt) and [GitHub connection guide](https://help.openai.com/en/articles/11145903-connecting-github-to-chatgpt) describe supported checks.
 
 Before declaring a routine access or retrieval gap, exhaust distinct reasonable supported routes within scope and budget. Preserve explicit denials, owner approval and uncertain write holds, and record why each alternative did or did not work. See [limitations and persistence](LIMITATIONS.md).
 

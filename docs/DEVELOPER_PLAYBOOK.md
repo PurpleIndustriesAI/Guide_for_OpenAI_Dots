@@ -1,8 +1,10 @@
 ---
 type: guide
 title: Developer playbook
-tags: [software, github, codex, review, tests, receipts, Qwen4]
 status: documentation
+id: GUIDE17
+category: Development
+tags: [github, codex, review, Qwen4]
 ---
 # Developer playbook
 
@@ -12,7 +14,7 @@ Use a small, well defined change as the unit of delivery. A source change, a bui
 
 > Fix the fictional dashboard's incorrect empty state. Preserve existing permissions and the public API. Start from the approved revision. Add a regression test, independently review the exact candidate and return the resulting revision, tests and rollback. Do not merge or deploy until authorized.
 
-The Dot can coordinate. Use an eligible research or source worker for independent investigation, a direct tool for deterministic checks, and a separate Work or Codex task when its demonstrated capability is needed. A model name is not a guarantee of access, speed or billing. Label the actual model when reported; otherwise mark it unknown.
+The Dot can coordinate. For example, assign Astra to independent source research or review when available, Codex to implementation or target deployment where its tools are needed, and a qualified routine worker to a proven repeatable check. Prefer direct supported work and deterministic checks when they satisfy the same acceptance standard. A model name is not a guarantee of access, speed or billing. Label the actual model when reported; otherwise mark it unknown.
 
 Use one distinct deliverable per session. Continue corrections in that session while it retains the right scope and context. Start a separate session for an unrelated deliverable. One writer per overlapping file and one operator per overlapping native action. Avoid sending the whole chat to a worker when a compact specification will do.
 
@@ -33,6 +35,12 @@ A job is completed only at its agreed acceptance stage. Store separate times for
 ## Requested behavior and material limitations
 
 Review any restriction added beyond the agreed outcome. Correct avoidable unrequested behavior in tested code, retain necessary safeguards, and disclose remaining material limitations in an accessible, searchable register. See [limitations and antifeatures](LIMITATIONS.md).
+
+## Repository access and first change
+
+Connect the intended repository through the [GitHub setup steps](COMPUTERS_AND_PERMISSIONS.md). The standard GitHub app reads repositories. Verify the available and authorized write capability separately. Identify repository owner, visibility, exact source revision, current branch and permitted destination. Use an isolated worktree or source environment where supported. Do not overwrite unrelated local work. For Codex cloud work, prepare an appropriate environment and access first; for deployment, verify the actual connected target device. See [Codex plan and environment details](https://help.openai.com/en/articles/11369540-using-codex-with-your-chatgpt-plan).
+
+Review the exact parent, changed files, regression evidence, privacy scope and rollback before a push. Use the normal authorized repository route. If a connector only reads, prepare the exact patch and hand it to an authorized write capable task. Read back the remote branch and commit after a write. Distinguish review branch, pull request, merge, release, installation and live verification.
 
 ## Safe release
 

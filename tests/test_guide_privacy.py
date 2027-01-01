@@ -7,6 +7,14 @@ import unittest
 from urllib.parse import urlsplit
 ROOT = Path(__file__).resolve().parents[1]
 ALLOWED_HOSTS = {"help.openai.com", "developers.openai.com", "learn.chatgpt.com", "status.openai.com"}
+# Exact public setup entry points and official Git tooling references.
+REVIEWED_SETUP_URLS = {
+    ("chatgpt.com", "/download"), ("chatgpt.com", "/download/"),
+    ("github.com", "/"), ("cli.github.com", "/"),
+    ("git-scm.com", "/downloads"),
+    ("docs.github.com", "/en/github-cli/github-cli/quickstart"),
+    ("docs.github.com", "/en/github-cli/github-cli/authenticating-with-github-cli"),
+}
 PATTERNS = {
     "email": r"(?i)\b[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}\b",
     "uuid": r"(?i)\b[0-9a-f]{8}(?:-[0-9a-f]{4}){3}-[0-9a-f]{12}\b",
@@ -55,7 +63,9 @@ def findings(text):
     for match in URL.finditer(text):
         parsed=urlsplit(match.group().rstrip(".,;"))
         official_entry = parsed.netloc=="chatgpt.com" and parsed.path=="/dots" and not parsed.fragment
-        if parsed.scheme!="https" or (parsed.netloc not in ALLOWED_HOSTS and not official_entry) or parsed.query:
+        public_release = parsed.netloc=="github.com" and parsed.path=="/PurpleIndustriesAI/Guide_for_OpenAI_Dots/releases/tag/v1.0.0" and not parsed.fragment
+        public_setup = (parsed.netloc, parsed.path) in REVIEWED_SETUP_URLS and not parsed.fragment
+        if parsed.scheme!="https" or (parsed.netloc not in ALLOWED_HOSTS and not official_entry and not public_release and not public_setup) or parsed.query:
             out.add("unreviewed_url")
     return out
 def nested_findings(value):
@@ -77,6 +87,22 @@ class GuideChecks(unittest.TestCase):
         for path in public_docs():
             with self.subTest(path=path.name):
                 self.assertFalse(findings(path.read_text(encoding="utf-8")))
+    def test_exact_public_setup_paths_only(self):
+        for host, path in REVIEWED_SETUP_URLS:
+            url = "https://" + host + path
+            self.assertFalse(findings(url))
+            for suffix in ("?token=fictional", "#fragment"):
+                self.assertIn("unreviewed_url", findings(url + suffix))
+        for url in ("https://github.com/fictional/private", "https://docs.github.com/en/fictional",
+                    "https://cli.github.com/unreviewed", "https://git-scm.com/fictional"):
+            self.assertIn("unreviewed_url", findings(url))
+    def test_exact_public_release_link_only(self):
+        base = "https://" + "github.com/PurpleIndustriesAI/Guide_for_OpenAI_Dots/releases/tag/"
+        self.assertFalse(findings(base + "v1.0.0"))
+        for url in (base + "v1.0.1", base + "v1.0.0?token=fictional", base + "v1.0.0#fragment",
+                    "https://github.com/fictional/private/releases/tag/v1.0.0",
+                    "https://github.com.example.invalid/PurpleIndustriesAI/Guide_for_OpenAI_Dots/releases/tag/v1.0.0"):
+            self.assertIn("unreviewed_url", findings(url))
     def test_synthetic_sensitive_controls(self):
         # Construct fictional indicators only; no actual private data.
         raw=["sample"+chr(64)+"example.invalid","https"+"://example.invalid/p",
@@ -157,7 +183,7 @@ class GuideChecks(unittest.TestCase):
         paths={row["document"] for row in topics}
         for path in (ROOT/"docs").glob("*.md"):
             self.assertIn(str(path.relative_to(ROOT)),paths)
-        self.assertEqual(len(paths),25)
+        self.assertEqual(len(paths),26)
     def test_primary_source_register_has_no_unreviewed_urls(self):
         source=(ROOT/"docs/SOURCES.md").read_text(encoding="utf-8")
         self.assertFalse(findings(source))

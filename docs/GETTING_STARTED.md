@@ -1,8 +1,10 @@
 ---
 type: guide
 title: Getting started
-tags: [setup, availability, activity, first_task, verification]
 status: documentation
+id: GUIDE14
+category: Getting started
+tags: [setup, availability, activity]
 ---
 # Getting started
 
@@ -13,6 +15,16 @@ A Dot is a personal assistant that can carry a task forward between conversation
 On an eligible account, open Dots in a desktop browser or the ChatGPT desktop app. On mobile, use the latest ChatGPT app for iOS or Android; mobile web is not supported. The current availability includes adults on eligible Plus and Pro plans in supported regions, Business Standard and Premium seats, and eligible managed Enterprise, Edu and Healthcare workspaces. Rollout and workspace policy matter. Open the [official setup guide](https://help.openai.com/en/articles/20001530-getting-started-with-your-dot) for the current details. An eligible plan does not guarantee an individual account has a feature yet.
 
 If the entry is missing, check the account and workspace, update the app, and try desktop web. If this is a managed workspace, ask the administrator to check the applicable role. Do not sign out or buy another plan merely to troubleshoot.
+
+## Connect only what the first job needs
+
+On a new account, finish ordinary account setup first. Confirm the intended account and workspace, then open [Dots](https://chatgpt.com/dots) and follow the official prompts.
+
+Open ChatGPT Settings and select Plugins, or Apps if that is the label shown. Select the intended plugin, review account and permissions, and finish provider authorization. On mobile, open the Dot profile, Customize, then Plugins. Verify access with one harmless read. See [app account management](https://help.openai.com/en/articles/20001494-connecting-and-managing-app-accounts-in-chatgpt).
+
+For repository work, follow [GitHub connection and verification](COMPUTERS_AND_PERMISSIONS.md). A connected account is not permission to write.
+
+To save operating instructions, tell the Dot the outcome, scope and evidence you expect. On mobile, open Customize, select Behavior and the Dot if multiple tabs appear, then save the intended instructions. Review the actual saved text. This does not grant device or provider access or change mandatory approvals.
 
 ## Five minute first task
 

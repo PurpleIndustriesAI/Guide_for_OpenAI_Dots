@@ -1,8 +1,10 @@
 ---
 type: guide
 title: Computers, apps and permissions
-tags: [cloud, local, plugins, account, privacy, takeover]
 status: documentation
+id: GUIDE16
+category: Access
+tags: [computer, plugins, auth, privacy]
 ---
 # Computers, apps and permissions
 
@@ -16,9 +18,19 @@ status: documentation
 | Separate Work or Codex task | A development or local capability requiring that task | Direct Dot allowance treatment |
 | Phone messaging | Send the Dot instructions and read its replies | Access to your other SMS, apps, or phone screen |
 
-Use the [official computers and apps guide](https://learn.chatgpt.com/docs/dots/computers-and-apps). Connect your computer from its ChatGPT desktop app, review the Allow access confirmation, and keep it online with the app open. Revoke access to remove the connection. An offline indicator is not revocation. Existing Codex or Work Sync setup is a separate permission.
+Use the [official computers and apps guide](https://learn.chatgpt.com/docs/dots/computers-and-apps). On the intended computer, open the Dot profile in the ChatGPT desktop app. In Computers, select Allow access for Your computer, review the confirmation, then confirm. Keep the computer online with the app open. Inspect the actual local task in its sidebar. Revoke access to remove the connection. An offline indicator is not revocation. Existing Codex or Work Sync setup is a separate permission.
 
 Ask the Dot which computer and task is actually running. A separate thread can operate on one computer at a time. Changing the selected computer does not move an existing task or its files. For a local task, keep its original result and use the supported file transfer or connector rather than assuming identical copies.
+
+## Connect GitHub and verify the chosen repository
+
+1. Open ChatGPT Settings and Plugins, then select GitHub or an available plugin containing GitHub. Follow GitHub authorization for the intended account or organization.
+2. Select only the repositories needed. Installation and repository permissions are distinct. Organization administrators may need to approve either.
+3. Ask for a harmless check of the selected repository, branch and known file. Verify the actual source and revision.
+4. If repositories are missing, check the selected account and installation permissions before reconnecting. Access can take several minutes to appear. The standard GitHub app retrieves authorized content on demand, rather than maintaining a synchronized GitHub index.
+5. The standard GitHub app documented for ChatGPT reads repositories. For a write, select an explicitly available and authorized write capability, such as Codex with a verified checkout. Review the destination and branch before a change. Do not treat read permission as write permission.
+
+Official [GitHub connection instructions](https://help.openai.com/en/articles/11145903-connecting-github-to-chatgpt) and [app permissions](https://help.openai.com/en/articles/20001495-managing-app-permissions-in-chatgpt).
 
 ## Sign in to a website
 

@@ -1,3 +1,11 @@
+---
+type: guide
+title: Measure cost per verified outcome
+id: GUIDE06
+category: Measurement
+tags: [benchmarks, cost, worksheet]
+status: documentation
+---
 # Measure cost per verified outcome
 
 The direct Dot shared allowance deduction is currently zero under the published terms. This is a route classification, not an account measurement or a claim about separate charges. A separately launched Astra, ChatGPT or Codex task must be classified by its actual product and meter.
@@ -15,6 +23,10 @@ All four routes must deliver the same feature, regression tests, documentation, 
 
 Under those hypothetical values, the hybrid with only a delegated acceptance task saves 8.05 credit equivalents (46.9%) relative to the entire Codex route. But delegation of all three stages costs 0.53 more than the direct Codex example. A separate 6.55 retry raises that staged route to 24.23. A fully direct route only qualifies if its actual capabilities meet the same acceptance scope; otherwise hold or escalate. Unknown and separate costs can change the result.
 
+## Classify a computer task by actual route
+
+Record whether the Dot performed direct supported work itself or launched a separate Work or Codex task. A selected computer, browser operation, successful file write or agent name alone does not establish billing. Inspect the actual task and available Usage readings. Compare equivalent verified outcomes, not call counts.
+
 ## How to measure fairly
 
 1. Start with the same base, workload, permitted scope, retry budget and acceptance tests.
@@ -24,6 +36,6 @@ Under those hypothetical values, the hybrid with only a delegated acceptance tas
 5. Include failed attempts, review, publication, acceptance and rework once. Compare equal accepted artifact content and output. Report missing visibility separately.
 6. Calculate total costs divided by verified outcomes only when both are available and comparable; otherwise report the unknown or not applicable value.
 
-Use [worksheet](Usage_Trial_Worksheet.csv) for a blank trial record. Report median and P90 completion time, pass rate, duplicate effects and total attempts alongside cost. Do not manufacture savings by skipping verification.
+See the [measured usage benchmark](USAGE_BENCHMARK.md) for initial observations with different timing boundaries and a rounded usage meter. Use [worksheet](Usage_Trial_Worksheet.csv) for a blank trial record. Report median and P90 completion time, pass rate, duplicate effects and total attempts alongside cost. Do not manufacture savings by skipping verification.
 
 [Official allowance treatment](https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-shared-usage-limits) | [Credit rates](https://help.openai.com/en/articles/12642688-chatgpt-rate-card-for-plus-pro-and-business)

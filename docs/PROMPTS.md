@@ -1,3 +1,11 @@
+---
+type: guide
+title: Copyable prompts
+id: GUIDE04
+category: Prompts
+tags: [instructions, coordination]
+status: documentation
+---
 # Copyable prompts
 
 ## Single request
@@ -9,6 +17,12 @@
 > Review the operating rules in this guide against my existing instructions. Preserve useful rules, reconcile conflicts and ask before meaningful deletion. Coordinate via direct Dot work where supported; use cheaper deterministic tooling for verification and reserve metered delegation for capability gaps. Maintain a categorized ledger with exact receipts, bounded retries and rollback; independently verify results instead of reporting dispatch as completion. Reuse existing schedules and report work in the cadence I select. Respect data boundaries and spending caps. Save only through supported instruction settings. Confirm the saved text or available equivalent, any schedule actually configured, and unresolved decisions.
 
 Setup: customize the placeholders, review with your Dot, and save through supported settings if available. Verify the resulting instructions rather than assuming a successful save from a chat reply. No schedule is created by this document.
+
+## First repository review
+
+> Read the selected repository and confirm its exact branch, revision and known file. Work within the approved scope. Report actual access and capability. If only reading is supported, prepare a proposed change and tests rather than claiming a write. If an authorized write route is available, verify the destination and actual changed revision. Do not merge or deploy without the agreed approval and acceptance.
+
+See [GitHub connection and verification](COMPUTERS_AND_PERMISSIONS.md).
 
 ## Job board
 

@@ -1,3 +1,11 @@
+---
+type: guide
+title: Job board and ledger
+id: GUIDE05
+category: Operations
+tags: [job_board, ledger]
+status: documentation
+---
 # Job board and ledger
 
 Use a stable record for every intended effect. Keep attempts and notifications separate.
@@ -11,7 +19,8 @@ Use a stable record for every intended effect. Keep attempts and notifications s
 | Evidence and acceptance | What is actually verified |
 | Last check and last progress | Distinguish polls from results |
 | Next action, blocker and owner | Actionable next decision |
-| Usage route and budget | Track shared and separate usage |
+| Actual model, route and budget | Record observed model and shared or separate usage, or unknown |
+| Stage timestamps | Separate accepted, started, tested, reviewed, published, installed and verified times |
 | Rollback reference | Restore previously accepted behavior |
 
 ## Sample job board

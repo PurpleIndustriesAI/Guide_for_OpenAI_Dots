@@ -1,3 +1,11 @@
+---
+type: guide
+title: A candid evaluation of Dots
+id: GUIDE25
+category: Reliability
+tags: [product_evaluation, orchestration, context, receipts, Qwen4, security]
+status: documentation
+---
 # A candid evaluation of Dots
 
 ![Durable job record, cloud and device work, independent receipts and recovery](Orchestration.svg)
@@ -10,7 +18,7 @@ A useful response should sound like a person: lead with the outcome, name the ac
 
 The quickest improvement is to give the assistant a durable job record, a small set of clear instructions, and an independent way to verify results. When a conversation compacts, retrieve the existing record and resume the original attempt. When something genuinely needs a later check, use a supported schedule or an authorized local reminder, rather than expecting the model to remember on its own. The record and reminder are complementary, not competing schedulers.
 
-For software work, independent cloud research and review, a qualified local worker, and a supported computer adapter can share the same goal and evidence. Model choice, available context, enabled tools, account limits, computer availability and permissions determine what each route can actually do. A smaller local model such as Qwen 4 35B benefits from short typed requests, deterministic steps and precise readback. It still needs qualification for the intended action. Astra workers can research or review when available; local deployment requires the actual target system and authorized tools. A worker report is not completion until the effect is verified.
+For software work, independent cloud research and review, a qualified local worker, and a supported computer adapter can share the same goal and evidence. Model choice, available context, enabled tools, account limits, computer availability and permissions determine what each route can actually do. A smaller local model such as Qwen 4 35B benefits from short typed requests, deterministic steps and precise readback. It still needs qualification for the intended action. Astra workers can research or review when available. Codex or another qualified worker may implement and test on the intended device with authorized tools. The Dot can perform direct supported checks when they meet the actual acceptance requirements. These worker labels illustrate responsibility allocation, not guaranteed model access or cost. A worker report is not completion until the effect is verified.
 
 Measure the same task before and after a correction: successful outcomes, missed requirements, duplicate effects, time to verified result and resource cost. Keep the original failure, patch the smallest cause, test independently, and repeat only a safe and authorized next step. Unknown effects must be reconciled before another attempt. Do not keep workers busy merely to create activity.
 

@@ -1,10 +1,18 @@
+---
+type: guide
+title: Costs and usage
+id: GUIDE01
+category: Costs
+tags: [dots, pricing, usage, skydive]
+status: documentation
+---
 # Cost minimization and current usage
 
 Verified against the official documentation on December 31, 2026. Product terms can change.
 
-## Direct Dot work: no shared allowance drain
+## Direct Dot work and the shared allowance
 
-OpenAI currently excludes work a Dot performs itself from the shared ChatGPT and Codex allowance. A separate ChatGPT or Codex task initiated by a Dot does count. Direct supported computer use belongs in the first category only when the Dot itself completes the work. The official setup guide explains that local computer work may run in separate Work or Codex tasks; classify those tasks separately. If a session launches another product or service, classify the actual execution route rather than assuming it is exempt.
+For the documented shared allowance on Plus, Pro and Business, OpenAI currently excludes work a Dot performs itself. A separate ChatGPT or Codex task initiated by a Dot does count. Direct supported computer use belongs in the first category only when the Dot itself completes the work. The official setup guide explains that local computer work may run in separate Work or Codex tasks; classify those tasks separately. If a session launches another product or service, classify the actual execution route rather than assuming it is exempt.
 
 | Execution route | Shared allowance | Recommended use |
 | --- | --- | --- |
@@ -43,6 +51,8 @@ Skydive is the permission based desktop assistant, distinct from direct Dot work
 
 These are purchased credit examples, not included minutes or US dollar prices, verified from the current rate card. Background listening counts during ordinary sessions; stop the actual session when finished. The temporary holiday offer for eligible Plus and Business Standard users grants up to 60 minutes per seven days at Default speed, separately from Codex limits, with gradual rollout and regional restrictions. It ends January 2, 2027 at 10 AM Pacific; a second allocation is unavailable if the first use is less than seven days before expiry.
 
+When the promotional period ends, eligible accounts without an applicable Pro or Business Premium tier lose promotional Skydive access, even if time remains. Check actual availability before paying for an upgrade.
+
 A larger swarm does not provide a guaranteed usage multiplier or unlimited capacity. Split independent tasks, record each execution surface, avoid duplicate work, and compare verified throughput.
 
 ## Official references
@@ -57,4 +67,4 @@ A larger swarm does not provide a guaranteed usage multiplier or unlimited capac
 * [Skydive usage](https://help.openai.com/en/articles/20001745-using-skydive-on-mac-and-windows)
 * [Skydive holiday offer](https://help.openai.com/en/articles/20001753-skydive-holiday-promo)
 
-Check your Usage settings before and after comparable trials. If the meter is unavailable, report unknown, not zero. See [measurement](MEASUREMENT.md).
+See the [measured usage benchmark](USAGE_BENCHMARK.md) for the separately documented initial observations and their limits. Check your Usage settings before and after comparable trials. If the meter is unavailable, report unknown, not zero. See [measurement](MEASUREMENT.md).

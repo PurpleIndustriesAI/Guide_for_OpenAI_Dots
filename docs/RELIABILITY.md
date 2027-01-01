@@ -1,3 +1,11 @@
+---
+type: guide
+title: Reliable handoffs and acceptance
+id: GUIDE03
+category: Reliability
+tags: [acceptance, rollback, receipts]
+status: documentation
+---
 # Reliable handoffs and acceptance
 
 A dispatch receipt, scheduled check or worker message is not proof of completion. Verify the intended effect independently.
@@ -14,7 +22,7 @@ A dispatch receipt, scheduled check or worker message is not proof of completion
 
 ## Acceptance ladder
 
-Ready → Dispatched → Acknowledged → Running → Candidate → Reviewed → Published → Verified. A job may also be Held, Failed or Unknown. Track notification delivery independently of job state. Claim only stages supported by fresh evidence.
+Ready → Dispatched → Acknowledged → Running → Candidate → Reviewed → Published → Installed where applicable → Verified. For local or unpublished deliverables, record which stages do not apply rather than inventing them. A job may also be Held, Failed or Unknown. Track notification delivery independently of job state. Claim only stages supported by fresh evidence.
 
 ## Verification checklist
 

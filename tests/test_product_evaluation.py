@@ -1,5 +1,5 @@
 """Astra source checks for candid evaluation, no actual runtime or account access."""
-import unittest, pathlib, xml.etree.ElementTree as ET
+import unittest, pathlib, re, xml.etree.ElementTree as ET
 ROOT=pathlib.Path(__file__).resolve().parents[1]
 class Evaluation(unittest.TestCase):
  def test_source_disclosure(self):
@@ -19,6 +19,7 @@ class Evaluation(unittest.TestCase):
   self.assertTrue(all(v in ''.join(root.itertext()) for v in ('Durable job record','Independent receipt','Hold uncertain effect')))
  def test_no_authored_dash_prose(self):
   for line in (ROOT/'docs/Product_Evaluation.md').read_text().splitlines():
-   if 'https://' in line or line.startswith('| ---') or line.startswith('<!--'):continue
-   self.assertFalse(any(x in line for x in ('—','–','-')),line)
+   if line == '---' or line.startswith('| ---') or line.startswith('<!--'):continue
+   prose=re.sub(r'https://[^\s)]+','',line)
+   self.assertFalse(any(x in prose for x in ('—','–','-')),prose)
 if __name__=='__main__':unittest.main()
