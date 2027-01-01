@@ -124,3 +124,5 @@ flowchart TD
 See [the complete workflow](WORKFLOW.md) and [cost and usage](COST_MINIMIZATION.md). The map is a documented sequence, not a running scheduler or permission grant.
 
 [Measured usage benchmark](USAGE_BENCHMARK.md) connects observed allowance, timing, equivalent controls and actual review or correction loops. Keep unknown attribution separate from measured meter changes.
+
+A [worked practice loop](WORKFLOW.md) demonstrates the actual input fixture, failing source test, separate review, exact remote state, target verification and failure recovery. The [benchmark guide](USAGE_BENCHMARK.md) explains summary versus detailed desktop analytics and historical data freshness.

@@ -18,7 +18,7 @@ Original guide: independent reference, not an affiliated product or installer. R
 * [Job ledger](JOB_BOARD.md): one canonical record per intended effect and stage evidence.
 * [Prompts](PROMPTS.md): reusable templates, not execution receipts.
 * [Measurement](MEASUREMENT.md): comparable verified outcomes, observed cost and latency.
-* [Measured Dot, Codex and Classic usage](USAGE_BENCHMARK.md): initial matched results, recursive correction, observed meter delta, timing scope and plan cost comparison.
+* [Measured Dot, Codex and Classic usage](USAGE_BENCHMARK.md): initial matched results, recursive correction, observed meter delta, timing scope, plan cost comparison and detailed desktop Analytics route. The workflow includes a complete fictional computer fixture and repository repair exercise, copyable dispatch and terminal receipt instructions, and recovery branches.
 * [Security](../SECURITY.md): no private records in this public guide; authorization and revocation.
 * [Mind map](MIND_MAP.md): relationships and acceptance path.
 * [Machine catalog](../catalog.json): stable topic IDs and relative document links.

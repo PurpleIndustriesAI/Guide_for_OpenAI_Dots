@@ -14,7 +14,7 @@ Review the saved task and the first result. Once it works, add another responsib
 
 > [Start here: the detailed setup and recursive improvement workflow](docs/WORKFLOW.md)
 
-This walkthrough covers a brand new account, the GitHub connection and optional CLI, supported computer use exercises, explicit prompts for source workers and native installers, a reusable job record, and the measurement method for actual savings.
+This walkthrough covers a brand new account, the GitHub connection and optional CLI, supported computer use exercises, explicit prompts for source workers and native installers, a reusable job record, a complete fictional source and computer input practice exercise, recovery paths, and detailed desktop analytics.
 
 | Stage | Use |
 | --- | --- |

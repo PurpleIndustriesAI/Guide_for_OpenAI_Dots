@@ -98,6 +98,12 @@ Taxes, subscriptions, credits, workspace limits, availability, actual models and
 
 Direct Dot work can conserve the shared allowance under current published terms. A larger swarm does not automatically multiply a user's entitlement. Local computing has energy, hardware, time and supervision costs. Account level percentage readings cannot be converted into dollars or tokens without additional attributable data.
 
+## Detailed desktop measurement route
+
+The normal Usage summary and the detailed desktop Analytics view were independently opened using supported graphical computer interactions. The detailed view can show historical model shares, selected time ranges, plan usage history, messages and tool activity; not every view is available on every account. The tested interface showed a historical period with an explicit warning that the usage could be out of date. Keep older history separate from the current allowance read and do not infer individual task cost from a model share.
+
+Use Settings > Usage & billing > Analytics in the Codex desktop surface where available. Under Usage history, select a period and By model; Top chats may show chat lifetime amounts, and credit history is a different metric. Follow [the official personal usage instructions](https://help.openai.com/en/articles/20001516-managing-usage-with-gpt-6-astra-in-chatgpt-and-codex) and [desktop analytics documentation](https://help.openai.com/en/articles/20001478-reviewing-work-and-codex-usage-and-using-personal-analytics-in-chatgpt-desktop). Record detailed raw account observations privately, and publish only anonymized measurements and documented limits.
+
 ## Next measurement: complete comparable delivery cycles
 
 For each route select the same fictional task with the identical allowed inputs, tests and real completion criteria. Repeat at least five meaningful tasks with the same allowance window and available models. Capture model and effort, review count, defect count, duration, human wait, native test output and failure. Record before and after usage even when unchanged. Avoid extra work just to move the meter; if values remain rounded or concurrent account activity prevents attribution, report the observed change and uncertainty.

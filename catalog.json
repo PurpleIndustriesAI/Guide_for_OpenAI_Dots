@@ -29,7 +29,13 @@
         "savings",
         "recursive_improvement",
         "receipt",
-        "agent_instructions"
+        "agent_instructions",
+        "worked_example",
+        "qa_fixture",
+        "handoff",
+        "recovery",
+        "terminal_receipt",
+        "analytics"
       ],
       "document": "docs/WORKFLOW.md"
     },

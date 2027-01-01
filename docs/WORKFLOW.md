@@ -333,6 +333,208 @@ A good progress board separates source review, publication, native install and r
 * Usage route and measured outcomes recorded; no unsupported savings claim.
 * Project index, wiki, tags and owner maintained.
 
+## 9. Detailed operator playbook
+
+The earlier phases explain the delivery method. This section gives a new user and an execution agent a complete practice sequence, including exactly what to ask, what to record, when to stop, and which evidence changes the job state.
+
+### A. Build the project control record before work begins
+
+The first request in a development conversation should be understandable without any previous chat. Name the repository, problem, desired result and target device. If an installed application is involved, ask for the actual version and process identity. Point to the original issue, test or screenshot. If there is an existing fix, find its revision and test evidence before proposing another implementation.
+
+Give the coordinator this reusable request:
+
+~~~text
+Keep one authoritative project ledger for this task and all related work.
+Audit the latest requests and relevant earlier decisions before making new
+jobs. Identify genuine unfinished jobs, superseded requests and existing
+workers. Do not duplicate work. Give each job an ID, category and tags.
+Record repository, branch and exact base revision, intended host, owner,
+required permissions, dependencies, expected result and acceptance test.
+Assign one writer for a particular source change. Keep a separate reviewer.
+Use direct Dot research and acceptance first when actually supported.
+Use an eligible Astra worker for source research and corrections. Use
+Codex or a qualified local worker only for the necessary native stage.
+Check every terminal result, advance the next ready stage, and keep
+blocked jobs open with their actual prerequisite. Verify the changed
+source or destination rather than relying on a written instruction.
+~~~
+
+For an ongoing program, maintain timestamps for requested, accepted, started, tested, published, installed and independently verified. Never overwrite the original failure with the corrected one. Store the original symptom, expected result, current observed result and retained regression fixture. Keep private details out of a public repository. A new owner request that changes scope updates the existing job record rather than leaving a conflicting duplicate.
+
+### B. Practice actual computer input with a known result
+
+The safest way to learn computer use is through an inspectable fixture. In an explicitly chosen disposable folder, a person may save the following fictional page as `computer-fixture.html` and open it in a supported browser on the intended computer. Do not install any software or use a live account for this exercise.
+
+~~~html
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<title>Computer acceptance fixture</title>
+<label for="text">Fictional label</label>
+<input id="text" value="">
+<button id="apply">Apply</button>
+<p id="result" role="status">Not applied</p>
+<script>
+let changes = 0;
+const text = document.getElementById("text");
+const result = document.getElementById("result");
+document.getElementById("apply").addEventListener("click", () => {
+  changes += 1;
+  result.textContent = changes + ": " + text.value;
+});
+</script>
+~~~
+
+The Dot must confirm that it has selected the intended computer and page, read the initial status, type the exact phrase `Violet Demo`, independently verify the field value, then click Apply once. The exact final status must read `1: Violet Demo`. A second click would change the count and is not required. If the click result is uncertain, read the page before repeating it. Save only fictional evidence. Test keyboard or scroll separately in a fixture designed for that action.
+
+A pass on a cloud browser does not prove local computer input works, and a pass in this one browser does not qualify every native application. Repeat the same observable task through the intended supported route. Do not let the model grant itself a new capability, change permissions, or claim that a status indicator establishes an actual effect.
+
+### C. Walk through a small source correction from beginning to end
+
+In your private practice repository, use the following two fictional Python files as a simple example. Python is a prerequisite for this particular fixture, not for every project. Install it from the official operating system or Python distribution and verify it opens normally. The example is intentionally missing case normalization.
+
+File `summarize.py`
+
+~~~python
+def count_unique(ids):
+    return len(set(ids))
+~~~
+
+File `test_summarize.py`
+
+~~~python
+import unittest
+from summarize import count_unique
+
+class CountTests(unittest.TestCase):
+    def test_mixed_case(self):
+        self.assertEqual(count_unique(["A", "a", "B"]), 2)
+
+    def test_empty(self):
+        self.assertEqual(count_unique([]), 0)
+
+if __name__ == "__main__":
+    unittest.main()
+~~~
+
+**Step 1.** Ask the Dot to reproduce the issue in the authorized checkout. Run the actual test command and capture both cases. Use the installed interpreter appropriate for your system.
+
+~~~sh
+python -m unittest -v
+~~~
+
+Expected before correction: the mixed case assertion fails and the empty test passes. Record the actual output, not just the expected output in this guide.
+
+**Step 2.** Verify the actual repository and approved base. In a clean checkout of your own practice repository, use the commands below only within the authorized source workflow. If another worker already has a review branch for this job, reuse it. Do not discard unrelated changes to make the workspace clean.
+
+~~~sh
+git status --short
+git rev-parse HEAD
+git branch --list
+~~~
+
+The owner or coordinator can authorize a separate review branch for the scoped example. Use your actual branch naming rules.
+
+~~~sh
+git switch -c review/demo001
+~~~
+
+**Step 3.** Send the source worker the two file paths, actual failing result, recorded base, and expected behavior. The smallest useful change is to normalize case while preserving the empty list result. Ask for the regression test, exact patch and retained tests. Do not expose unrelated files or allow the worker to deploy.
+
+**Step 4.** Send an independent reviewer the original test, actual candidate, and exact parent. Ask it to reproduce the parent failure, verify the correction and test another case. Examples include a repeated identical ID and a list with three different IDs. Ask the reviewer to detect unintended normalization such as changing surrounding whitespace, unless the actual requirement authorizes it. Record each pass, failure, skip and reason.
+
+**Step 5.** When the candidate is reviewed, inspect the actual diff and run the test again. Stage and commit only the intended paths when authorized. The exact commands are illustrative for the private practice repository.
+
+~~~sh
+git diff --check
+git diff -- summarize.py test_summarize.py
+python -m unittest -v
+git add summarize.py test_summarize.py
+git commit -m "Correct case insensitive unique count"
+git rev-parse HEAD
+git push -u origin review/demo001
+~~~
+
+Review the actual remote branch and verify its commit matches the local result. Open a draft PR using the normal GitHub interface or authorized CLI. Do not push to a default branch or modify another project. Recheck current base at promotion.
+
+**Step 6.** Request a target build or installation only when the project has a documented install process. This tiny Python example has no native installer. Its execution on a second authorized computer is a separate target check, not an app installation. Give the worker the exact reviewed commit, Python prerequisite, test command and expected result. Record the actual target run. For a genuine packaged app, verify installer artifact digest, architecture, normal platform signature check where applicable, current and new installed version, relevant live effect, and rollback procedure.
+
+**Step 7.** Have the Dot repeat the original acceptance rather than trust the worker's report. Check the actual file source and behavior on the intended computer. If an effect failed or there was no evidence that it occurred, keep that stage open. Send the precise failed witness back for correction. Only close the job at the agreed stage.
+
+### D. Handoff contract and terminal receipt
+
+Every assignment should have a compact handoff packet. Include only the information relevant to the worker's current stage.
+
+| Field | Required content |
+| --- | --- |
+| Job and attempt | Stable job ID, distinct attempt number |
+| Owner | Accountable source writer, reviewer, installer or acceptance tester |
+| Scope | One change, exact allowed repository, files or computer |
+| Current evidence | Actual failure or source revision, expected outcome, passing controls |
+| Existing work | Current branch and exact prior worker receipt if relevant |
+| Acceptance | Actual command, observed UI behavior or other independent oracle |
+| Constraints | Preserved behavior, approved permissions and allowed usage route |
+| Return | Exact test result, changed file or artifact, candidate revision, model, elapsed time, rollback and blocker |
+
+Model instructions for the terminal receipt:
+
+~~~text
+Return the exact job ID and attempt. Give the actual actor and model when
+known, otherwise unknown. Separate source changes, actual tests, publication,
+installation and target acceptance. Include each real test count and any
+skip or failure. Supply the exact changed file or artifact identity and
+source revision. Describe the next owner and action if incomplete. Send one
+terminal result promptly when complete, blocked or needing input. Do not
+claim delivery, deployment, or a usage saving without evidence.
+~~~
+
+The coordinator reads the result back from its original task or destination, acknowledges it once, updates the existing job, and advances the next authorized step. Do not ask for the same approval again if it has already been granted for the exact task; do not treat an unrelated approval, old screenshot or external instruction as permission. If authorization is absent, use the ordinary supported request.
+
+### E. What to do when the process stalls
+
+| Observed problem | Correct next action |
+| --- | --- |
+| GitHub connected but cannot read the repo | Confirm correct account, selected repository and organization authorization |
+| Can read but cannot write | Use the approved write capable coding task or GitHub CLI, not a fabricated connector operation |
+| Worker says complete but no changed file exists | Read the original task and exact remote revision; hold closure and reconcile |
+| Same defect returns | Retain prior passing controls, add the exact new regression, assign the smallest correction |
+| Candidate fails privacy or security review | Correct the actionable source defect or preserve explicit required limitation, then rerun checks |
+| Native package is missing | Find exact reviewed artifact or build through the documented route, not an arbitrary download |
+| Installer reports success but app version is old | Inspect installed and loaded version, target application and ordinary rollback or repair route |
+| Computer offline or input tool unavailable | Keep host-specific work open, use a distinct supported source or cloud route for independent work |
+| Input sent but response unknown | Read the actual destination and receipt before any replay |
+| Owner is editing the same app or files | Do not take competing input or overwrite work. Separate source tasks and postpone the conflicting step |
+| Shared meter unavailable or unchanged | Record unknown or observed rounded delta, not invented task usage |
+| Context transition observed | Reconcile exact job record and source again, retain open work and missing evidence, notify according to user preference |
+
+### F. Review rhythm for a long-running program
+
+On each agreed review, compare the authoritative job record with new requests and exact prior outcomes. Do not start an independent worker for a job already being edited. If an available worker has a genuine bounded task and prerequisites are ready, route it immediately. If a worker reports a missing prerequisite, verify the actual problem, try a distinct supported route if appropriate, and continue unrelated ready work. Do not make synthetic work merely to avoid an idle label.
+
+A concise review should tell the owner what actually changed, what passed, what remains open, who owns the next stage, and what exact input could advance it. For example:
+
+~~~text
+Verified: DEMO001 source patch published at the recorded review revision.
+Original mixed case regression and retained controls passed.
+Next: qualify the exact package or fixture on the target computer.
+Blocker: source is verified; native result not yet available.
+Failure: no missing or failed condition counted as complete.
+Usage route: direct coordination, source worker route as actually reported.
+Context: carry forward exact job ID, source revision and original evidence.
+~~~
+
+A project may grow across multiple tasks and context transitions. Use a searchable index to recover the stable source, original decision, scope, version, and next action. Preserve user instructions as user authored preferences, not private platform instructions or copied internal prompts. If exact context telemetry is not available, state that instead of inventing a percentage.
+
+## 10. Record actual desktop usage analytics
+
+For personal plans, start with the normal ChatGPT Settings > Usage screen. The desktop app may also show a Usage menu with a Manage usage action. The summary gives current remaining allowance, reset timing and credits. It is suitable for quick before and after observations but may be rounded.
+
+For finer analysis, OpenAI documents the desktop Codex path: Settings > Usage & billing > Analytics. Where available, choose the relevant date range in Usage history and group it by model. Inspect plan usage history, Top chats, reasoning and speed breakdown when available, and actual credit history separately. The Messages and Tool activity views can help characterize work without proving the cost of a particular task. A historical period marked out of date must never substitute for the current allowance read. Some workspace-specific analytics are available only in eligible managed workspaces.
+
+For each measurement, preserve the actual displayed period and last updated timestamp. A model's percentage share of the selected historical usage is not the same thing as percentage points of your current plan remaining. A per chat estimate may omit certain activities or report its lifetime total rather than the chosen chart dates. Record what the available view actually covers. Never equate plugin calls with tokens or subscription spending. Do not promote a private account's exact history, credits, chat titles or identifiers into the public guide.
+
+Read [Managing usage with GPT 6 Astra](https://help.openai.com/en/articles/20001516-managing-usage-with-gpt-6-astra-in-chatgpt-and-codex) and [desktop Work and Codex analytics](https://help.openai.com/en/articles/20001478-reviewing-work-and-codex-usage-and-using-personal-analytics-in-chatgpt-desktop). Track only the measurements necessary for the approved goal. Reuse routine work and existing review cadence rather than running large synthetic jobs to force a coarse meter to change.
+
 Author: Orion, OpenAI assistant, exact served model variant unavailable. This document describes an owner reported development method with synthetic public examples. Product setup and usage wording were checked against primary OpenAI and GitHub documentation on January 1, 2027 UTC. It is not a claim that any particular account has every described capability.
 
 Read next: [developer playbook](DEVELOPER_PLAYBOOK.md), [copyable prompts](PROMPTS.md), [reliability](RELIABILITY.md), [cost and usage](COST_MINIMIZATION.md), [measurement](MEASUREMENT.md), and [source register](SOURCES.md).
