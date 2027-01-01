@@ -4,17 +4,20 @@ You can do much more with ChatGPT than ask questions. A Dot is an AI assistant t
 
 ## What can you do with a $20 Plus subscription?
 
-The published US price of ChatGPT Plus is $20 per month. On eligible accounts, Plus includes Dots, advanced AI models and Codex for writing and working on software. You can get a lot done without paying for a higher plan, especially when your Dot handles research, planning, reminders and supported cloud work, and you use Codex for the code changes that need it.
+**Our recommendation: start with ChatGPT Plus for $20 per month.** It is an incredible amount of capability for the price. Get a personal AI assistant that can work with your apps, coordinate projects, use computers and help you develop software. You can build an entire workflow around it rather than paying for every task separately.
 
-For example, you can:
+The real saving comes from Dots. Direct Dot work currently uses its own allowance instead of your shared ChatGPT and Codex allowance. Let your Dot coordinate the work, use available Astra workers for research and code review, and call on Codex where you need to build or install software. That is the heart of the system this guide teaches.
 
-* Find jobs, build a resume and prepare applications.
-* Organize documents, receipts and project files.
-* Create a small program that sorts files or replies to approved emails.
-* Improve an app by talking to the AI while testing it.
-* Manage a list of ongoing jobs and set reminders so they do not get forgotten.
+Here is what you can work toward with that one subscription:
 
-Open the [Plus plan](https://chatgpt.com/plans/plus/) to check the current price and availability. As documented on January 1, 2027, direct Dot work is outside the shared ChatGPT and Codex allowance and has a separate work limit. Tasks your Dot starts in ChatGPT Work or Codex use their applicable allowance. API usage is billed separately. Some Plus accounts may still be waiting for Dots access. See [official usage limits](https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-shared-usage-limits).
+* A personal assistant that manages your calendar, documents and ongoing projects.
+* A job search system that researches openings, tailors resumes and prepares applications.
+* Your own automation programs that manage files, messages and other routine jobs.
+* A software development team that investigates bugs, writes patches and tests your apps.
+* A continuous improvement loop that gets more useful as you teach it what works.
+* A private project dashboard so you can keep track of the work while the AI handles the details.
+
+You do not need an expensive plan to start building something ambitious. Try the [Plus plan](https://chatgpt.com/plans/plus/) and follow this guide. See [how usage and costs work](docs/COST_MINIMIZATION.md) for the details on access, included limits and separate delegated work. Pricing and product availability were checked January 1, 2027.
 
 Start with one task, like this:
 
