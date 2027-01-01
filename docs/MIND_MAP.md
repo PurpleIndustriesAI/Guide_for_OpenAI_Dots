@@ -193,3 +193,5 @@ See [external reminder walkthrough](EXTERNAL_REMINDERS.md).
 * [Beginner quick start](BEGINNER_QUICK_START.md): chat → Dot → connect computer → Computer Use or Codex → test first result.
 
 * [Manual and autonomous work](AUTONOMY_AND_APPROVALS.md): review examples → authorize routine scope → verify actual result → ask on exceptions or necessary controls.
+
+* [Autonomous job applications](AUTONOMOUS_JOB_APPLICATIONS.md): goal → scope → confirmed profile → prepare documents and account → supported submission → receipt → next job.

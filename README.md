@@ -8,14 +8,14 @@ Start with one real task. You do not need a swarm, a special prompt or a complic
 
 Review the saved task and the first result. Once it works, add another responsibility.
 
-Most guides begin with an explanation for people and practical examples. Detailed instructions for Dots, coding agents and smaller models follow. See the [reading order audit](docs/HUMAN_FIRST_AUDIT.json) for the guide maintenance standard.
+Use this page to choose what you want to do. The linked guides give you the steps, examples and detailed instructions if you need them.
 
 ## Table of contents
 
 | Topic | Start here |
 | --- | --- |
 | New to AI | [Website or desktop app](#website-or-desktop-app), [beginner quick start](docs/BEGINNER_QUICK_START.md), [connect computers and apps](docs/COMPUTERS_AND_PERMISSIONS.md) |
-| Give AI more independence | [Manual approval versus autonomy](docs/AUTONOMY_AND_APPROVALS.md), [reminders and scheduling](docs/EXTERNAL_REMINDERS.md), [job board](docs/JOB_BOARD.md) |
+| Give AI more independence | [Manual approval versus autonomy](docs/AUTONOMY_AND_APPROVALS.md), [autonomous job applications](docs/AUTONOMOUS_JOB_APPLICATIONS.md), [reminders and scheduling](docs/EXTERNAL_REMINDERS.md), [job board](docs/JOB_BOARD.md) |
 | Build and improve software | [Repeated tests and improvement](#make-your-ai-and-software-better-through-repeated-tests-recursive-harness-improvement), [full workflow](docs/WORKFLOW.md), [Git management](docs/GIT_KNOWLEDGE_STORE.md) |
 | Practical examples | [Voice and autonomous development](#voice-guided-and-autonomous-development-use-cases), [everyday tasks](docs/EVERYDAY_WORKFLOWS.md) |
 | Cost and usage | [Save usage](#save-usage-and-improve-your-software-recursively), [measured comparison](docs/USAGE_BENCHMARK.md) |
@@ -48,12 +48,12 @@ Improve the instructions and tools around an AI model by checking what works and
 
 ## Voice guided and autonomous development use cases
 
-* [Voice guided app refinement](docs/VOICE_GUIDED_APP_REFINEMENT.md): talk through a running app, turn feedback into a reproducible job, verify the exact correction and retest with the owner.
-* [Autonomous app refinement](docs/AUTONOMOUS_APP_REFINEMENT.md): the same positive goal with deterministic fixtures, a single writer and independent source and browser evidence.
-* [YouTube playback acceptance battery](docs/YOUTUBE_ACCEPTANCE_BATTERY.md): proposed read and playback controls, safe synthetic tests and actual effect readback.
-* [Email composition field placement repair](docs/EMAIL_COMPOSITION_FIELD_REPAIR.md): exact account, recipient, subject and body, with safe draft acceptance.
+* [Voice guided app refinement](docs/VOICE_GUIDED_APP_REFINEMENT.md): talk to your Dot while you use an app. Show it what you want changed and test the new version together.
+* [Autonomous app refinement](docs/AUTONOMOUS_APP_REFINEMENT.md): let the AI test and improve an app while you do something else.
+* [YouTube test example](docs/YOUTUBE_ACCEPTANCE_BATTERY.md): check that the AI selects the right artist or video and understands media controls.
+* [Email app repair](docs/EMAIL_COMPOSITION_FIELD_REPAIR.md): fix an AI that puts the email text in the subject line or uses the wrong account.
 
-Each case separates product and model choice, published plan and usage prices, actual measurements, and current limitations.
+Each example explains what to try, what the result should look like and what it may cost.
 
 ## Save usage and improve your software recursively
 
@@ -63,30 +63,23 @@ Each case separates product and model choice, published plan and usage prices, a
 
 This walkthrough covers a brand new account, connecting GitHub, using Computer Use, giving agents programming tasks, installing changes, saving the job list, testing the final app and checking usage.
 
-| Stage | Use |
-| --- | --- |
-| Coordinate, research and verify | Direct Dot work where supported |
-| Develop and independently review | Astra or another eligible source worker |
-| Build and install on the intended computer | Codex or a qualified local model or deterministic installer |
-| Test actual behavior, retain failure evidence and repeat | The Dot with supported computer use |
+![How Dots, Codex and Astra work together while you guide live tests](docs/Orchestration.svg)
 
-Direct Dot work does not currently reduce the shared ChatGPT and Codex allowance. Separate ChatGPT or Codex tasks initiated by the Dot do count. Local models and other services have their own resources and costs. Track the actual route and compare equivalent completed work rather than assuming every swarm is free. This is why the method can conserve shared usage and reduce rework; the amount must be measured rather than promised. [Actual paired usage and recursive improvement benchmark](docs/USAGE_BENCHMARK.md) records correct outputs, visible meter changes, elapsed times and limitations. [Official usage terms](https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-shared-usage-limits).
+A Dot doing the work itself does not currently use the shared ChatGPT and Codex allowance. Separate ChatGPT Work or Codex tasks do. This method may help your allowance last longer. The [usage comparison](docs/USAGE_BENCHMARK.md) explains the measurements and what is still unknown. 
 
 ## Manual approvals or autonomous work?
 
-You can start by reviewing everything, then let the Dot handle routine work independently within a clear task you authorize. Some app, account or system actions still need your approval. [Manual approval and autonomous work](docs/AUTONOMY_AND_APPROVALS.md) explains the settings, common interruptions, possible mistakes and how to make a routine reliable without giving it unlimited access.
+You can start by reviewing everything, then let the Dot handle routine work independently within a clear task you authorize. Some app, account or system actions still need your approval. [Manual approval and autonomous work](docs/AUTONOMY_AND_APPROVALS.md) explains the settings, common interruptions, possible mistakes and how to make a routine reliable without giving it unlimited access. [Practical autonomous job applications and account setup](docs/AUTONOMOUS_JOB_APPLICATIONS.md) includes a search scope, authorization prompts, supported account and credential steps and a tested local decision example.
 
-## Audit unrequested additions and material limits
+## When an AI adds something you did not request
 
-**Every material addition outside the accepted specification needs a visible record, even when a model intended to improve the product.** Ask the developer to identify the actual governing source, why the behavior was introduced, what it changes for the user and development, and whether the owner approved it. Use conspicuous text and a red badge where supported. Keep mandatory security and privacy controls; use supported alternatives. Remove avoidable restrictions through a reviewed correction, test the actual result, and never hide new behavior behind generic release notes.
+Imagine asking an AI to build an export button, then finding it has quietly limited exports to one folder. You can ask it what changed, why, and how to restore the feature you wanted.
 
-[Human and model antifeature audit playbook](docs/LIMITATIONS.md#scope-and-provenance-audit) · [Machine readable examples and source evidence](docs/limitation_register.example.json)
+Sometimes a limit is needed for security or because a tool does not support the action. You should be able to understand that difference. [Unrequested features and limitations](docs/LIMITATIONS.md) explains what to look for and how to get a correction. You can also see a [small example list of restrictions](docs/limitation_register.example.json).
 
 ## An honest view of Dots
 
 Dots is useful, but in owner reported use context loss, uneven coordination and mechanical replies sometimes get in the way. A saved job list, reminders and checking the actual result can make the experience more dependable. Read the [honest product evaluation](docs/Product_Evaluation.md) for what works, what needs improvement, and which permissions and usage limits matter.
-
-![Reliable assistant orchestration](docs/Orchestration.svg)
 
 ## Find your starting point
 
@@ -104,19 +97,15 @@ Dots is useful, but in owner reported use context loss, uneven coordination and 
 
 ## A useful working rhythm
 
-1. State the result you want, the boundaries and what counts as done.
-2. Give access only to the sources and tools needed for that job.
-3. Review material decisions and confirm sensitive actions through the supported interface.
-4. Check the actual result. A draft, accepted request or test pass is a stage, not always the final outcome.
-5. Correct the specific missed step and retain the evidence. Stop when the goal is satisfied.
+Tell the Dot what you want. Check its first result. A draft is not always the final outcome. Explain anything that looks wrong and ask it to try again. Let it handle more of the routine as you become comfortable with the results.
 
 ## Daybreak for authorized security work
 
-Read the [Daybreak Trusted Access guide](docs/DAYBREAK_TRUSTED_ACCESS.md) for individual and organization eligibility, secure physical key setup, supported model tiers and a bounded defensive code review workflow. A Dot coordinates the work; it does not inherit program access automatically.
+If you work in cybersecurity, [Daybreak Trusted Access](docs/DAYBREAK_TRUSTED_ACCESS.md) explains the program, how to check eligibility, what security keys are needed and what the approved tools can help with.
 
 ## AI prose and user advocacy
 
-[Writing rules and user advocacy](docs/AI_PROSE_USER_ADVOCACY.md) cover positive accurate wording, plain language inspired by Simplified Technical English, and checking the finished documents and app screens.
+Does AI writing sound overly formal or include unnecessary disclaimers? [Write in plain English and advocate for the user](docs/AI_PROSE_USER_ADVOCACY.md) shows how to make your documents clearer, more natural and accurate.
 
 ## Reference library
 
@@ -124,7 +113,7 @@ Read the [Daybreak Trusted Access guide](docs/DAYBREAK_TRUSTED_ACCESS.md) for in
 * [Delivery workflow](docs/WORKFLOW.md), [job board](docs/JOB_BOARD.md), [reliability](docs/RELIABILITY.md) and [measurement](docs/MEASUREMENT.md)
 * [Scheduling](docs/SCHEDULING.md), [external reminder walkthrough and plugin skeleton](docs/EXTERNAL_REMINDERS.md) and [project calendar](docs/PROJECT_CALENDAR.md)
 * [Security policy](SECURITY.md) and [source register](docs/SOURCES.md)
-* [Knowledge wiki](docs/LLM_WIKI.md), [mind map](docs/MIND_MAP.md), [topic catalog](catalog.json)
+* [All guide topics](docs/LLM_WIKI.md), [mind map](docs/MIND_MAP.md), [machine catalog](catalog.json), [guide maintenance notes](docs/HUMAN_FIRST_AUDIT.json)
 
 ## Usage in plain language
 
@@ -132,10 +121,10 @@ Under the current published terms, work carried out by a Dot itself does not con
 
 ## Standalone example software
 
-The [local schedule manager](apps/local_schedule_manager/README.md) is a separate community example for local schedule records and draft handoffs. It does not establish a hosted Dot integration. Read the [Windows fixture acceptance](apps/local_schedule_manager/WINDOWS_ACCEPTANCE.md) before relying on it.
+Try the [local schedule manager](apps/local_schedule_manager/README.md) to explore how a repeating reminder can work on your computer. It includes a local test mode and does not send reminders to a real Dot without a connected provider. The [setup guide](docs/SETUP_RELEASE.md) is another simple offline companion.
 
 Last reference check: January 1, 2027 UTC. Product availability changes by plan, region, workspace and rollout. This handbook contains fictional examples and no account data. It is not an official OpenAI product or an installer. [MIT license](LICENSE).
 
 * [Git management and knowledge store](docs/GIT_KNOWLEDGE_STORE.md), [cloud browser and local desktop automation](docs/CLOUD_BROWSER_LOCAL_AUTOMATION.md)
 
-**[Project instruction packs and agent scaffolding](docs/PROJECT_INSTRUCTION_PACKS.md):** version, scope and retire reusable instructions without accumulating stale operating notes in application code.
+[Reuse your project instructions](docs/PROJECT_INSTRUCTION_PACKS.md): save different instruction sets for different projects, then switch between them when you need to.

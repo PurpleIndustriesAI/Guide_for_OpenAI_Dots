@@ -95,6 +95,7 @@ Each row has its stable ID and tags. The [machine catalog](../catalog.json) cont
 | ID | Guide | Tags |
 | --- | --- | --- |
 | GUIDE34 | [Dot cloud browser and local desktop automation](CLOUD_BROWSER_LOCAL_AUTOMATION.md) | cloud_browser, local_desktop, passwords, authentication, permissions, route, verification |
+| GUIDE40 | [Autonomous job applications and account setup](AUTONOMOUS_JOB_APPLICATIONS.md) | employment, autonomy, profile, account_setup, password_vault, approval, receipts, qwen, testing |
 
 ### Costs
 

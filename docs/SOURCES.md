@@ -82,3 +82,7 @@ January 1, 2027 UTC: [ASD Simplified Technical English](https://www.asd-ste100.o
 ## Approval and autonomy references
 
 January 1, 2027 UTC: [Dot controls](https://learn.chatgpt.com/docs/dots/controls), [Computer Use](https://learn.chatgpt.com/docs/computer-use) and [Dot connections](https://learn.chatgpt.com/docs/dots/computers-and-apps). The guide compares actual documented control types, owner reported interruption examples and scoped autonomous workflows; no measured approval frequency.
+
+## Autonomous application workflow
+
+January 1, 2027 UTC: [Dot controls](https://learn.chatgpt.com/docs/dots/controls), [Dot sign in and computer connections](https://learn.chatgpt.com/docs/dots/computers-and-apps), [cloud browser](https://help.openai.com/en/articles/20001280-using-cloud-browser-in-chatgpt). Fictional local examples; no provider submission API claimed.

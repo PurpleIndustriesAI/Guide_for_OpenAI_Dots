@@ -76,6 +76,8 @@ Copy this example and adjust the details for your own supported task:
 
 If you want recurring automation, use [external reminders](EXTERNAL_REMINDERS.md) and [job boards](JOB_BOARD.md). A timer alone does not prove that the AI is working or that a message was delivered.
 
+For a more practical example, read [autonomous job applications and account setup](AUTONOMOUS_JOB_APPLICATIONS.md). It includes an example goal, explicit permissions, routine submission and approval prompts, and a fictional decision fixture.
+
 ## Instructions for the AI
 
 Identify the actual authorized action, target, source, recipient, permission and any applicable confirmation. Retrieve relevant saved details before asking again. Reuse a matching supported rule without widening it. Keep independent work moving while one action waits. Record the original attempt and check its actual result before retrying. For product design, identify material unrequested changes by stable ID and retain required protections. Report each unresolved approval or limit in simple language with the exact next step.

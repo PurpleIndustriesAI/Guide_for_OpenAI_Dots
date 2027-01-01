@@ -84,7 +84,7 @@ An antifeature review begins with the original request and every approved amendm
 | Unsupported capability | State the exact missing integration or compatibility, not an invented cause or a promised feature. |
 | Unresolved cause | Record the observation and uncertainty; obtain source or native evidence before deciding. |
 
-Approval and classification are separate. A proposal may be useful and later approved; preserve the original decision and dated approval reference in the private job record. Approval of a feature does not waive mandatory protections or create access. Do not add a restriction solely to satisfy a model preference. Do not remove a safeguard solely to satisfy a completion metric.
+Approval and classification are separate. Record whether the owner approved the addition. A proposal may be useful and later approved; preserve the original decision and dated approval reference in the private job record. Approval of a feature does not waive mandatory protections or create access. Do not add a restriction solely to satisfy a model preference. Do not remove a safeguard solely to satisfy a completion metric.
 
 ### Mark the governing source
 

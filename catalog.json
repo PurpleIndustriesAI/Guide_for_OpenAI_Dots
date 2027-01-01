@@ -509,6 +509,22 @@
         "antifeatures"
       ],
       "document": "docs/AUTONOMY_AND_APPROVALS.md"
+    },
+    {
+      "id": "GUIDE40",
+      "category": "Automation",
+      "tags": [
+        "employment",
+        "autonomy",
+        "profile",
+        "account_setup",
+        "password_vault",
+        "approval",
+        "receipts",
+        "qwen",
+        "testing"
+      ],
+      "document": "docs/AUTONOMOUS_JOB_APPLICATIONS.md"
     }
   ],
   "scheduling_checked": "2026-12-31",

@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "scope_id": "DEMO_SCOPE",
+  "goal": "Review and prepare up to five suitable applications per seven day fictional run",
+  "mode": "fictional_local_test",
+  "roles": ["Operations Coordinator", "Operations Supervisor"],
+  "approved_site_ids": ["DEMO_EMPLOYER_1", "DEMO_EMPLOYER_2"],
+  "minimum_salary": 90000,
+  "max_submissions": 5,
+  "allow_routine_submission": true,
+  "allow_candidate_registration": true,
+  "expiration_utc": "2030-01-08T00:00:00Z"
+}
