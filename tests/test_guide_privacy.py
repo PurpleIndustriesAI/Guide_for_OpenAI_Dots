@@ -9,6 +9,8 @@ ROOT = Path(__file__).resolve().parents[1]
 ALLOWED_HOSTS = {"help.openai.com", "developers.openai.com", "learn.chatgpt.com", "status.openai.com"}
 # Exact public setup entry points and official Git tooling references.
 REVIEWED_SETUP_URLS = {
+    ("ai.engineer", "/speakers/lauren-tan"),
+    ("youtu.be", "/O_zcc6Xl12g"),
     ("github.com", "/cursor/plugins/blob/main/pstack/skills/no-comments/SKILL.md"),
     ("youtu.be", "/NjoZoUm85x0"),
     ("youtu.be", "/r5GdlT226hE"),

@@ -16,6 +16,12 @@ Lauren Tan, also known as Poteto, publishes [pstack](https://github.com/cursor/p
 
 Further viewing: [Lauren Tan on agent workflows](https://youtu.be/NjoZoUm85x0) and [Lauren Tan on pstack](https://youtu.be/r5GdlT226hE). The indexed titles were inspected; the video playback and transcripts were not accessed. The advice above is grounded in the published written material. The reusable pack design below is this guide's adaptation, rather than a quotation or claim about every feature of pstack.
 
+## A concrete example from Lauren Tan
+
+The conference organizer's [speaker page](https://ai.engineer/speakers/lauren-tan) describes a real recurring problem: coding agents introduced timers to work around mismatched UI update behavior and explained the workarounds in comments. Other agents copied those examples, and the accumulated timer activity slowed the interface. Tan instead favors architecture and executable checks that catch the same mistake before review. Her talk [All Code Is Slop (Except Mine)](https://youtu.be/O_zcc6Xl12g) includes a chapter at 6:56 about replacing comments with lint rules. The organizer summary and indexed chapter were inspected January 1, 2027 at 06:05 UTC; playback was unavailable.
+
+Apply the lesson to your project: if a workaround is temporary, keep it in the scoped task context with an expiration condition. If repeated mistakes reveal a real invariant, design the code so the correct action is straightforward, and add a precise test or static check. Once the workaround is obsolete, remove its instruction from the active pack after regression verification. The conference example supports reducing stale prose, not deleting every useful explanation.
+
 ## Select the right layer
 
 | Layer | Example | Where to keep it |
