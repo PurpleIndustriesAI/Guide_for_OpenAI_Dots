@@ -101,3 +101,26 @@ flowchart TD
 See [verified private profile](VERIFIED_PROFILE.md). This is a documentation pattern, not a profile service.
 
 See [candid product evaluation](Product_Evaluation.md) for the owner reported experience, documented product constraints, evidence based improvement and [orchestration diagram](Orchestration.svg).
+
+## New account to verified software delivery
+
+```mermaid
+flowchart TD
+  A[New account and Dot] --> B[GitHub read connection]
+  A --> C[Authorized computer or cloud]
+  B --> D[Exact project and base revision]
+  C --> D
+  D --> E[Direct fixture acceptance]
+  E --> F[Astra bounded source work]
+  F --> G[Independent review and tests]
+  G -->|Source pass| H[Verified candidate]
+  G -->|Failure| F
+  H --> I[Codex or qualified local install]
+  I --> J[Dot verifies actual behavior]
+  J -->|New regression| F
+  J -->|Verified| K[Save lessons and measurements]
+```
+
+See [the complete workflow](WORKFLOW.md) and [cost and usage](COST_MINIMIZATION.md). The map is a documented sequence, not a running scheduler or permission grant.
+
+[Measured usage benchmark](USAGE_BENCHMARK.md) connects observed allowance, timing, equivalent controls and actual review or correction loops. Keep unknown attribution separate from measured meter changes.

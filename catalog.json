@@ -20,7 +20,16 @@
         "github",
         "astra",
         "codex",
-        "review"
+        "review",
+        "onboarding",
+        "github_plugin",
+        "computer_use",
+        "native_install",
+        "local_model",
+        "savings",
+        "recursive_improvement",
+        "receipt",
+        "agent_instructions"
       ],
       "document": "docs/WORKFLOW.md"
     },
@@ -279,6 +288,22 @@
         "security"
       ],
       "document": "docs/Product_Evaluation.md"
+    },
+    {
+      "id": "GUIDE26",
+      "category": "Measurement",
+      "tags": [
+        "usage",
+        "benchmark",
+        "dots",
+        "codex",
+        "classic_chatgpt",
+        "astra",
+        "recursive_improvement",
+        "cost",
+        "timing"
+      ],
+      "document": "docs/USAGE_BENCHMARK.md"
     }
   ],
   "scheduling_checked": "2026-12-31",

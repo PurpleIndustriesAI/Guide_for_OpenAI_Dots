@@ -12,6 +12,9 @@ Checked December 31, 2026. The guide is independent documentation. These officia
 | --- | --- |
 | [Getting started with your Dot](https://help.openai.com/en/articles/20001530-getting-started-with-your-dot) | Plans, adult eligibility, clients, Activity, connected computer, reminders and texting |
 | [Dots overview](https://learn.chatgpt.com/docs/dots) | Persistent assistant, cloud computer and supported messaging |
+| [Connecting GitHub to ChatGPT](https://help.openai.com/en/articles/11145903-connecting-github-to-chatgpt) | Plugin installation, selected repositories, standard read scope, missing repository troubleshooting |
+| [Using Codex Cloud](https://help.openai.com/en/articles/20001545-using-codex-cloud) | Prepared environment, distinct task workspace and repository permissions |
+| [GitHub CLI quickstart](https://docs.github.com/en/github-cli/github-cli/quickstart), [authentication](https://docs.github.com/en/github-cli/github-cli/authenticating-with-github-cli) | CLI installation, normal browser sign in, repository inspection |
 | [Computers and apps](https://learn.chatgpt.com/docs/dots/computers-and-apps) | Local computer approval, cloud session separation, private sign in and browser handoff |
 | [Cloud browser](https://help.openai.com/en/articles/20001280-using-cloud-browser-in-chatgpt) | Supported site tasks, private authentication and limitations |
 | [Dots privacy FAQ](https://help.openai.com/en/articles/20001529-dots-privacy-security-and-safety-faqs) | Access, approval, separate data retention, stop and security |

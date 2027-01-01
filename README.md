@@ -23,7 +23,7 @@ This walkthrough covers a brand new account, the GitHub connection and optional 
 | Build and install on the intended computer | Codex or a qualified local model or deterministic installer |
 | Test actual behavior, retain failure evidence and repeat | The Dot with supported computer use |
 
-Direct Dot work does not currently reduce the shared ChatGPT and Codex allowance. Separate ChatGPT or Codex tasks initiated by the Dot do count. Local models and other services have their own resources and costs. Track the actual route and compare equivalent completed work rather than assuming every swarm is free. This is why the method can save usage and reduce rework; the amount is measured, not promised. [Official usage terms](https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-shared-usage-limits).
+Direct Dot work does not currently reduce the shared ChatGPT and Codex allowance. Separate ChatGPT or Codex tasks initiated by the Dot do count. Local models and other services have their own resources and costs. Track the actual route and compare equivalent completed work rather than assuming every swarm is free. This is why the method can conserve shared usage and reduce rework; the amount must be measured rather than promised. [Actual paired usage and recursive improvement benchmark](docs/USAGE_BENCHMARK.md) records correct outputs, visible meter changes, elapsed times and limitations. [Official usage terms](https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-shared-usage-limits).
 
 ## An honest view of Dots
 

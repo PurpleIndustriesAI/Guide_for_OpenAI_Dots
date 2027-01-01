@@ -64,7 +64,7 @@ Authentication is separate on every computer and cloud environment. A connected 
 
 ### Configure coding environments and optional companion tools
 
-If your account supports Codex, set up a suitable cloud environment using the official interface and the same authorized practice repository. Include only the project prerequisites and dependencies needed to run its documented tests. Keep secrets in the environment's supported protected secret mechanism rather than adding them to source. For native work, use the connected computer with the actual OS and required application.
+If your account supports Codex, select Codex in the desktop app or use the supported web surface. Follow [Using Codex Cloud](https://help.openai.com/en/articles/20001545-using-codex-cloud) to create, prepare, test and publish an environment on desktop or web. Select the authorized practice repository and only the dependencies required to run its documented tests. Then start a small task from the published environment. Each new task has isolated working files, and the person using it still needs their own repository permissions. Check the exact branch and remote write route separately. Keep secrets in the environment's supported protected secret mechanism rather than adding them to source. For native work, use the connected computer with the actual OS and required application.
 
 If you use a separate local model or a community computer control component, first verify its origin, license, version, exact package, dependencies and supported registration method. The independent Dots Access companion, Agent Cursor, browser workspace and protected account adapters are distinct from OpenAI Dots. Consult [Dots Access compatibility](DOTS_ACCESS.md) for a verified public package if one becomes available. This guide does not provide private packages, account settings, credentials or an unrestricted control endpoint. If no verified companion is listed, start with the official computer setup above.
 
@@ -132,7 +132,7 @@ Compare similar tasks under the same eligibility, model, starting allowance wind
 * Compare ordinary routing against the coordinator workflow using equivalent work. Report measured results only. If an allowance reading is missing, mark it unknown.
 * Stop when the outcome is verified. Do not create tasks merely to keep agents busy.
 
-For example, if a matched conventional workflow consumes 100 measured usage units and a coordinator workflow consumes 30, the observed reduction is 70 percent for that particular comparison. These are fictional values, not a promised saving or a statement about subscription pricing. Use [the cost guide](COST_MINIMIZATION.md) and [measurement worksheet](MEASUREMENT.md).
+Our first [actual paired benchmark](USAGE_BENCHMARK.md) returned correct results using the Dot and Codex, including seven independent coding checks. Classic ChatGPT also returned the exact structured result. A recursive Astra source correction improved a synthetic regression from two of seven to seven of seven passing checks. Across these small samples the shared rounded meter showed zero percentage points of visible change for each route. This is an observed meter result, not an exact per task saving. See the measured timing, failed model request, correction loop, caveats and public plan price comparison in the benchmark.
 
 ## 4. Build the first real software job
 
