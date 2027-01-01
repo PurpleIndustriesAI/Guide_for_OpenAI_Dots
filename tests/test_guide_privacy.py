@@ -18,6 +18,7 @@ REVIEWED_SETUP_URLS = {
     ("cursor.com", "/changelog/origin-code-hosting"),
     ("docs.grok.com", "/build/agents-window/origin"),
     ("github.com", "/PurpleIndustriesAI/Repo_Clean_Protocol"),
+    ("github.com", "/PurpleIndustriesAI/Guide_for_OpenAI_Dots"),
     ("github.com", "/PurpleIndustriesAI/Repo_Clean_Protocol/blob/8c49c451b12a58f1d4cf16d82193378bbae73ba5/docs/GIT_RULES.md"),
     ("github.com", "/cursor/plugins/blob/6806285baa693aa11896f68bdb1b9d12d54ff779/pstack/README.md"),
     ("github.com", "/cursor/plugins/blob/6806285baa693aa11896f68bdb1b9d12d54ff779/pstack/docs/guide/README.md"),
@@ -214,7 +215,7 @@ class GuideChecks(unittest.TestCase):
         paths={row["document"] for row in topics}
         for path in (ROOT/"docs").glob("*.md"):
             self.assertIn(str(path.relative_to(ROOT)),paths)
-        self.assertEqual(len(paths),42)
+        self.assertEqual(len(paths),43)
     def test_primary_source_register_has_no_unreviewed_urls(self):
         source=(ROOT/"docs/SOURCES.md").read_text(encoding="utf-8")
         self.assertFalse(findings(source))

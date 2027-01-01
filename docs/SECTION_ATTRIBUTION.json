@@ -75,6 +75,10 @@
         {
           "section": "Standalone example software",
           "writer": "Orion, OpenAI assistant; exact served model unavailable"
+        },
+        {
+          "section": "Use this guide directly in your AI chat",
+          "writer": "Orion, OpenAI assistant; exact served model unavailable"
         }
       ],
       "verification": "Documentation and local fixture checks; no live action implied."
@@ -1820,6 +1824,37 @@
         }
       ],
       "verification": "Documentation and local fixture checks; no live action implied."
+    },
+    {
+      "path": "docs/AI_GUIDE_BOOTSTRAP.md",
+      "opening_writer": "Orion, OpenAI assistant; exact served model unavailable",
+      "body_writer": "Orion, OpenAI assistant; exact served model unavailable",
+      "sections": [
+        {
+          "section": "Start in a minute",
+          "writer": "Orion, OpenAI assistant; exact served model unavailable"
+        },
+        {
+          "section": "Pick a routine",
+          "writer": "Orion, OpenAI assistant; exact served model unavailable"
+        },
+        {
+          "section": "A real test of using the guide link",
+          "writer": "Orion, OpenAI assistant; exact served model unavailable"
+        },
+        {
+          "section": "Instructions for the AI",
+          "writer": "Orion, OpenAI assistant; exact served model unavailable"
+        }
+      ],
+      "verification": "Independent fictional inbox exercise and documentation checks.",
+      "actual_workers": [
+        {
+          "scope": "Independent link retrieval and fictional inbox triage",
+          "worker": "Separate Astra source worker",
+          "model": "Exact served model unavailable"
+        }
+      ]
     }
   ]
 }

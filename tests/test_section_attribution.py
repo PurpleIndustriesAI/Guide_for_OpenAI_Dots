@@ -50,5 +50,13 @@ class Attribution(unittest.TestCase):
             self.assertIn(value,cost)
         for value in ("Use this for any ongoing goal","Each Wallet payment requires your review and biometric approval","temporary Wallet service interruption"):
             self.assertIn(value,autonomy)
+    def test_link_onboarding_route(self):
+        text=(ROOT/"docs/AI_GUIDE_BOOTSTRAP.md").read_text()
+        self.assertIn("20.173 seconds",text)
+        self.assertIn("5da744c2a3869b0812a2528190ad510c45ae5f83",text)
+        self.assertIn("no real mailbox or messages",text)
+        readme=(ROOT/"README.md").read_text()
+        self.assertLess(readme.index("## Use this guide directly"),readme.index("## What can you do"))
+        self.assertIn("attach the relevant guide files",readme)
 if __name__=="__main__":
     unittest.main()

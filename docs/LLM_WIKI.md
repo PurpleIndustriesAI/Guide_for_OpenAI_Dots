@@ -206,6 +206,12 @@ Each row has its stable ID and tags. The [machine catalog](../catalog.json) cont
 | --- | --- | --- |
 | GUIDE35 | [AI prose and user advocacy](AI_PROSE_USER_ADVOCACY.md) | ai_prose, user_advocacy, privacy, punctuation, cost, acceptance |
 
+### Use the guide directly in a chat
+
+| ID | Guide | Tags |
+| --- | --- | --- |
+| GUIDE43 | [Use the guide in your AI chat](AI_GUIDE_BOOTSTRAP.md) | guide_link, onboarding, routines, learning, goal, retrieval, agent_instructions |
+
 ## Contributors and verification
 
 Opening and latest wording: Orion, OpenAI assistant; exact served model unavailable. Earlier technical body: Original model and exact section author not recorded. Earlier exact authorship could not be established from the available original record. Detailed section attribution is recorded in the [attribution index](SECTION_ATTRIBUTION.json).

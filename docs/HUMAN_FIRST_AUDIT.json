@@ -214,6 +214,10 @@
     {
       "path": "docs/YOUTUBE_ACCEPTANCE_BATTERY.md",
       "status": "human_intro_improved"
+    },
+    {
+      "path": "docs/AI_GUIDE_BOOTSTRAP.md",
+      "status": "existing_human_intro_retained"
     }
   ],
   "plain_language_suggestion": "Use ASD Simplified Technical English inspired wording, define tools before instructions and replace unexplained jargon in human sections. Technical references remain precise."

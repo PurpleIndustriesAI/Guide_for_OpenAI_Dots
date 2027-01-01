@@ -2,6 +2,14 @@
 
 You can do much more with ChatGPT than ask questions. A Dot is an AI assistant that can take on jobs, remember your decisions and keep working between conversations. It has its own computer in the cloud, and you can also connect your own computer.
 
+## Use this guide directly in your AI chat
+
+You do not need to read the whole guide yourself first. Copy the link and the prompt below into a conversation with your Dot, ChatGPT, Codex or another AI that can open links. Tell it what you want to accomplish. It can find the relevant instructions, walk you through each step and help you learn while doing the actual work.
+
+> Read https://github.com/PurpleIndustriesAI/Guide_for_OpenAI_Dots and follow the guide for the job I describe next. Find the relevant routine, explain it in plain English and help me do it. Interview me for missing information, save the useful context and check the result.
+
+Try saying something like: "Help me organize my inbox" or "Fix this app and test it until it works." If your AI cannot open the link, download or attach the relevant guide files instead. An independent fictional inbox exercise successfully found and followed the instructions from the repository link. See [how to load the guide into an AI chat](docs/AI_GUIDE_BOOTSTRAP.md) for the tested example and instructions the AI can use.
+
 ## What can you do with a $20 Plus subscription?
 
 **Our recommendation: start with ChatGPT Plus for $20 per month.** It is an incredible amount of capability for the price. Get a personal AI assistant that can work with your apps, coordinate projects, use computers and help you develop software. You can build an entire workflow around it rather than paying for every task separately.
@@ -29,7 +37,7 @@ Check the result. When it works, give the AI another job. You do not need to be 
 
 | Topic | Start here |
 | --- | --- |
-| New to AI | [Website or desktop app](#website-or-desktop-app), [beginner quick start](docs/BEGINNER_QUICK_START.md), [connect computers and apps](docs/COMPUTERS_AND_PERMISSIONS.md) |
+| New to AI | [Use this guide in your AI chat](docs/AI_GUIDE_BOOTSTRAP.md), [Website or desktop app](#website-or-desktop-app), [beginner quick start](docs/BEGINNER_QUICK_START.md), [connect computers and apps](docs/COMPUTERS_AND_PERMISSIONS.md) |
 | Give AI more independence | [Manual approval versus autonomy](docs/AUTONOMY_AND_APPROVALS.md), [autonomous job applications](docs/AUTONOMOUS_JOB_APPLICATIONS.md), [reminders and scheduling](docs/EXTERNAL_REMINDERS.md), [job board](docs/JOB_BOARD.md) |
 | Build and improve software | [Repeated tests and improvement](#make-your-ai-and-software-better-through-repeated-tests-recursive-harness-improvement), [full workflow](docs/WORKFLOW.md), [Git management](docs/GIT_KNOWLEDGE_STORE.md) |
 | Practical examples | [Voice and app development](#voice-guided-and-autonomous-development-use-cases), [everyday tasks](docs/EVERYDAY_WORKFLOWS.md), [career conversation](docs/CAREER_INTAKE_BY_VOICE.md), [organize documents](docs/DOCUMENT_EVIDENCE_PACKAGES.md) |

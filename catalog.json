@@ -1,5 +1,5 @@
 {
-  "edition": "1.4.0",
+  "edition": "1.4.1",
   "checked": "2027-01-01",
   "topics": [
     {
@@ -561,6 +561,20 @@
         "portable"
       ],
       "document": "docs/CAREER_INTAKE_BY_VOICE.md"
+    },
+    {
+      "id": "GUIDE43",
+      "category": "Getting started",
+      "tags": [
+        "guide_link",
+        "onboarding",
+        "routines",
+        "learning",
+        "goal",
+        "retrieval",
+        "agent_instructions"
+      ],
+      "document": "docs/AI_GUIDE_BOOTSTRAP.md"
     }
   ],
   "scheduling_checked": "2026-12-31",

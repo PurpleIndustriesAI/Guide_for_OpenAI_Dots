@@ -206,6 +206,8 @@ See [external reminder walkthrough](EXTERNAL_REMINDERS.md).
 * [Secure private storage](CLOUD_BROWSER_LOCAL_AUTOMATION.md#store-important-information-securely)
 * [Persistent Astra and usage](COST_MINIMIZATION.md#gpt-63-astra-persistent-mode)
 
+Start with [a guide link and goal in your AI chat](AI_GUIDE_BOOTSTRAP.md), then choose the appropriate routine and actual tool.
+
 ## Contributors and verification
 
 Opening and latest wording: Orion, OpenAI assistant; exact served model unavailable. Earlier technical body: Original model and exact section author not recorded. Earlier exact authorship could not be established from the available original record. Detailed section attribution is recorded in the [attribution index](SECTION_ATTRIBUTION.json).
