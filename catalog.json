@@ -35,7 +35,11 @@
         "handoff",
         "recovery",
         "terminal_receipt",
-        "analytics"
+        "analytics",
+        "desktop_app",
+        "website",
+        "mobile",
+        "device_acceptance"
       ],
       "document": "docs/WORKFLOW.md"
     },
@@ -159,7 +163,11 @@
       "tags": [
         "setup",
         "availability",
-        "activity"
+        "activity",
+        "desktop_app",
+        "website",
+        "mobile",
+        "device_acceptance"
       ],
       "document": "docs/GETTING_STARTED.md"
     },
@@ -181,7 +189,11 @@
         "computer",
         "plugins",
         "auth",
-        "privacy"
+        "privacy",
+        "desktop_app",
+        "website",
+        "mobile",
+        "device_acceptance"
       ],
       "document": "docs/COMPUTERS_AND_PERMISSIONS.md"
     },

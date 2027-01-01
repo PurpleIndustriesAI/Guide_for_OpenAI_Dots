@@ -1,7 +1,7 @@
 ---
 type: guide
 title: The Dot developer workflow and recursive improvement
-tags: [onboarding, github, plugins, computer_use, astra, swarm, codex, local_model, testing, installation, savings, receipts, recursive_improvement]
+tags: [onboarding, github, plugins, computer_use, astra, swarm, codex, local_model, testing, installation, savings, receipts, recursive_improvement, desktop_app, website, mobile, device_acceptance]
 status: documentation
 ---
 # The Dot developer workflow and recursive improvement
@@ -12,10 +12,23 @@ This is an independent operating method using supported product capabilities. It
 
 ## 1. Start with a new account
 
+### Choose a surface first
+
+For a new account, the website can start Dot setup and support chat or eligible cloud tasks. The current ChatGPT desktop app is the practical starting point for the full local engineering workflow because the normal Dot computer connection is established there. Install it on each supported target you intend to connect. The coordinator can subsequently receive instructions from the website or mobile app while work runs through the authorized route. Do not infer local access from a website conversation.
+
+| Need | Starting route | Acceptance |
+| --- | --- | --- |
+| Read public sources or connected app data | Dot on website or app | Verify the actual source |
+| Prepare isolated source code or portable tests | Dot cloud computer or eligible coding environment | Exact source and test receipt |
+| Access local files, terminal, native application or hardware | Current desktop app and approved target computer task | Harmless read first, then actual intended local effect |
+| Review results remotely | Android or iOS ChatGPT app | Same account and intended task receipt |
+
+See [device setup](GETTING_STARTED.md#choose-your-device), [computer and permission choices](COMPUTERS_AND_PERMISSIONS.md#choose-the-right-surface) and [official desktop transition](https://help.openai.com/en/articles/20001276-moving-to-the-new-chatgpt-desktop-app). On desktop, Chat, Work and Codex are separate task surfaces. Prepared Codex Cloud tasks can be started or continued on eligible supported devices; do not assume the full desktop Codex selector is offered on web or mobile.
+
 ### Set up the human side
 
 1. Create or sign in to your own ChatGPT account. Open [Dots](https://chatgpt.com/dots) and follow the setup prompts if the feature is offered. Choose a name and check the intended workspace. Availability depends on account eligibility, region, workspace and rollout. See [official setup](https://help.openai.com/en/articles/20001530-getting-started-with-your-dot).
-2. Install the official ChatGPT desktop app on a computer you intend to connect. Obtain it from [the official download page](https://chatgpt.com/download), not a repackaged installer. Sign in to the same eligible account. Desktop web is also useful when local applications are not required.
+2. Install the official ChatGPT desktop app on a computer you intend to connect. Obtain it from [the official download page](https://chatgpt.com/download), not a repackaged installer. Sign in to the same eligible account. Desktop web is useful when local applications are not required; the installed app and explicit computer connection are necessary for the documented Dot local device route.
 3. Open the Dot profile on the computer. Under Computers, select the current computer and review the access confirmation. Allow the requested access only if you intend the Dot to work there. Keep the app running and the computer online while it works. Repeat for any distinct computer you want to use. [Official computer setup](https://learn.chatgpt.com/docs/dots/computers-and-apps).
 4. Make a small disposable test folder. Ask the Dot to identify the current computer and show a file listing from that folder. The cloud computer and your own computer have separate files and sessions. Do not assume the same name, application, or file exists in both places.
 5. Open Settings, then Usage. Record the visible allowance period and remaining amount before trying any delegated work. Also review credit and automatic reload settings. This prevents a surprise when additional tasks count against a shared allowance.
@@ -64,9 +77,25 @@ Authentication is separate on every computer and cloud environment. A connected 
 
 ### Configure coding environments and optional companion tools
 
-If your account supports Codex, select Codex in the desktop app or use the supported web surface. Follow [Using Codex Cloud](https://help.openai.com/en/articles/20001545-using-codex-cloud) to create, prepare, test and publish an environment on desktop or web. Select the authorized practice repository and only the dependencies required to run its documented tests. Then start a small task from the published environment. Each new task has isolated working files, and the person using it still needs their own repository permissions. Check the exact branch and remote write route separately. Keep secrets in the environment's supported protected secret mechanism rather than adding them to source. For native work, use the connected computer with the actual OS and required application.
+If your account supports Codex, select Codex in the desktop app for local development, or use an eligible Codex Cloud task route for isolated cloud coding. Follow [Using Codex Cloud](https://help.openai.com/en/articles/20001545-using-codex-cloud) to create, prepare, test and publish an environment on desktop or web. Select the authorized practice repository and only the dependencies required to run its documented tests. Then start a small task from the published environment. Each new task has isolated working files, and the person using it still needs their own repository permissions. Check the exact branch and remote write route separately. Keep secrets in the environment's supported protected secret mechanism rather than adding them to source. For native work, use the connected computer with the actual OS and required application.
 
 If you use a separate local model or a community computer control component, first verify its origin, license, version, exact package, dependencies and supported registration method. The independent Dots Access companion, Agent Cursor, browser workspace and protected account adapters are distinct from OpenAI Dots. Consult [Dots Access compatibility](DOTS_ACCESS.md) for a verified public package if one becomes available. This guide does not provide private packages, account settings, credentials or an unrestricted control endpoint. If no verified companion is listed, start with the official computer setup above.
+
+### Qwen 4 35B setup and acceptance prompt
+
+A local Qwen model is optional and separate from the standard Dot account. Use an existing authorized runner, actual model identity and supported local device or cloud route. Do not install weights, register tools or grant permissions solely because this guide mentions them. First ask the model to perform this bounded check.
+
+~~~text
+Identify the exact target computer and available tools. Read only the
+authorized disposable folder. Return its known file content or digest,
+the actual route and the observed result. Confirm the intended source
+revision. Do not install anything or change permissions. If only cloud
+access is available, continue independent source checks and hold local
+acceptance. Never retry an uncertain effect. Wait for a separate
+authorized installation task after the fixture read passes.
+~~~
+
+Keep the verified receipt. A local worker qualifies for routine installation or computer use only after the intended effect has been independently observed through its supported route.
 
 ## 2. Test computer use before depending on it
 

@@ -4,7 +4,7 @@ title: Getting started
 status: documentation
 id: GUIDE14
 category: Getting started
-tags: [setup, availability, activity]
+tags: [setup, availability, activity, desktop_app, website, mobile, device_acceptance]
 ---
 # Getting started
 
@@ -15,6 +15,18 @@ A Dot is a personal assistant that can carry a task forward between conversation
 On an eligible account, open Dots in a desktop browser or the ChatGPT desktop app. On mobile, use the latest ChatGPT app for iOS or Android; mobile web is not supported. The current availability includes adults on eligible Plus and Pro plans in supported regions, Business Standard and Premium seats, and eligible managed Enterprise, Edu and Healthcare workspaces. Rollout and workspace policy matter. Open the [official setup guide](https://help.openai.com/en/articles/20001530-getting-started-with-your-dot) for the current details. An eligible plan does not guarantee an individual account has a feature yet.
 
 If the entry is missing, check the account and workspace, update the app, and try desktop web. If this is a managed workspace, ask the administrator to check the applicable role. Do not sign out or buy another plan merely to troubleshoot.
+
+## Choose your device
+
+The desktop website supports initial Dot setup. It is sufficient for conversation, connected app tasks and cloud work that does not depend on your local state. Use the current ChatGPT desktop app for Windows or macOS when you want to connect a computer and use its files, local development tools or installed applications.
+
+1. Download the current [official desktop app](https://chatgpt.com/download/) for the target computer. If your existing app is ChatGPT Classic, follow the [current transition instructions](https://help.openai.com/en/articles/20001276-moving-to-the-new-chatgpt-desktop-app). Open the current app and sign in with the same account and workspace you used for your Dot. Do not remove an old installation until its local projects and files are accessible through the appropriate route. OpenAI currently plans to retire ChatGPT Classic on January 30, 2027. Use the new app for the full local workflow.
+2. On macOS, consult the [current compatibility guide](https://help.openai.com/en/articles/9275200-downloading-the-chatgpt-macos-app). As of January 1, 2027, macOS 14 is the documented minimum and official support for Intel Macs is scheduled to end January 15, 2027. Apple silicon is the supported direction. On Windows check the current download and managed device requirements. The Windows Classic instructions do not establish the new app requirements. Linux is not listed as a desktop app platform in the current transition guide; a web or cloud route can still be useful.
+3. On the computer you want to connect, open your Dot profile in the app. Under Computers, find the current computer, select Allow, review the confirmation and confirm Allow access. Repeat for each distinct target only if needed. This is separate from signing in, connecting Codex or enabling Work Sync.
+4. Keep the app open and the intended computer online for local work. In the same Dot conversation ask for the actual connected target and one harmless file read in a disposable folder. Inspect the local task and compare the result with the known file. Verify a harmless read before granting a worker installation work.
+5. On Android or iOS, use the latest ChatGPT app and open the Dot tab or sidebar. You can give instructions, review cloud tasks and check work on a connected computer through the same Dot. This does not grant control of your phone. Mobile web is not supported for Dots.
+
+[Official computer connection steps](https://learn.chatgpt.com/docs/dots/computers-and-apps) explain local access and revocation. If a target is unavailable, continue eligible independent cloud tasks; do not claim native acceptance from cloud results.
 
 ## Connect only what the first job needs
 

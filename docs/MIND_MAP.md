@@ -46,6 +46,23 @@ flowchart TD
 
 Read [getting started](GETTING_STARTED.md), [computers and permissions](COMPUTERS_AND_PERMISSIONS.md) and [troubleshooting](TROUBLESHOOTING.md).
 
+## Website or desktop app
+
+```mermaid
+flowchart TD
+ A[New user] --> B{Does the task need local state?}
+ B -->|No| C[Website or mobile app]
+ C --> D[Eligible cloud or connected app work]
+ B -->|Yes| E[Current desktop app on intended target]
+ E --> F[Same account and Computers approval]
+ F --> G[Known harmless file read]
+ G -->|Verified| H[Scoped local work]
+ G -->|Unavailable| D
+ H --> I[Independently verify actual effect]
+```
+
+See [getting started](GETTING_STARTED.md#choose-your-device) and [computers and permissions](COMPUTERS_AND_PERMISSIONS.md#choose-the-right-surface). Mobile instructions can coordinate an already connected computer; the phone is not itself an authorized local target.
+
 ## Material behavior and limitations
 
 Accepted specification → compare actual additions and limitations → classify and locate exact evidence → record provenance, owner approval and development impact → correct authorized avoidable behavior or retain necessary boundary → disclose with accessible text and stable ID → verify actual target behavior. See [limitations and antifeatures](LIMITATIONS.md).

@@ -27,9 +27,9 @@ Model attribution: retain verified actual model/revision per reported job, mark 
 
 ## Start and verify
 
-* [Getting started](GETTING_STARTED.md): account eligibility and first task.
+* [Getting started](GETTING_STARTED.md): account eligibility, website or desktop app choice, target setup, Android and iOS coordination and first harmless read.
 * [Everyday workflows](EVERYDAY_WORKFLOWS.md): calendar, inbox, meeting and document examples.
-* [Computers and permissions](COMPUTERS_AND_PERMISSIONS.md): cloud/local identity and secure sign in.
+* [Computers and permissions](COMPUTERS_AND_PERMISSIONS.md): cloud and local identity, desktop setup, independent target read, scoped app access and secure sign in.
 * [Developer playbook](DEVELOPER_PLAYBOOK.md): scoped work, exact receipts and routine worker qualification.
 * [Troubleshooting](TROUBLESHOOTING.md): actual blocked stage and next action.
 * [Source register](SOURCES.md): dated primary reference links and review scope.

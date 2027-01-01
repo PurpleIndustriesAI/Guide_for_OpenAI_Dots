@@ -4,7 +4,7 @@ title: Computers, apps and permissions
 status: documentation
 id: GUIDE16
 category: Access
-tags: [computer, plugins, auth, privacy]
+tags: [computer, plugins, auth, privacy, desktop_app, website, mobile, device_acceptance]
 ---
 # Computers, apps and permissions
 
@@ -17,10 +17,19 @@ tags: [computer, plugins, auth, privacy]
 | Connected computer task | Local files, local tools or an actual installed app | Access while that computer is offline, or another task's state |
 | Separate Work or Codex task | A development or local capability requiring that task | Direct Dot allowance treatment |
 | Phone messaging | Send the Dot instructions and read its replies | Access to your other SMS, apps, or phone screen |
+| Desktop website | Initial setup, chat and eligible cloud work | Connection to your computer merely from opening the website |
+| Current ChatGPT desktop app on Windows or macOS | Connect the intended computer, then use supported local tasks | Automatic permission for another device or privileged action |
+| ChatGPT Android or iOS app | Coordinate, review and use supported cloud or connected computer tasks | Phone screen or arbitrary mobile app control |
 
-Use the [official computers and apps guide](https://learn.chatgpt.com/docs/dots/computers-and-apps). On the intended computer, open the Dot profile in the ChatGPT desktop app. In Computers, select Allow access for Your computer, review the confirmation, then confirm. Keep the computer online with the app open. Inspect the actual local task in its sidebar. Revoke access to remove the connection. An offline indicator is not revocation. Existing Codex or Work Sync setup is a separate permission.
+Use the [official computers and apps guide](https://learn.chatgpt.com/docs/dots/computers-and-apps). On the intended computer, install the current [official ChatGPT desktop app](https://chatgpt.com/download/), sign in to the intended account and workspace and open the Dot profile. In Computers, identify this target, select Allow, review the confirmation and confirm Allow access. Keep the computer online with the app open. Inspect the actual local task in its sidebar. Revoke access to remove the connection. An offline indicator is not revocation. Existing Codex or Work Sync setup is a separate permission.
 
 Ask the Dot which computer and task is actually running. A separate thread can operate on one computer at a time. Changing the selected computer does not move an existing task or its files. For a local task, keep its original result and use the supported file transfer or connector rather than assuming identical copies.
+
+### First local read before installation
+
+Create a disposable folder with one known harmless text file yourself. Specify only that folder, the target computer and the expected content to the Dot. Ask it to identify its actual computer, list the folder and return the file content or digest. Compare independently, including the named target and task route. If the cloud computer was selected instead, change the appropriate local task selection rather than copying private files into cloud as a workaround.
+
+Opening the desktop client, installing GitHub CLI or connecting GitHub does not itself grant local computer access. A successful harmless read does not grant permission to install software, use elevated access or change device configuration. For an ordinary website task the connected app or cloud browser may already be sufficient. Cloud browser sessions and local sessions are distinct.
 
 ## Connect GitHub and verify the chosen repository
 

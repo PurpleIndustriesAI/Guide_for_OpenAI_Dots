@@ -8,6 +8,19 @@ Start with one real task. You do not need a swarm, a special prompt or a complic
 
 Review the saved task and the first result. Once it works, add another responsibility.
 
+## Website or desktop app?
+
+**For the full local engineering workflow, download the current ChatGPT desktop app on the computer you want your Dot to use.** The website is useful for chat, Dot coordination, connected app research and eligible cloud work. Opening a Dot on the website does not connect your computer.
+
+| Your goal | Where to start |
+| --- | --- |
+| Questions, planning, reminders or public research | Desktop website or ChatGPT app |
+| Source research, documents or a portable build | Dot cloud computer or eligible cloud task |
+| Local source files, terminal tools, installed software or native acceptance | Supported desktop app and separately authorized computer connection |
+| Give directions or review progress away from your computer | ChatGPT app for Android or iOS |
+
+Get the [official desktop app](https://chatgpt.com/download/), sign in to the same account and workspace, then connect only the intended computer. Windows and macOS are the documented desktop platforms. The [device setup and first read](docs/GETTING_STARTED.md#choose-your-device) and [computer decision guide](docs/COMPUTERS_AND_PERMISSIONS.md#choose-the-right-surface) explain the exact steps. Cloud work does not require the local computer to remain on.
+
 ## Save usage and improve your software recursively
 
 **The core method:** make your Dot the project coordinator and direct acceptance tester. Keep the project in GitHub. Delegate independent source work to an eligible Astra worker, have a separate reviewer reproduce and check the patch, then use Codex or a proven local worker only for the native steps that need it. The Dot verifies the actual result, records evidence, and sends a precise regression back for another correction until the requested behavior is verified.
