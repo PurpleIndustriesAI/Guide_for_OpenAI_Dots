@@ -255,6 +255,18 @@ Start with [a guide link and goal in your AI chat](AI_GUIDE_BOOTSTRAP.md), then 
 
 [Deep research playbook](DEEP_RESEARCH_PLAYBOOK.md): question → primary sources → repository and release search → conflicting evidence → independent check → decision and receipt. [Model routing](MODEL_ROUTING.md#when-your-ai-needs-a-stronger-model): observed failure → stronger available model or missing tool explanation → approved choice → original test.
 
+## Evaluate real workflows
+
+```mermaid
+flowchart LR
+ A[Choose authorized cases] --> B[Independent expected results]
+ B --> C[Original and candidate receipts]
+ C --> D[Compare development and unseen cases]
+ D --> E[Review regressions and native evidence]
+```
+
+See [the practical evaluation exercise](WORKFLOW.md#evaluate-your-real-workflows).
+
 ## Contributors and verification
 
 Opening and latest wording: Orion, OpenAI assistant; exact served model unavailable. Earlier technical body: Original model and exact section author not recorded. Earlier exact authorship could not be established from the available original record. Detailed section attribution is recorded in the [attribution index](SECTION_ATTRIBUTION.json).

@@ -12,6 +12,7 @@ This guide shows how to get started with a new account and finish a real softwar
 
 * [The improvement loop in plain language](#the-improvement-loop-in-plain-language)
 * [Recursive Harness Improvement in practice](#recursive-harness-improvement-in-practice)
+* [Evaluate your real workflows](#evaluate-your-real-workflows)
 * [1. Start with a new account](#1-start-with-a-new-account)
 * [2. Test computer use before depending on it](#2-test-computer-use-before-depending-on-it)
 * [3. The savings and routing strategy](#3-the-savings-and-routing-strategy)
@@ -40,6 +41,28 @@ This is an independent operating method using supported product capabilities. It
 Read the [actual Automation Bot Program case study](AUTOMATION_BOT_CASE_STUDY.md) for anonymous local Qwen results, tool failure recovery, independent source controls and explicit instruction scaling. Improve the external instructions, validators, tools and receipts before considering model training. A fresh reasoning result passed eight of eight independently checked cases; the earlier tasks used different inputs. Keep actual runtime acceptance separate from source tests.
 
 For an existing authorized Dots Access installation, the separate [three hour native capability cycle](DOTS_ACCESS.md#three-hour-native-capability-cycle) checks browser, inference and computer control with the same ledger.
+
+## Evaluate your real workflows
+
+Test one change at a time: a skill, system prompt, model setting, tool or MCP connector. Choose a few past tasks that you are allowed to reuse. Remove secrets and personal details. Keep the original prompt, expected result and actual evidence in a private record. Do not collect private sessions automatically.
+
+1. Decide what success looks like before running either version. Ask a separate reviewer to check the expected answer and the exact permitted tool effects.
+2. Reserve some examples as unseen tests. Do not use those examples while changing the instructions.
+3. Run the original and candidate under the same conditions. Record the actual model, tool versions, elapsed time, error and observed tool effects. Record tokens only when measured. Use test copies or simulated writes, and never repeat an uncertain live action.
+4. Compare correctness and effects first, then time and usage. Repeat comparable fresh runs when results vary. If a new version fixes one task but breaks another, keep the regression open.
+5. Ask the Dot to explain the change in plain language and save the evidence with the job. Keep the independent acceptance test separate from the code author.
+
+Try the small offline example from the repository root:
+
+```bash
+python examples/session_eval.py examples/session_eval_fixture.json
+```
+
+This compares four fictional receipt pairs. It reports development and held out results separately, shows incorrect tool effect counts and preserves missing token measurements as unknown. It does not run an agent, read chat history, measure live usage or certify actual tool effects. Supply only independently checked, sanitized receipts. A count is a teaching example; real effects also need destination, action, identity and receipt evidence.
+
+For Qwen 4 35B: make the case list, ask a distinct reviewer to set the expected output and effect, collect comparable receipts, run the evaluator, inspect any regression, and record the exact source and model revision. Do not convert an unknown result into a pass. Use native acceptance through the normal route only after source review.
+
+Inspired by [Kun Chen's public post](https://www.threads.com/@kunchenguid/post/DhquXahGRdD), part one of three. The other two parts were not verified. See the official [OpenAI skill evaluation guide](https://developers.openai.com/blog/eval-skills) and [evaluation best practices](https://developers.openai.com/api/docs/guides/evaluation-best-practices).
 
 ## 1. Start with a new account
 

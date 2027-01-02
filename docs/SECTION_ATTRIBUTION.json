@@ -2352,6 +2352,10 @@
         {
           "section": "Core Bot and Analyze improvement cycle",
           "writer": "OpenAI assistant in Astra source role; exact served model unavailable"
+        },
+        {
+          "section": "Evaluate your real workflows",
+          "writer": "Astra source role, OpenAI assistant; exact served model unavailable"
         }
       ],
       "verification": "Documentation and local fixture checks; no live action implied.",

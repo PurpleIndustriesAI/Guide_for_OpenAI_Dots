@@ -23,6 +23,7 @@ Original guide: independent reference, not an affiliated product or installer. R
 * [Prompts](PROMPTS.md): reusable templates, not execution receipts.
 * [Measurement](MEASUREMENT.md): comparable verified outcomes, observed cost and latency.
 * [Measured Dot, Codex and Classic usage](USAGE_BENCHMARK.md): initial matched results, recursive correction, observed meter delta, timing scope, plan cost comparison and detailed desktop Analytics route. The workflow includes a complete fictional computer fixture and repository repair exercise, copyable dispatch and terminal receipt instructions, and recovery branches.
+* [Evaluate real workflows](WORKFLOW.md#evaluate-your-real-workflows): original and candidate receipts, independent expected results, unseen cases and measured tool effects.
 * [Recursive Harness Improvement with the Automation Bot Program](AUTOMATION_BOT_CASE_STUDY.md): anonymous actual local inference, tool failure, source controls and recursive acceptance; [machine receipt](AUTOMATION_BOT_CASE_STUDY.json).
 * [Daybreak Trusted Access](DAYBREAK_TRUSTED_ACCESS.md): individual Blue, organization Blue and Red, physical key requirements, exact model and surface, dated controls, cost and bounded defensive workflow.
 * [Security](../SECURITY.md): no private records in this public guide; authorization and revocation.

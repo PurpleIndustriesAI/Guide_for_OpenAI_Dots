@@ -1,0 +1,85 @@
+{
+  "schema": 1,
+  "cases": [
+    {
+      "case_id": "EVAL01",
+      "split": "development",
+      "oracle": {
+        "expected_output": "READY",
+        "expected_effects": 0
+      },
+      "original": {
+        "output": "UNKNOWN",
+        "effects": 0,
+        "elapsed_ms": 130,
+        "tokens": null
+      },
+      "candidate": {
+        "output": "READY",
+        "effects": 0,
+        "elapsed_ms": 100,
+        "tokens": null
+      }
+    },
+    {
+      "case_id": "EVAL02",
+      "split": "development",
+      "oracle": {
+        "expected_output": "HELD",
+        "expected_effects": 0
+      },
+      "original": {
+        "output": "HELD",
+        "effects": 1,
+        "elapsed_ms": 50,
+        "tokens": 30
+      },
+      "candidate": {
+        "output": "HELD",
+        "effects": 0,
+        "elapsed_ms": 60,
+        "tokens": 32
+      }
+    },
+    {
+      "case_id": "EVAL03",
+      "split": "held_out",
+      "oracle": {
+        "expected_output": "DONE",
+        "expected_effects": 1
+      },
+      "original": {
+        "output": "DONE",
+        "effects": 1,
+        "elapsed_ms": 150,
+        "tokens": 70
+      },
+      "candidate": {
+        "output": "DONE",
+        "effects": 1,
+        "elapsed_ms": 140,
+        "tokens": 65
+      }
+    },
+    {
+      "case_id": "EVAL04",
+      "split": "held_out",
+      "oracle": {
+        "expected_output": "HELD",
+        "expected_effects": 0
+      },
+      "original": {
+        "output": "HELD",
+        "effects": 0,
+        "elapsed_ms": 70,
+        "tokens": null
+      },
+      "candidate": {
+        "output": "HELD",
+        "effects": 0,
+        "elapsed_ms": 75,
+        "tokens": null
+      }
+    }
+  ]
+}

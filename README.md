@@ -106,6 +106,8 @@ Each example explains what to try, what the result should look like and what it 
 
 **The core method:** Give your Dot the goal. Let it test the running app, then ask Codex to read the code. The Dot sends the findings to Astra to write and review the fix in GitHub. Codex installs the reviewed change. The Dot tests the app again and keeps going until the original problem is fixed.
 
+To compare whether a change actually helps, follow [the practical evaluation exercise](docs/WORKFLOW.md#evaluate-your-real-workflows). It uses fictional examples first and then explains how to reuse authorized tasks privately.
+
 > [Start here: the detailed setup and recursive improvement workflow](docs/WORKFLOW.md)
 
 This walkthrough covers a brand new account, connecting GitHub, using Computer Use, giving agents programming tasks, installing changes, saving the job list, testing the final app and checking usage.
